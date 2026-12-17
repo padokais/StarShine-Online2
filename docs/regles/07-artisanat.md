@@ -56,7 +56,7 @@ Courbe déjà continue.
 | K2 | Forge : la montée de la compétence de forge est **enregistrée dans l'alchimie** ; ingrédients non vérifiés | **Les recettes de forge ne faisaient jamais monter la forge**, et écrasaient l'alchimie du joueur par sa valeur de forge | `livre.php` (action « forge ») |
 | K3 | Hors de la ville, les instruments ne sont pas définis | Alchimie **gratuite** (0 PA, 0 MP, 0 star) hors ville, avec une division par zéro dans la montée de compétence | `craft_recette.class.php:146-191` |
 | K4 | Enchâssement : la difficulté dépend d'une variable inexistante, donc vaut 0 | **Enchâsser une gemme réussissait presque toujours**, quel que soit le niveau | `objet_equip.class.php:220+` |
-| K5 | Une compétence à 0 a une chance nulle de monter | Une compétence à 0 ne peut jamais progresser. Voulu (compétence à débloquer) ou bug ? | `base.inc.php:1637` |
+| K5 | Une compétence à 0 a une chance nulle de monter | Une compétence à 0 ne peut jamais progresser. Voulu (compétence à débloquer) ou bug ? | `base.inc.php:1643` |
 
 ## 7.7 Seuils à lisser (principe P4) 🟡
 
