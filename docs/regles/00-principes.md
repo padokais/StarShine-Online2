@@ -19,7 +19,7 @@ Synchros, stratégie hors jeu, organisation des royaumes : on n'y touche pas lor
 Les gains et les pertes doivent **évoluer de façon continue**. Un petit changement de situation (un niveau d'écart, une case de distance) ne doit jamais provoquer un saut brutal du résultat.
 
 Concrètement :
-- remplacer les « tout ou rien » et les coupures nettes par des courbes continues (exponentielles, logistiques) ;
+- remplacer les « tout ou rien » et les coupures nettes par des courbes continues, pas forcément linéaires (logarithmiques, exponentielles, quadratiques, logistiques…), choisies au cas par cas ;
 - quand une borne est nécessaire, l'atteindre progressivement (asymptote) plutôt que par un plafond sec ;
 - les états discrets du jeu (relations diplomatiques, rangs, races) restent discrets : le lissage concerne les grandeurs numériques.
 
@@ -28,7 +28,11 @@ Seuils déjà identifiés à lisser :
 | Où | Seuil actuel | Chapitre |
 |---|---|---|
 | XP selon l'écart de niveau | 0 XP à −5 niveaux, linéaire sans limite au-dessus | 3.2, 3.3 |
-| Partage en groupe selon la distance | 100 % jusqu'à 10 cases, puis chute à 78 % à 11 cases | 3.1 |
+| Partage en groupe selon la distance | 100 % jusqu’à 10 cases, puis chute à 78 % à 11 cases → décroissance quadratique, 0 à 30 cases | 3.1 |
 | Perte d'honneur à la mort | symétrique, nulle contre un monstre de son niveau | 3.5 |
 
 La liste s'allongera au fil des chapitres.
+
+## P5. Formules rapides à calculer
+
+Une formule lissée ne doit pas ralentir le jeu. Quand l'entrée est entière (écart de niveau, distance en cases), on **précalcule une table** au démarrage plutôt que de calculer des exponentielles à chaque action. Les arrondis sont définis explicitement pour chaque formule (en général : à l'entier inférieur pour un gain).

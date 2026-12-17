@@ -103,9 +103,7 @@ Une amende peut interdire la résurrection en ville. Mort-vivant : +10 % HP/MP �
 - **Mal de résurrection : 12 h, inchangé.**
 - **Principe P4 adopté : lisser les formules** (voir `00-principes.md`). Conséquences pour ce chapitre :
 
-### Proposition 1 : XP selon l'écart de niveau 🟡
-
-Remplacer `1 + Δ / 5` (0 à −5 niveaux, sans limite au-dessus) par une **courbe logistique** :
+### Proposition 1 : XP selon l'écart de niveau 🟢 (validée, à confirmer en jeu)
 
 `facteur(Δ) = 3 / (1 + 2 × 4^(−Δ / 5))`, avec Δ = niveau de la cible − niveau du joueur.
 
@@ -114,17 +112,21 @@ Remplacer `1 + Δ / 5` (0 à −5 niveaux, sans limite au-dessus) par une **cour
 | Ancien | 0 | 0 | 0 | 0,4 | 1 | 1,6 | 2 | 3 | 4 |
 | Nouveau | 0,02 | 0,09 | 0,33 | 0,54 | 1 | 1,6 | 2 | 2,67 | 2,91 |
 
-Identique à l'ancien autour de 0 et à +5. Ne tombe jamais à zéro. Tend vers ×3 au maximum, ce qui évite de « farmer » des cibles beaucoup trop fortes avec un groupe. Même courbe en PvE et en PvP (la portée variable du PvP disparaît).
+Même courbe en PvE et en PvP. Implémentation : Δ est un entier, donc les facteurs sont **précalculés dans une table** (aucun calcul d'exponentielle en jeu). XP finale arrondie à l'entier inférieur.
 
-### Proposition 2 : partage en groupe selon la distance 🟡
+### Proposition 2 : partage en groupe selon la distance 🟡 (version 2)
 
-Remplacer « 100 % jusqu'à 10 cases puis `100 − 2 × distance` » par une décroissance continue : **100 % jusqu'à 10 cases, puis linéaire jusqu'à 0 % à 50 cases**, sans saut.
+Demande : décroissance plus marquée, **plus rien au-delà de 30 cases**.
 
-| Distance | 10 | 11 | 20 | 30 | 40 | 50 |
-|---|---|---|---|---|---|---|
-| Ancien | 100 | 78 | 60 | 40 | 20 | 0 |
-| Nouveau | 100 | 98 | 75 | 50 | 25 | 0 |
+Proposition : 100 % jusqu'à 10 cases, puis **décroissance quadratique convexe** jusqu'à 0 % à 30 cases : `part = 100 × (1 − (d − 10) / 20)²`. La chute est forte dès qu'on s'éloigne du groupe, puis s'aplatit en arrivant à zéro.
 
-### Proposition 3 : perte d'honneur à la mort contre un monstre 🟡
+| Distance | 10 | 11 | 12 | 15 | 20 | 25 | 30 |
+|---|---|---|---|---|---|---|---|
+| Ancien | 100 | 78 | 76 | 70 | 60 | 50 | 40 |
+| **Proposé** | 100 | 90 | 81 | 56 | 25 | 6 | 0 |
+
+Alternatives écartées : « smoothstep » (99 / 97 / 84 / 50 / 16 / 0, chute moins marquée au début) et parabole concave (100 / 99 / 94 / 75 / 44 / 0, tolérante jusqu'à 20 cases).
+
+### Proposition 3 : perte d'honneur à la mort contre un monstre 🟢
 
 Seule la mort contre un monstre **plus faible** fait perdre de l'honneur : **−2 % par niveau d'écart**, 0 contre un monstre de son niveau ou plus fort. La perte est continue (pas de saut).
