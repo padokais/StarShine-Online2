@@ -3,9 +3,11 @@
 Sources : `journalier4.php` (production, famine), `inc/ressource.inc.php`, `journalier2-royaumes.php` (entretien), `class/royaume.class.php` (consommation), `hotel.php`, `class/objet_invent.class.php` (mise en vente), `roi/bourse.php`, `journalier2-encheres.php`.
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
+**Chapitre validé le 2026-12-17** (courbe de famine à confirmer).
+
 ---
 
-## 6.1 Les ressources 🟡
+## 6.1 Les ressources 🟢
 
 Deux économies séparées :
 - **Joueurs** : les **stars** (chasse, ventes, quêtes), dépensées en ville (objets, sorts, compétences, téléportation, taverne…).
@@ -13,7 +15,7 @@ Deux économies séparées :
 
 **Recettes du trésor** : taxes (chasse, hôtel des ventes, boutiques de la ville, téléportation…), production des cases, routes (stars), mines, vente à la bourse.
 
-## 6.2 Production quotidienne 🟡
+## 6.2 Production quotidienne 🟢
 
 Chaque jour, chaque royaume produit selon les **cases qu'il contrôle**. Par **paquet de 10 cases** d'un même terrain (arrondi à l'inférieur) :
 
@@ -30,7 +32,7 @@ Chaque jour, chaque royaume produit selon les **cases qu'il contrôle**. Par **p
 
 **Mines** (extracteurs posés près d'un bourg) : `production × ressources de base de la case` (×5, ×10, ×20 selon le niveau), éventuellement spécialisées sur une seule ressource. Modifiées par les buffs et débuffs de production. Une mine **sapée** ne produit rien. Une mine dont le bourg a disparu est détruite.
 
-## 6.3 Nourriture et famine 🟡
+## 6.3 Nourriture et famine 🟢
 
 **Consommation** d'un royaume = `production mondiale de nourriture × facteur de stock × (cases du royaume / cases contrôlées au total)`.
 - Facteur de stock = `stocks mondiaux / (2 × cases contrôlées)`, borné entre **0,7 et 1,5**. Plus le monde a de réserves, plus on consomme.
@@ -46,7 +48,7 @@ Chaque jour, chaque royaume produit selon les **cases qu'il contrôle**. Par **p
 
 Rappel : entretien quotidien des bâtiments de ville puis des constructions × facteur d'entretien. Bâtiments de ville impayés : inactifs, avec une dette qui grossit de la moitié de l'entretien chaque jour. Constructions impayées : perdent des HP jusqu'à destruction.
 
-## 6.5 Hôtel des ventes (entre joueurs) 🟡
+## 6.5 Hôtel des ventes (entre joueurs) 🟢
 
 Dans chaque capitale, **fermé aux joueurs dont la race est en guerre ou pire** avec le royaume (ch. 4).
 
@@ -54,7 +56,7 @@ Dans chaque capitale, **fermé aux joueurs dont la race est en guerre ou pire** 
 - **Offre d'achat** : un joueur dépose une offre (objet, prix unitaire, quantité) et paie d'avance prix + taxe. Un vendeur peut y répondre.
 - Les annonces **n'expirent jamais**.
 
-## 6.6 Bourse aux ressources (entre royaumes) 🟡
+## 6.6 Bourse aux ressources (entre royaumes) 🟢
 
 - Un roi met en vente un lot de ressources à un prix. Les autres royaumes peuvent **acheter immédiatement** ou faire une **contre-offre**. Plusieurs royaumes au même prix **se partagent** le lot.
 - Chaque nuit :
@@ -67,7 +69,7 @@ Ces formules sont déjà continues : elles respectent P4.
 
 ---
 
-## 6.7 Bugs repérés 🔴
+## 6.7 Bugs repérés 🟢 (tous corrigés)
 
 | # | Bug | Effet réel en jeu | Source |
 |---|---|---|---|
@@ -81,7 +83,7 @@ Ces formules sont déjà continues : elles respectent P4.
 
 Plus généralement, ces pages lisaient les paramètres de l'adresse sans contrôle (injections SQL). La réécriture règle ce problème partout (formulaires validés, requêtes paramétrées).
 
-## 6.8 Seuils à lisser (principe P4) 🟡
+## 6.8 Seuils à lisser (principe P4) 🟢 (décisions ci-dessous)
 
 | Où | Seuil actuel | Piste |
 |---|---|---|
@@ -92,9 +94,37 @@ Plus généralement, ces pages lisaient les paramètres de l'adresse sans contr�
 
 ---
 
+## Décisions et idées (2026-12-17)
+
+- **Bugs E1 à E7 corrigés.**
+- **Production : par paquets de 10 cases, inchangée.** 10 cases ou rien : choix de jeu, pas un seuil à lisser.
+- **Famine : dureté voulue** (il y a toujours au moins un royaume en famine), mais **évolution bien lissée** :
+  - cible lissée : `25 × (1 − e^(−2 × manque / consommation))` ;
+  - **le malus s'approche de sa cible de 30 % de l'écart chaque jour**, à la hausse comme à la baisse (cible 0 quand le royaume est nourri). Cette règle remplace la formule en arc tangente (bug E7) et le −3 % par jour fixe ;
+  - malus arrondi au dixième, retiré sous 0,5 %.
+- **Facteur de stock** (consommation) : bornes 0,7 et 1,5 approchées en douceur, comme le facteur d'entretien.
+- **Hôtel des ventes** : annonces et offres d'achat **expirent après 30 jours** (l'objet ou les stars reviennent au propriétaire). Au retrait, **la moitié de la taxe est remboursée** (proposition).
+- **Bourse interdite entre royaumes en guerre ou pire**, comme l'hôtel des ventes.
+
+### Courbes de famine proposées 🟡
+
+Cible selon la part de nourriture manquante :
+
+| Manque | 5 % | 10 % | 25 % | 50 % | 100 % |
+|---|---|---|---|---|---|
+| Ancien | 2 % | 5 % | 12 % | 25 % | 25 % |
+| Nouveau | 2,4 % | 4,5 % | 9,8 % | 15,8 % | 21,6 % |
+
+Sortie de famine depuis 25 % (royaume de nouveau nourri) :
+
+| Jour | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| Ancien (−3/jour) | 25 | 22 | 19 | 16 | 13 | 10 | 7 | 4 |
+| Nouveau (−30 % de l'écart) | 25,0 | 17,5 | 12,2 | 8,6 | 6,0 | 4,2 | 2,9 | 2,1 |
+
+La sortie est plus rapide au début et plus douce à la fin. L'entrée suit la même règle : un royaume ne passe pas de 0 à 25 % en une nuit.
+
 ## Questions ouvertes
 
-1. On corrige E1 à E7 ? E1 rend enfin utiles les buffs de production et le sabotage des mines.
-2. Lissages de 6.8 : d'accord ?
-3. Hôtel des ventes : les annonces n'expirent jamais. On ajoute une durée (ex. 30 jours, l'objet revient au vendeur) ? Taxe remboursée en partie au retrait ?
-4. **Bourse et guerre** : l'hôtel des ventes est fermé aux ennemis, mais la bourse ne vérifie pas la diplomatie. On l'interdit aussi entre royaumes en guerre ?
+1. Courbes de famine ci-dessus : OK ? (On peut régler la vitesse : 30 % de l'écart par jour.)
+2. Remboursement de la moitié de la taxe au retrait d'une annonce : OK ?
