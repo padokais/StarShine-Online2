@@ -140,10 +140,10 @@ Fragments retrouvés dans les mises à jour SQL. L'identifiant ↔ nom est **dé
 | 11 | Bourg ? | 27 | 10 000 | 1 000 | 300 | | 8 | 2 mines |
 | 12 | Grand bourg ? | 30 | 20 000 | 1 500 | 400 | | 12 | 4 mines |
 | 14–16 | Murs sur la carte ? (palissade → grande muraille) | | | | | 1 j / 2 j / 4 j | | |
-| 17 | Bélier | 10 | 2 500 | 1 000 | 150 | 4 h | | |
-| 18 | Catapulte | 15 | | 1 000 | 500 | 6 h | | |
-| 19 | Trébuchet | 20 | | | 700 | | | dégâts contre bâtiments : 1 000 |
-| 20 | Baliste | 10 | 2 000 | 1 000 | 140 | 4 h | | |
+| 17 | Bélier | 10 | 2 500 | 1 000 | 150 | 4 h | | **portée 1** |
+| 18 | Catapulte | 15 | | 1 000 | 500 | 6 h | | **portée 2** |
+| 19 | Trébuchet | 20 | | | 700 | | | **portée 4**, dégâts contre bâtiments : 1 000 |
+| 20 | Baliste | 10 | 2 000 | 1 000 | 140 | 4 h | | **anti-armes de siège** (dégâts forts contre les armes, faibles contre les bâtiments) |
 | 21 | Drapeau ? | | | 1 000 | 300 | | | |
 | 22 | Étendard ? | | | 1 500 | 1 200 | | | |
 | 23 | Grand étendard ? | | | 2 000 | 1 600 | | | |
@@ -151,6 +151,8 @@ Fragments retrouvés dans les mises à jour SQL. L'identifiant ↔ nom est **dé
 
 Manquent surtout : **coût, entretien, temps de construction, rechargement, portée, précision et dégâts** des armes de siège. Proposition : les compléter par une **progression géométrique** (×1,5 à ×2 d'un échelon à l'autre) calée sur les valeurs connues, puis ajuster avec le simulateur.
 
+Rôles confirmés par l'utilisateur (de mémoire) : bélier portée 1, catapulte portée 2, trébuchet portée 4, baliste pour détruire les armes de siège. Portée de la baliste à fixer (proposition : 3, pour couvrir catapultes et béliers sans dépasser le trébuchet).
+
 ## Questions ouvertes
 
-1. Les noms « Bourgade / Bourg / Grand bourg » et l'ordre des armes de siège te rappellent-ils quelque chose ? (La baliste semble être une arme légère, peut-être anti-armes de siège.)
+Aucune. Les valeurs manquantes seront proposées avec le simulateur.
