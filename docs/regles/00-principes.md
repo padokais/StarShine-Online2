@@ -38,3 +38,7 @@ La liste s'allongera au fil des chapitres.
 ## P5. Formules rapides à calculer
 
 Une formule lissée ne doit pas ralentir le jeu. Quand l'entrée est entière (écart de niveau, distance en cases), on **précalcule une table** au démarrage plutôt que de calculer des exponentielles à chaque action. Les arrondis sont définis explicitement pour chaque formule (en général : à l'entier inférieur pour un gain).
+
+## P6. SSO est 100 % gratuit (règle d'or)
+
+Aucune inscription payante, aucun achat en argent réel, aucun avantage payant. Quand une règle parle de « coût », il s'agit toujours de ressources du jeu (stars, PA, temps…).

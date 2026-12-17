@@ -3,6 +3,8 @@
 Sources : `class/royaume.class.php`, `roi/diplomatie.php`, `roi/taxe.php`, `vie_royaume.php`, `journalier2-royaumes.php`, `journalier2-elections.php`, `journalier2-grades.php`, `grade.php`, `class/objet_royaume.class.php`.
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
+**Chapitre validé le 2026-12-17.**
+
 Ce chapitre couvre l'organisation politique. Les bâtiments, le combat de siège et l'économie des ressources feront l'objet de chapitres séparés.
 
 ---
@@ -167,15 +169,15 @@ Pistes retenues : **1 et 2 combinées**. La fusion (3) est écartée.
 - **Points de victoire** : servaient, selon les souvenirs de l'utilisateur, à **désigner un royaume vainqueur et terminer la partie** (logique de saisons). Règle de fin de partie à définir dans un chapitre dédié.
 - **Taxe à 0 en guerre** : conservée, cohérente avec l'interdiction de commercer avec un royaume en guerre.
 
-### Proposition : régulation des races 🟡
+### Régulation des races 🟢
 
 **4 races au démarrage** (validé).
 
 **Ne compter que les vrais joueurs** (contre les inscriptions-désinscriptions) :
 - Un joueur compte comme **actif** s'il a un compte de plus de **14 jours**, un niveau minimal (ex. 3) et au moins une connexion sur **4 jours différents** dans les 14 derniers jours.
 - L'ouverture d'une race se décide sur la **moyenne des 4 dernières semaines**, pas sur un pic.
-- **Changement de race** : impossible pendant 30 jours après la création, et coûteux ensuite. Recréer un personnage efface tout (pas de retour gratuit).
-- **Un compte par personne** : détection de multicomptes (même adresse, même navigateur), sanction à définir.
+- **Changement de race** : impossible pendant 30 jours après la création, puis coûteux **en stars du jeu** (jamais en argent réel, voir P6). Recréer un personnage efface tout (pas de retour gratuit).
+- **Un compte par personne** : détection de multicomptes (même adresse, même navigateur), sanction à définir. Contournable (VPN), c'est un frein, pas une barrière : la modération reste nécessaire.
 
 **Ouverture et fermeture** :
 - Une nouvelle race ouvre quand la moyenne (sur 4 semaines) dépasse **15 actifs par race ouverte**. Une race ouverte ne ferme jamais.
@@ -183,12 +185,11 @@ Pistes retenues : **1 et 2 combinées**. La fusion (3) est écartée.
 
 **Carte** :
 - Le territoire d'une race fermée est une **zone neutre** : chacun peut y chasser et y poser des drapeaux, ce qui évite qu'une race soit isolée derrière des territoires vides.
-- Les 4 races de départ sont choisies pour être **réparties sur la carte** (pas toutes dans un coin) et pour équilibrer races physiques et magiques.
+- Les **4 races de départ sont tirées au hasard** à chaque partie.
+- **Les positions des capitales ne sont pas figées** : elles changent à chaque partie, et sont choisies pour être bien réparties sur la carte (pas de race isolée dans un coin). Les terrains favoris de chaque race (−1 PA, ch. 1) doivent rester présents autour de sa capitale : contrainte pour le chapitre « carte ».
 - Quand une race ouvre, sa capitale apparaît, et les drapeaux posés par d'autres royaumes autour de sa capitale (rayon à définir) redeviennent neutres.
 - Évolution plus large de la carte (routes, passages, refonte des zones isolées) : à traiter dans un chapitre « carte ».
 
 ## Questions ouvertes
 
-1. Congé déclaré jusqu'à 30 jours, intérim automatique à 14 jours, élection forcée à 30 jours : OK ?
-2. Critères d'« actif » et verrous anti-abus ci-dessus : OK ?
-3. Quelles 4 races au démarrage (selon la carte) ?
+Aucune. Chapitre validé, à l'exception des détails renvoyés aux chapitres « carte », « bâtiments et sièges » et « fin de partie ».
