@@ -7,7 +7,7 @@ Notation : `D(x)` = tirage uniforme entier entre 0 et x.
 
 ---
 
-## 2.1 Déroulement d'un combat 🟡
+## 2.1 Déroulement d'un combat 🟢
 
 - Coût : **7 PA** contre un monstre, **12** contre un joueur, **10** contre un bâtiment.
 - **10 rounds**. +1 si l'un des deux est orc. ×2 en donjon. 1 seul round contre une ville ou en arme de siège. Le buff « sacrifice » retire des rounds.
@@ -16,7 +16,7 @@ Notation : `D(x)` = tirage uniforme entier entre 0 et x.
 - Le combat s'arrête dès qu'un des deux tombe à 0 HP.
 - **Réserve de mana (RM)** par combat : `ceil(2,1 × (Én + (Én − 8) / 2))`, +bonus (inspiration, rune, sacrifice). Ex. Énergie 11 → 27 RM, Énergie 14 → 36 RM. ×2 en donjon. Chaque sort ou compétence consomme de la RM, pas des MP.
 
-## 2.2 Scripts de combat 🟡
+## 2.2 Scripts de combat 🟢
 
 Source : `fonction/action.inc.php`
 
@@ -27,7 +27,7 @@ Chaque personnage a un **script** (une liste de conditions et d'actions) qui cho
 - **Étourdi** : perd son action.
 - **Dissimulation** de l'adversaire : une action qui le cible échoue.
 
-## 2.3 Attaque physique 🟡
+## 2.3 Attaque physique 🟢
 
 ### Toucher
 
@@ -80,7 +80,7 @@ Posture « transperce » et flèche rapide : chance d'ignorer complètement l'ar
 - **Chance = `ceil(Dex^1,2 × 10)` / 10 000**. Dex 11 → 1,8 %, Dex 17 → 3 % (3,3 % pour l'elfe des bois). Multiplié par les buffs.
 - **Multiplicateur ×2**. Orc ×2,1. Contre un troll : ÷1,2. Art du critique : ×(1 + valeur / 500).
 
-## 2.4 Attaque magique 🟡
+## 2.4 Attaque magique 🟢
 
 1. **Réussir à lancer** : potentiel de lancer = `Incantation + 1,9 × Compétence de l'école` (Vie, Élément ou Mort). Lancé si `D(300 + max(0, pot − diff)) > D(300 + max(0, diff − pot))`. Un sort bien au-dessus de son niveau échoue souvent, un sort facile ne rate presque jamais.
 2. **Toucher** : `D(Vol × potentiel de lancer) > D(Vol_défenseur × PM_défenseur)`.
@@ -88,7 +88,7 @@ Posture « transperce » et flèche rapide : chance d'ignorer complètement l'ar
 4. **Critique magique** : chance = `Vol × 50 / 10 000`, donc **Vol 18 → 9 %**, bien plus fréquent qu'en physique. Multiplicateur ×2, puis divisé par `1 + Puissance_défenseur² / 1 000`.
 5. **Armure magique** : même formule que la PP, appliquée à `PM × Puissance_défenseur / 12`.
 
-## 2.5 Fin de combat 🟡
+## 2.5 Fin de combat 🟢
 
 - **Estimation des HP adverses** : précision qui dépend de la compétence Survie (et des survies spécialisées : humanoïde, bête, magique) rapportée au niveau de l'adversaire.
 - Les compétences utilisées progressent (mêlée, esquive, écoles de magie, incantation, survie, dressage).
@@ -96,7 +96,7 @@ Posture « transperce » et flèche rapide : chance d'ignorer complètement l'ar
 
 ---
 
-## 2.6 Bugs repérés dans le code d'origine 🔴
+## 2.6 Bugs repérés dans le code d'origine 🟢 (tous corrigés dans la réécriture)
 
 Les règles « officielles » et le code ne disent pas toujours la même chose. Pour chaque cas, il faut décider : corriger, ou garder le comportement réel auquel les joueurs étaient habitués.
 
@@ -113,8 +113,8 @@ Les règles « officielles » et le code ne disent pas toujours la même chose. 
 
 ---
 
-## Questions ouvertes
+## Décisions et idées
 
-1. Bugs B1 à B7 : on corrige tout, ou certains comportements étaient-ils devenus « la règle » pour les joueurs (ex. B6) ?
-2. Le critique magique (9 % à Vol 18) est 3 fois plus fréquent que le critique physique (3 % à Dex 17). Était-ce ressenti comme un déséquilibre mages contre guerriers ?
-3. Les scripts de combat : la fonctionnalité était-elle appréciée, ou trop complexe pour les nouveaux joueurs ?
+- 2026-12-17 : règles du chapitre validées. **Tous les bugs B1 à B8 sont corrigés** dans la réécriture (aucun équilibrage n'avait été décidé sur la base de ces bugs). Pour B6, l'elfe des bois passe donc à +10 % d'esquive, comme annoncé.
+- **Scripts de combat : conservés.** Ils étaient complexes mais c'était une vraie force du jeu. Piste : garder la puissance, mais améliorer l'éditeur (modèles de départ, simulateur de combat pour tester son script).
+- **Ressenti joueur : les mages perdaient souvent face aux guerriers**, malgré un critique magique plus fréquent sur le papier. À analyser lors de l'équilibrage avec un simulateur (comparer guerrier et mage à niveau égal sur des milliers de combats) avant de toucher aux formules.
