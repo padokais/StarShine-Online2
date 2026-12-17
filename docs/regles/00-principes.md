@@ -30,6 +30,9 @@ Seuils déjà identifiés à lisser :
 | XP selon l'écart de niveau | 0 XP à −5 niveaux, linéaire sans limite au-dessus | 3.2, 3.3 |
 | Partage en groupe selon la distance | 100 % jusqu’à 10 cases, puis chute à 78 % à 11 cases → smoothstep, 0 à 30 cases (validé) | 3.1 |
 | Perte d'honneur à la mort | symétrique, nulle contre un monstre de son niveau | 3.5 |
+| Facteur d'entretien des royaumes | coupé net à 0,3 et 3 → tanh en échelle log | 4.9 |
+| Taxe selon la diplomatie | escalier → `0,25 + 0,75 × (d/6)²`, 0 en guerre (règle) | 4.9 |
+| Baisse du crime | −1 par semaine → `crime × 0,9 − 0,5` | 4.9 |
 
 La liste s'allongera au fil des chapitres.
 

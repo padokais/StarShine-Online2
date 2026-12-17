@@ -69,6 +69,11 @@ Effets de la diplomatie : XP et honneur PvP (ch. 3), crime (ch. 3), taxes (4.3),
 - **Vote pondéré par le niveau** du votant.
 - Si « pour » > « contre » : roi et ministres destitués, nouvelle élection universelle le mois suivant.
 
+**Nouveau : élection obligatoire** (proposition de l'utilisateur, détail 🟡)
+- **Roi absent** : sans connexion depuis **14 jours**, le roi est déclaré absent. Le ministre de l'économie (à défaut, le ministre militaire) assure l'intérim, et une **élection universelle** a lieu le 1ᵉʳ du mois suivant.
+- **Contestation répétée** : si une révolution est lancée **2 mois de suite**, même si elle échoue, une **élection universelle** a lieu le mois suivant.
+- Dans les deux cas, le mode « nomination » choisi par le roi sortant est ignoré.
+
 ## 4.5 Grades militaires et crime 🟡
 
 Chaque **lundi** :
@@ -94,7 +99,7 @@ Chaque jour :
 
 ---
 
-## 4.8 Bugs repérés 🔴
+## 4.8 Bugs repérés 🟢 (tous corrigés)
 
 | # | Bug | Effet réel en jeu | Source |
 |---|---|---|---|
@@ -103,13 +108,38 @@ Chaque jour :
 | R3 | Mélange de `$_GET['race']` et `$race` pour le verrou de dégradation | Le **verrou de durée** après une dégradation n'est pas fiable (mal vérifié, mal enregistré chez l'autre royaume) | `roi/diplomatie.php:93-136` |
 | R4 | Moyenne géométrique calculée avec un exposant fixe de 1/11, alors que seules les races ayant des actifs sont comptées | Quand des races sont vides, la référence s'effondre et **les facteurs d'entretien explosent**, précisément dans la situation de fin de vie du jeu | `royaume.class.php:192-202` |
 
-## 4.9 Seuils à lisser (principe P4) 🟡
+## 4.9 Seuils lissés (principe P4) 🟡 (lissage accepté, courbes à valider)
 
-| Où | Seuil actuel | Piste |
-|---|---|---|
-| Facteur d'entretien | coupé net à 0,3 et 3 | courbe qui s'approche de ces bornes progressivement |
-| Taxe selon la relation | escalier, puis 0 d'un coup à la guerre | progression continue sur l'échelle 0 à 10 (la relation reste discrète, mais les marches deviennent régulières) |
-| Crime | −1 point par semaine, quel que soit le niveau de crime | décroissance proportionnelle (ex. −10 % par semaine), plus rapide pour les gros criminels |
+### Facteur d'entretien : bornes atteintes progressivement
+
+Avec `r = habitants actifs / référence` et `x = ln r` : `facteur = exp(B × tanh(x / B))`, avec `B = ln 3` si r > 1 et `B = ln(1/0,3)` si r < 1. Pente 1 autour de r = 1 (un royaume normal paie le prix normal), puis approche douce de 0,3 et de 3. Le rapprochement quotidien (+0,05 / −0,1) est conservé.
+
+| r | 0,1 | 0,2 | 0,5 | 0,8 | 1 | 1,25 | 1,5 | 2 | 3 | 5 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ancien | 0,3 | 0,3 | 0,5 | 0,8 | 1 | 1,25 | 1,5 | 2 | 3 | 3 | 3 |
+| Nouveau | 0,32 | 0,35 | 0,53 | 0,8 | 1 | 1,25 | 1,47 | 1,85 | 2,31 | 2,68 | 2,9 |
+
+Calculé une fois par jour et par royaume : aucun coût.
+
+### Taxe selon la relation : progression régulière, 0 en guerre
+
+`fraction = 0,25 + 0,75 × (d / 6)²` pour une relation d de 0 (alliance fraternelle) à 6 (mauvais termes). Son propre royaume : comme l'alliance fraternelle.
+
+| Relation | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 et plus |
+|---|---|---|---|---|---|---|---|---|
+| Ancien | 1/4 | 1/3 | 1/3 | 1/2 | 1/2 | 2/3 | 1 | 0 |
+| Nouveau | 0,25 | 0,27 | 0,33 | 0,44 | 0,58 | 0,77 | 1 | 0 |
+
+**À partir de « guerre », la taxe reste à 0** : ce n'est pas un seuil numérique mais une règle du jeu. On ne commerce pas avec un royaume en guerre, et le code le confirme (hôtel des ventes fermé à partir de la relation 7, `hotel.php:46`). Table de 11 valeurs précalculée.
+
+### Crime : décroissance proportionnelle
+
+Chaque lundi : `crime = max(0, crime × 0,9 − 0,5)`. Le terme −0,5 garantit que les petits crimes finissent par s'effacer, la partie ×0,9 fait baisser plus vite les gros criminels.
+
+| Semaine | 0 | 1 | 2 | 4 | 6 | 8 | 10 |
+|---|---|---|---|---|---|---|---|
+| Ancien (part de 20) | 20 | 19 | 18 | 16 | 14 | 12 | 10 |
+| Nouveau (part de 20) | 20 | 17,5 | 15,2 | 11,4 | 8,3 | 5,8 | 3,7 |
 
 ---
 
@@ -119,17 +149,31 @@ Constat de fin de vie : avec peu de joueurs, certaines races étaient dépeuplé
 
 Le jeu avait déjà un **mécanisme de compensation** (facteur d'entretien), mais il ne règle pas le problème de fond : un royaume à 2 joueurs ne peut ni élire un vrai gouvernement, ni tenir son territoire.
 
-Pistes à discuter :
+Pistes retenues : **1 et 2 combinées**. La fusion (3) est écartée.
+
 1. **Ouverture progressive** : le jeu démarre avec un petit nombre de races (ex. 4 à 6, bien réparties sur la carte et en diplomatie), et une nouvelle race ouvre quand la moyenne d'actifs par race dépasse un seuil. Pour éviter le va-et-vient, une race ouverte ne ferme pas (ou seulement après une longue période vide).
 2. **Fermeture à la création** : toutes les races existent, mais une race pleine (au-delà de X % des actifs) n'est plus proposée aux nouveaux joueurs.
-3. **Fusion** : des races proches (ex. humains et humains noirs, elfes des bois et hauts elfes) partagent un royaume tant que la population est faible.
+3. ~~**Fusion**~~ (écartée) : des races proches (ex. humains et humains noirs, elfes des bois et hauts elfes) partagent un royaume tant que la population est faible.
 
 ---
 
+## Décisions et idées (2026-12-17)
+
+- **Bugs R1 à R4 corrigés** : l'entretien des villes est réellement payé, les limites d'alliances et d'ennemis s'appliquent, le verrou de dégradation est fiable, la référence de population ne compte que les races ouvertes.
+- **Lissage accepté** pour les seuils de 4.9 (courbes proposées ci-dessus, à valider).
+- **Élection obligatoire** si le roi est absent ou si une révolution est lancée 2 mois de suite (4.4).
+- **Races** : ouverture progressive + fermeture à la création. Pas de fusion.
+- **Points de victoire** : servaient, selon les souvenirs de l'utilisateur, à **désigner un royaume vainqueur et terminer la partie** (logique de saisons). Règle de fin de partie à définir dans un chapitre dédié.
+- **Taxe à 0 en guerre** : conservée, cohérente avec l'interdiction de commercer avec un royaume en guerre.
+
+### Proposition : régulation des races 🟡
+
+- **Ouverture** : une nouvelle race s'ouvre quand la moyenne d'actifs par race ouverte dépasse **15**. Une race ouverte ne ferme jamais.
+- **Fermeture à la création** : une race dont la part des actifs dépasse **1,3 ×** la moyenne n'est plus proposée aux nouveaux joueurs. Elle redevient disponible sous **1,1 ×** (hystérésis, pour éviter le clignotement).
+- L'ordre d'ouverture suit la carte (capitales éloignées en premier) et un équilibre entre races « physiques » et « magiques ».
+
 ## Questions ouvertes
 
-1. Bugs R1 à R4 : on corrige tout (cohérent avec P2) ? R1 et R2 changent sensiblement l'équilibre : l'entretien des villes coûtera vraiment, et les alliances seront limitées.
-2. Les seuils de 4.9 : d'accord pour les lisser ?
-3. Races (4.10) : quelle piste te parle ? Combien de races au démarrage ?
-4. Points de victoire : à quoi servaient-ils concrètement en fin de partie (classement, victoire de saison) ?
-5. Taxe à 0 pour un ennemi en guerre : voulu (on ne taxe pas l'envahisseur) ou à revoir ?
+1. Roi absent : **14 jours** sans connexion, ça te va ? L'intérim par le ministre de l'économie aussi ?
+2. Les trois courbes de 4.9 : OK ?
+3. Races : combien au démarrage (je propose **4**), et seuils 15 actifs / 1,3× / 1,1× ?
