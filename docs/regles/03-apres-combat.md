@@ -5,7 +5,7 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 ---
 
-## 3.1 Partage en groupe 🟡
+## 3.1 Partage en groupe 🟢
 
 Groupes de **4 joueurs maximum**. Les gains (XP, stars) sont **partagés**, pas multipliés.
 
@@ -14,7 +14,7 @@ Part de chaque membre :
 - Distance ≤ 10 cases : `100 × ratio`. Au-delà : `(100 − 2 × distance) × ratio`, donc rien au-delà de 50 cases.
 - Chaque membre reçoit `gain × sa part / somme des parts`.
 
-## 3.2 Victoire contre un monstre 🟡
+## 3.2 Victoire contre un monstre 🟢
 
 **XP**
 - XP de base = valeur `xp` du monstre (en base de données).
@@ -31,7 +31,7 @@ Part de chaque membre :
 - Objet de quête : **100 %** si la quête est active, 0 % sinon.
 - Gemmes « non identifiées » tirées au hasard dans un niveau donné. Butin de boss spécifique.
 
-## 3.3 Victoire contre un joueur (PvP) 🟡
+## 3.3 Victoire contre un joueur (PvP) 🟢
 
 **XP de base** = `niv_victime × 100`, `+ 100 / (niv_victime − 2)` si niveau > 2.
 
@@ -60,11 +60,11 @@ Ajustement par membre : `× (1 + (niv_victime − niv_réf) / portée)`, avec po
 - Tuer un membre de son groupe : 0 XP.
 - Compteurs : frags pour le tueur, morts pour la victime.
 
-## 3.4 Crime 🟡 (détail au chapitre royaumes)
+## 3.4 Crime 🟢 (détail au chapitre royaumes)
 
 Attaquer un joueur d'une race en bons termes ou mieux (diplomatie ≤ 4, ou son propre royaume) donne des **points de crime** à chaque attaque : `G_crime / 10`, soit de 0,1 (bons termes) à 1,1 (son propre royaume). Une amende en cours change ce statut (bandit, criminel), et des primes peuvent être posées sur la tête des criminels.
 
-## 3.5 Mort et résurrection 🟡
+## 3.5 Mort et résurrection 🟢
 
 Sources : `mort.php`, `map_monstre::fin_defense()`
 
@@ -87,7 +87,7 @@ Une amende peut interdire la résurrection en ville. Mort-vivant : +10 % HP/MP �
 
 ---
 
-## 3.6 Bugs repérés 🔴
+## 3.6 Bugs repérés 🟢 (corrigés : le système de crime complet est activé)
 
 | # | Bug | Effet réel en jeu | Source |
 |---|---|---|---|
@@ -97,9 +97,34 @@ Une amende peut interdire la résurrection en ville. Mort-vivant : +10 % HP/MP �
 
 ---
 
-## Questions ouvertes
+## Décisions et idées (2026-12-17)
 
-1. **Crime (C1, C2)** : dans les faits, seul le petit crime par attaque fonctionnait. On réactive le système complet (crime pour meurtre, primes versées) ? Ça change pas mal la vie des « traîtres ».
-2. **Mort contre un monstre** : la perte d'honneur est symétrique. Mourir contre un monstre très faible ou très fort coûte autant, et mourir contre un monstre de son niveau ne coûte rien. Intentionnel ? On pourrait ne pénaliser que la mort contre un monstre plus faible.
-3. **Mal de résurrection** (déplacement ×2 pendant 12 h) : souvenir d'un malus trop punitif, ou bien dosé ?
-4. **XP de monstre** : 0 XP pour un monstre 5 niveaux en dessous. Ça poussait à chasser loin. C'était bien perçu ?
+- **Crime : système complet activé** (crime pour meurtre, crime sur bâtiment allié, primes versées, XP divisée pour le meurtre d'un bandit ou criminel). Barème à harmoniser au chapitre royaumes (C3).
+- **Mal de résurrection : 12 h, inchangé.**
+- **Principe P4 adopté : lisser les formules** (voir `00-principes.md`). Conséquences pour ce chapitre :
+
+### Proposition 1 : XP selon l'écart de niveau 🟡
+
+Remplacer `1 + Δ / 5` (0 à −5 niveaux, sans limite au-dessus) par une **courbe logistique** :
+
+`facteur(Δ) = 3 / (1 + 2 × 4^(−Δ / 5))`, avec Δ = niveau de la cible − niveau du joueur.
+
+| Δ | −15 | −10 | −5 | −3 | 0 | +3 | +5 | +10 | +15 |
+|---|---|---|---|---|---|---|---|---|---|
+| Ancien | 0 | 0 | 0 | 0,4 | 1 | 1,6 | 2 | 3 | 4 |
+| Nouveau | 0,02 | 0,09 | 0,33 | 0,54 | 1 | 1,6 | 2 | 2,67 | 2,91 |
+
+Identique à l'ancien autour de 0 et à +5. Ne tombe jamais à zéro. Tend vers ×3 au maximum, ce qui évite de « farmer » des cibles beaucoup trop fortes avec un groupe. Même courbe en PvE et en PvP (la portée variable du PvP disparaît).
+
+### Proposition 2 : partage en groupe selon la distance 🟡
+
+Remplacer « 100 % jusqu'à 10 cases puis `100 − 2 × distance` » par une décroissance continue : **100 % jusqu'à 10 cases, puis linéaire jusqu'à 0 % à 50 cases**, sans saut.
+
+| Distance | 10 | 11 | 20 | 30 | 40 | 50 |
+|---|---|---|---|---|---|---|
+| Ancien | 100 | 78 | 60 | 40 | 20 | 0 |
+| Nouveau | 100 | 98 | 75 | 50 | 25 | 0 |
+
+### Proposition 3 : perte d'honneur à la mort contre un monstre 🟡
+
+Seule la mort contre un monstre **plus faible** fait perdre de l'honneur : **−2 % par niveau d'écart**, 0 contre un monstre de son niveau ou plus fort. La perte est continue (pas de saut).
