@@ -114,18 +114,15 @@ Une amende peut interdire la résurrection en ville. Mort-vivant : +10 % HP/MP �
 
 Même courbe en PvE et en PvP. Implémentation : Δ est un entier, donc les facteurs sont **précalculés dans une table** (aucun calcul d'exponentielle en jeu). XP finale arrondie à l'entier inférieur.
 
-### Proposition 2 : partage en groupe selon la distance 🟡 (version 2)
+### Proposition 2 : partage en groupe selon la distance 🟢 (validée : smoothstep)
 
-Demande : décroissance plus marquée, **plus rien au-delà de 30 cases**.
-
-Proposition : 100 % jusqu'à 10 cases, puis **décroissance quadratique convexe** jusqu'à 0 % à 30 cases : `part = 100 × (1 − (d − 10) / 20)²`. La chute est forte dès qu'on s'éloigne du groupe, puis s'aplatit en arrivant à zéro.
+100 % jusqu'à 10 cases, puis courbe **smoothstep** jusqu'à 0 % à 30 cases :
+`t = (d − 10) / 20` borné entre 0 et 1, `part = 100 × (1 − (3t² − 2t³))`. Plus rien au-delà de 30 cases. Valeurs précalculées par distance (P5).
 
 | Distance | 10 | 11 | 12 | 15 | 20 | 25 | 30 |
 |---|---|---|---|---|---|---|---|
 | Ancien | 100 | 78 | 76 | 70 | 60 | 50 | 40 |
-| **Proposé** | 100 | 90 | 81 | 56 | 25 | 6 | 0 |
-
-Alternatives écartées : « smoothstep » (99 / 97 / 84 / 50 / 16 / 0, chute moins marquée au début) et parabole concave (100 / 99 / 94 / 75 / 44 / 0, tolérante jusqu'à 20 cases).
+| Nouveau | 100 | 99 | 97 | 84 | 50 | 16 | 0 |
 
 ### Proposition 3 : perte d'honneur à la mort contre un monstre 🟢
 

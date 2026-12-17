@@ -28,7 +28,7 @@ Seuils déjà identifiés à lisser :
 | Où | Seuil actuel | Chapitre |
 |---|---|---|
 | XP selon l'écart de niveau | 0 XP à −5 niveaux, linéaire sans limite au-dessus | 3.2, 3.3 |
-| Partage en groupe selon la distance | 100 % jusqu’à 10 cases, puis chute à 78 % à 11 cases → décroissance quadratique, 0 à 30 cases | 3.1 |
+| Partage en groupe selon la distance | 100 % jusqu’à 10 cases, puis chute à 78 % à 11 cases → smoothstep, 0 à 30 cases (validé) | 3.1 |
 | Perte d'honneur à la mort | symétrique, nulle contre un monstre de son niveau | 3.5 |
 
 La liste s'allongera au fil des chapitres.
