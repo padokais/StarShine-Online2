@@ -3,11 +3,13 @@
 Sources : `class/construction.class.php`, `class/placement.class.php`, `class/entitenj_constr.class.php`, `class/construction_ville.class.php`, `class/entite_cap.class.php`, `class/arme_siege.class.php`, `fonction/base.inc.php` (recupbatiment), `class/entite.class.php`, `attaque.php`, `architecture.php`, `roi/boutique_militaire.php`, `roi/point_victoire.php`, `journalier2-royaumes.php`, `sql/update_*`.
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
+**Chapitre validé le 2026-12-17** (sauf le catalogue de l'annexe, à compléter).
+
 Ce chapitre couvre les bâtiments de ville, les constructions sur la carte (bourgs, forts, tours, mines), les armes de siège, l'attaque des capitales et les points de victoire. L'économie des ressources (production, mines, marché) aura son propre chapitre.
 
 ---
 
-## 5.1 Bâtiments de ville 🟡
+## 5.1 Bâtiments de ville 🟢
 
 Chaque capitale possède des bâtiments à niveaux (mur, dresseur, enchanteur, forgeron, armurerie, écoles de combat et de magie…). Le roi les améliore avec les stars du royaume.
 
@@ -24,7 +26,7 @@ Les autres bâtiments suivent le même schéma (ex. dresseur : 500 / 1 000 / 2 0
 - **Entretien** quotidien × facteur d'entretien (ch. 4). Trésor insuffisant : bâtiment **inactif** avec une dette.
 - **Mur** : donne la protection physique de la capitale, `PP = 250 × niveau² + 1 000 × niveau` (100 si le mur est inactif), et ses caractéristiques, `30 + 5 × niveau`.
 
-## 5.2 Constructions sur la carte 🟡
+## 5.2 Constructions sur la carte 🟢
 
 Achetées par le roi à la **boutique militaire** (stars + ressources, × facteur d'entretien), stockées au dépôt du royaume, puis **posées par un joueur** qui les transporte (encombrement).
 
@@ -46,14 +48,14 @@ Achetées par le roi à la **boutique militaire** (stars + ressources, × facteu
 
 **Améliorations temporaires** (buffs de bâtiment) : objets achetés par le roi, posés sur une construction amie (protection physique ou magique, évitement, production, vision, précision et dégâts des armes de siège, coût de téléportation) ou ennemie (versions négatives). 4 niveaux chacun (+10/20/30/40 % ou +20/40/60/80 %), durée 3 ou 7 jours.
 
-## 5.3 Attaquer une construction 🟡
+## 5.3 Attaquer une construction 🟢
 
 - Un joueur attaque une construction comme un monstre : **10 PA** (20 en convalescence), combat normal de 10 rounds (ch. 2). Un tir d'arme de siège, lui, se joue en **1 round**.
 - Caractéristiques de la construction : toutes égales à sa valeur `carac` (× avancement pour un chantier). **Esquive = 100 × carac** (bâtiment) ou **40 × carac** (arme de siège).
 - Détruite : elle disparaît, et le royaume de l'attaquant gagne ses **points de victoire** × multiplicateur (5.6).
 - Un **tir d'arme de siège** met la construction visée en état **« Assiégé »** pendant 3 jours : son propriétaire ne peut plus la démonter.
 
-## 5.4 Armes de siège 🟡
+## 5.4 Armes de siège 🟢
 
 - Utilisables par un joueur de leur royaume, **à 3 cases au plus** pour les gérer, depuis la case pour tirer.
 - **Un tir ne coûte pas de PA** (seulement en convalescence : 10 PA). Il est limité par le **temps de rechargement** propre à chaque arme.
@@ -61,7 +63,7 @@ Achetées par le roi à la **boutique militaire** (stars + ressources, × facteu
 - **Précision** = `précision de l'arme × (1 + architecture du tireur / 100)`. Dégâts selon l'arme, avec un facteur distinct contre les bâtiments et contre les autres armes de siège.
 - **Portée** propre à chaque arme.
 
-## 5.5 Attaquer une capitale 🟡
+## 5.5 Attaquer une capitale 🟢
 
 Seules les armes de siège attaquent une capitale. La capitale a **30 000 HP**, des caractéristiques `30 + 5 × niveau du mur` et la PP de son mur.
 
@@ -70,7 +72,7 @@ Seules les armes de siège attaquent une capitale. La capitale a **30 000 HP**, 
 2. Sinon, si la ville a des **bâtiments** encore debout, un bâtiment tiré au hasard perd des HP. À 0 HP, il **perd un niveau** (ou devient inactif au niveau 1). L'attaquant gagne `niveau²` points de victoire (1 pour un bâtiment rendu inactif).
 3. Sinon, c'est le **cœur de la ville** qui perd des HP. À 0 : **capitale rasée pendant 31 jours** (résurrection à 5 %, ch. 3, fonctions du royaume bloquées), l'attaquant gagne **100 points de victoire** × multiplicateur. Au bout des 31 jours, la capitale revient à 30 000 HP.
 
-## 5.6 Points de victoire 🟡
+## 5.6 Points de victoire 🟢
 
 - **Gains** :
   - chaque jour, +1 par case d'un type particulier (type 3 sur la carte) contrôlée ;
@@ -83,7 +85,7 @@ Seules les armes de siège attaquent une capitale. La capitale a **30 000 HP**, 
 
 ---
 
-## 5.7 Bugs repérés 🔴
+## 5.7 Bugs repérés 🟢 (tous corrigés)
 
 | # | Bug | Effet réel en jeu | Source |
 |---|---|---|---|
@@ -97,7 +99,7 @@ Seules les armes de siège attaquent une capitale. La capitale a **30 000 HP**, 
 
 **Données manquantes** : la liste complète des constructions (forts, tours, armes de siège : HP, PP, PM, carac, portée, rechargement, coût) n'existe pas dans les fichiers SQL conservés. Seuls les extracteurs, les ruines de quête et le bélier d'entraînement y figurent. Il faudra **reconstituer ce catalogue** (souvenirs, forum, captures).
 
-## 5.8 Seuils à lisser (principe P4) 🟡
+## 5.8 Seuils à lisser (principe P4) 🟢
 
 | Où | Seuil actuel | Piste |
 |---|---|---|
@@ -107,9 +109,48 @@ Seules les armes de siège attaquent une capitale. La capitale a **30 000 HP**, 
 
 ---
 
+## Décisions et idées (2026-12-17)
+
+- **Bugs S1 à S7 corrigés.**
+- **Tir d'arme de siège à 0 PA**, limité par le rechargement : conservé.
+- **Capitale rasée : reconstruction progressive** sur les 31 jours, au lieu d'un retour d'un coup à 30 000 HP :
+  - `HP = 30 000 × (3t² − 2t³)`, avec `t` = temps écoulé / 31 jours (smoothstep, comme le partage en groupe) ;
+  - le **taux de résurrection** en capitale suit les HP : `5 % + 15 % × HP / 30 000` (5 % juste après la destruction, 20 % une fois reconstruite) ;
+  - la capitale reste attaquable pendant la reconstruction. Retombée à 0, la période de 31 jours repart de zéro.
+- **Dégâts sur la ville** : tirage pondéré par ce qui reste, au lieu de l'ordre strict ressources → bâtiments → cœur. Formule à proposer avec le simulateur.
+- **Progression des armes de siège** (souvenir de l'utilisateur) : rechargement, coût, temps de construction et force **croissants** d'une arme à l'autre. Même logique pour les forts et les tours (annexe).
+
+---
+
+## Annexe : catalogue des constructions (reconstitution partielle) 🟡
+
+Fragments retrouvés dans les mises à jour SQL. L'identifiant ↔ nom est **déduit** de l'ordre des noms (`update_20131018.sql`) et des images (`update_bastien.sql`) ; ce qui est marqué « ? » est une hypothèse.
+
+| Id | Nom | Carac | HP | PP | PM | Temps min. | PV | Autres |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Poste avancé ? | | 5 000 | | 300 | | | |
+| 2 | Fortin | 35 | 20 000 | 2 000 | | 1 j | 5 | |
+| 3 | Fort | 40 | 30 000 | 6 000 | | 2 j | 10 | |
+| 4 | Forteresse | 45 | 40 000 | 7 500 | | 4 j | 20 | |
+| 6 | Tour de guet | | 1 500 | 500 | 150 | | | vision |
+| 7 | Tour de garde | 15 | 3 000 | 1 000 | 300 | 1 j | | |
+| 8 | Tour de mages | 15 | 3 000 | 200 | 1 500 | 1 j | | +15 % toucher à distance, +25 % lancement de sort, +1 portée bâton |
+| 9 | Tour d'archers | | | | | 1 j | | +30 % toucher à distance, +15 % lancement de sort, +1 portée arc |
+| 10 | Bourgade ? | 25 | 4 000 | 500 | 200 | | 4 | 1 mine |
+| 11 | Bourg ? | 27 | 10 000 | 1 000 | 300 | | 8 | 2 mines |
+| 12 | Grand bourg ? | 30 | 20 000 | 1 500 | 400 | | 12 | 4 mines |
+| 14–16 | Murs sur la carte ? (palissade → grande muraille) | | | | | 1 j / 2 j / 4 j | | |
+| 17 | Bélier | 10 | 2 500 | 1 000 | 150 | 4 h | | |
+| 18 | Catapulte | 15 | | 1 000 | 500 | 6 h | | |
+| 19 | Trébuchet | 20 | | | 700 | | | dégâts contre bâtiments : 1 000 |
+| 20 | Baliste | 10 | 2 000 | 1 000 | 140 | 4 h | | |
+| 21 | Drapeau ? | | | 1 000 | 300 | | | |
+| 22 | Étendard ? | | | 1 500 | 1 200 | | | |
+| 23 | Grand étendard ? | | | 2 000 | 1 600 | | | |
+| 24–26 | Extracteur I à III | 15–17 | 5 000 / 7 500 / 9 000 | 2 000 / 3 000 / 4 000 | 1 000 / 1 500 / 2 000 | | | ×5 / ×10 / ×20 ressources |
+
+Manquent surtout : **coût, entretien, temps de construction, rechargement, portée, précision et dégâts** des armes de siège. Proposition : les compléter par une **progression géométrique** (×1,5 à ×2 d'un échelon à l'autre) calée sur les valeurs connues, puis ajuster avec le simulateur.
+
 ## Questions ouvertes
 
-1. Bugs S1 à S7 : on corrige tout ?
-2. **Tir d'arme de siège à 0 PA** (limité par le rechargement) : c'était voulu ? Le commentaire du code parle de rechargement, mais les deux branches retirent des PA (0 en pratique).
-3. Capitale rasée : reconstruction progressive au lieu du retour d'un coup à 30 000 HP ?
-4. Te souviens-tu des **armes de siège** et de leurs différences (bélier au contact, trébuchet à longue portée…) ou des forts et tours ? Sinon, je proposerai un catalogue cohérent à valider.
+1. Les noms « Bourgade / Bourg / Grand bourg » et l'ordre des armes de siège te rappellent-ils quelque chose ? (La baliste semble être une arme légère, peut-être anti-armes de siège.)
