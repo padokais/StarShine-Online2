@@ -3,7 +3,7 @@
 Sources : `journalier4.php` (production, famine), `inc/ressource.inc.php`, `journalier2-royaumes.php` (entretien), `class/royaume.class.php` (consommation), `hotel.php`, `class/objet_invent.class.php` (mise en vente), `roi/bourse.php`, `journalier2-encheres.php`.
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
-**Chapitre validé le 2026-12-17** (courbe de famine à confirmer).
+**Chapitre validé le 2026-12-17.**
 
 ---
 
@@ -99,21 +99,21 @@ Plus généralement, ces pages lisaient les paramètres de l'adresse sans contr�
 - **Bugs E1 à E7 corrigés.**
 - **Production : par paquets de 10 cases, inchangée.** 10 cases ou rien : choix de jeu, pas un seuil à lisser.
 - **Famine : dureté voulue** (il y a toujours au moins un royaume en famine), mais **évolution bien lissée** :
-  - cible lissée : `25 × (1 − e^(−2 × manque / consommation))` ;
+  - cible lissée (variante dure, validée) : `25 × (1 − e^(−3 × manque / consommation))` ;
   - **le malus s'approche de sa cible de 30 % de l'écart chaque jour**, à la hausse comme à la baisse (cible 0 quand le royaume est nourri). Cette règle remplace la formule en arc tangente (bug E7) et le −3 % par jour fixe ;
   - malus arrondi au dixième, retiré sous 0,5 %.
 - **Facteur de stock** (consommation) : bornes 0,7 et 1,5 approchées en douceur, comme le facteur d'entretien.
-- **Hôtel des ventes** : annonces et offres d'achat **expirent après 30 jours** (l'objet ou les stars reviennent au propriétaire). Au retrait, **la moitié de la taxe est remboursée** (proposition).
+- **Hôtel des ventes** : annonces et offres d'achat **expirent après 30 jours** (l'objet ou les stars reviennent au propriétaire). Au retrait, **la moitié de la taxe est remboursée** (validé).
 - **Bourse interdite entre royaumes en guerre ou pire**, comme l'hôtel des ventes.
 
-### Courbes de famine proposées 🟡
+### Courbes de famine 🟢
 
 Cible selon la part de nourriture manquante :
 
 | Manque | 5 % | 10 % | 25 % | 50 % | 100 % |
 |---|---|---|---|---|---|
 | Ancien | 2 % | 5 % | 12 % | 25 % | 25 % |
-| Nouveau | 2,4 % | 4,5 % | 9,8 % | 15,8 % | 21,6 % |
+| Nouveau (validé) | 3,5 % | 6,5 % | 13,3 % | 19,4 % | 23,8 % |
 
 Sortie de famine depuis 25 % (royaume de nouveau nourri) :
 
@@ -126,5 +126,4 @@ La sortie est plus rapide au début et plus douce à la fin. L'entrée suit la m
 
 ## Questions ouvertes
 
-1. Courbes de famine ci-dessus : OK ? (On peut régler la vitesse : 30 % de l'écart par jour.)
-2. Remboursement de la moitié de la taxe au retrait d'une annonce : OK ?
+Aucune.
