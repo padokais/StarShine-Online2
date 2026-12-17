@@ -70,7 +70,9 @@ Effets de la diplomatie : XP et honneur PvP (ch. 3), crime (ch. 3), taxes (4.3),
 - Si « pour » > « contre » : roi et ministres destitués, nouvelle élection universelle le mois suivant.
 
 **Nouveau : élection obligatoire** (proposition de l'utilisateur, détail 🟡)
-- **Roi absent** : sans connexion depuis **14 jours**, le roi est déclaré absent. Le ministre de l'économie (à défaut, le ministre militaire) assure l'intérim, et une **élection universelle** a lieu le 1ᵉʳ du mois suivant.
+- **Congé déclaré** : le roi peut déclarer une absence (vacances) de **30 jours au plus**. Le ministre de l'économie (à défaut, le ministre militaire) assure l'intérim avec les pleins pouvoirs. Pas d'élection.
+- **Intérim automatique** : sans connexion ni congé déclaré depuis **14 jours**, l'intérim démarre de lui-même.
+- **Roi absent** : après **30 jours** sans connexion (ou à la fin d'un congé non suivi d'un retour), **élection universelle** le 1ᵉʳ du mois suivant.
 - **Contestation répétée** : si une révolution est lancée **2 mois de suite**, même si elle échoue, une **élection universelle** a lieu le mois suivant.
 - Dans les deux cas, le mode « nomination » choisi par le roi sortant est ignoré.
 
@@ -132,12 +134,11 @@ Calculé une fois par jour et par royaume : aucun coût.
 
 **À partir de « guerre », la taxe reste à 0** : ce n'est pas un seuil numérique mais une règle du jeu. On ne commerce pas avec un royaume en guerre, et le code le confirme (hôtel des ventes fermé à partir de la relation 7, `hotel.php:46`). Table de 11 valeurs précalculée.
 
-### Crime : décroissance proportionnelle
+### Crime : −1 point par semaine, inchangé 🟢
 
-Chaque lundi : `crime = max(0, crime × 0,9 − 0,5)`. Le terme −0,5 garantit que les petits crimes finissent par s'effacer, la partie ×0,9 fait baisser plus vite les gros criminels.
+Proposition de décroissance proportionnelle **refusée** : un gros criminel ne doit pas être blanchi plus vite. On garde −1 point par semaine.
 
-| Semaine | 0 | 1 | 2 | 4 | 6 | 8 | 10 |
-|---|---|---|---|---|---|---|---|
+---|---|---|---|---|---|---|---|
 | Ancien (part de 20) | 20 | 19 | 18 | 16 | 14 | 12 | 10 |
 | Nouveau (part de 20) | 20 | 17,5 | 15,2 | 11,4 | 8,3 | 5,8 | 3,7 |
 
@@ -160,7 +161,7 @@ Pistes retenues : **1 et 2 combinées**. La fusion (3) est écartée.
 ## Décisions et idées (2026-12-17)
 
 - **Bugs R1 à R4 corrigés** : l'entretien des villes est réellement payé, les limites d'alliances et d'ennemis s'appliquent, le verrou de dégradation est fiable, la référence de population ne compte que les races ouvertes.
-- **Lissage accepté** pour les seuils de 4.9 (courbes proposées ci-dessus, à valider).
+- **Lissage validé** pour l'entretien et la taxe (4.9). **Crime : −1 par semaine conservé.**
 - **Élection obligatoire** si le roi est absent ou si une révolution est lancée 2 mois de suite (4.4).
 - **Races** : ouverture progressive + fermeture à la création. Pas de fusion.
 - **Points de victoire** : servaient, selon les souvenirs de l'utilisateur, à **désigner un royaume vainqueur et terminer la partie** (logique de saisons). Règle de fin de partie à définir dans un chapitre dédié.
@@ -168,12 +169,26 @@ Pistes retenues : **1 et 2 combinées**. La fusion (3) est écartée.
 
 ### Proposition : régulation des races 🟡
 
-- **Ouverture** : une nouvelle race s'ouvre quand la moyenne d'actifs par race ouverte dépasse **15**. Une race ouverte ne ferme jamais.
-- **Fermeture à la création** : une race dont la part des actifs dépasse **1,3 ×** la moyenne n'est plus proposée aux nouveaux joueurs. Elle redevient disponible sous **1,1 ×** (hystérésis, pour éviter le clignotement).
-- L'ordre d'ouverture suit la carte (capitales éloignées en premier) et un équilibre entre races « physiques » et « magiques ».
+**4 races au démarrage** (validé).
+
+**Ne compter que les vrais joueurs** (contre les inscriptions-désinscriptions) :
+- Un joueur compte comme **actif** s'il a un compte de plus de **14 jours**, un niveau minimal (ex. 3) et au moins une connexion sur **4 jours différents** dans les 14 derniers jours.
+- L'ouverture d'une race se décide sur la **moyenne des 4 dernières semaines**, pas sur un pic.
+- **Changement de race** : impossible pendant 30 jours après la création, et coûteux ensuite. Recréer un personnage efface tout (pas de retour gratuit).
+- **Un compte par personne** : détection de multicomptes (même adresse, même navigateur), sanction à définir.
+
+**Ouverture et fermeture** :
+- Une nouvelle race ouvre quand la moyenne (sur 4 semaines) dépasse **15 actifs par race ouverte**. Une race ouverte ne ferme jamais.
+- Une race n'est plus proposée aux nouveaux joueurs au-delà de **1,3 ×** la moyenne, et redevient disponible sous **1,1 ×**.
+
+**Carte** :
+- Le territoire d'une race fermée est une **zone neutre** : chacun peut y chasser et y poser des drapeaux, ce qui évite qu'une race soit isolée derrière des territoires vides.
+- Les 4 races de départ sont choisies pour être **réparties sur la carte** (pas toutes dans un coin) et pour équilibrer races physiques et magiques.
+- Quand une race ouvre, sa capitale apparaît, et les drapeaux posés par d'autres royaumes autour de sa capitale (rayon à définir) redeviennent neutres.
+- Évolution plus large de la carte (routes, passages, refonte des zones isolées) : à traiter dans un chapitre « carte ».
 
 ## Questions ouvertes
 
-1. Roi absent : **14 jours** sans connexion, ça te va ? L'intérim par le ministre de l'économie aussi ?
-2. Les trois courbes de 4.9 : OK ?
-3. Races : combien au démarrage (je propose **4**), et seuils 15 actifs / 1,3× / 1,1× ?
+1. Congé déclaré jusqu'à 30 jours, intérim automatique à 14 jours, élection forcée à 30 jours : OK ?
+2. Critères d'« actif » et verrous anti-abus ci-dessus : OK ?
+3. Quelles 4 races au démarrage (selon la carte) ?

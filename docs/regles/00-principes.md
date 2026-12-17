@@ -32,7 +32,6 @@ Seuils déjà identifiés à lisser :
 | Perte d'honneur à la mort | symétrique, nulle contre un monstre de son niveau | 3.5 |
 | Facteur d'entretien des royaumes | coupé net à 0,3 et 3 → tanh en échelle log | 4.9 |
 | Taxe selon la diplomatie | escalier → `0,25 + 0,75 × (d/6)²`, 0 en guerre (règle) | 4.9 |
-| Baisse du crime | −1 par semaine → `crime × 0,9 − 0,5` | 4.9 |
 
 La liste s'allongera au fil des chapitres.
 
