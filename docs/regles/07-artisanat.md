@@ -3,7 +3,7 @@
 Sources : `fonction/base.inc.php` (augmentation_competence), `livre.php` (alchimie, forge), `class/craft_recette.class.php`, `class/comp_sort.class.php` (test_potentiel), `class/objet_invent.class.php` (identification), `class/objet_equip.class.php` (slots, gemmes), `architecture.php` (ch. 5).
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
-**Règles 7.1 à 7.7 validées le 2026-12-18.** Reste à discuter : rendre l'artisanat plus intéressant (7.8).
+**Chapitre validé le 2026-12-18.**
 
 ---
 
@@ -70,17 +70,40 @@ Courbe déjà continue.
 
 ---
 
-## 7.8 Rendre l'artisanat plus intéressant 🟡
+## 7.8 Rendre l'artisanat plus intéressant 🟢 (toutes les pistes retenues)
 
-Constat de l'époque : l'artisanat ne faisait pas une grosse différence. Les joueurs se spécialisaient surtout en **architecture**, pour actionner les armes de siège. Pistes, à choisir ou à combiner :
+Constat de l'époque : l'artisanat ne faisait pas une grosse différence. Les joueurs se spécialisaient surtout en **architecture**, pour actionner les armes de siège. Les cinq pistes ci-dessous sont retenues. Les valeurs chiffrées seront calibrées avec le simulateur.
 
-| # | Piste | Effet attendu |
-|---|---|---|
-| A | **Exclusivités** : certaines potions, gemmes et améliorations n'existent **que** par l'artisanat (jamais en boutique) | l'artisan devient indispensable, on lui achète à l'hôtel des ventes |
-| B | **Qualité selon la marge** : plus la compétence dépasse la difficulté, meilleur est l'objet. Bonus continu, par exemple `qualité = 1 + 0,2 × (1 − difficulté / compétence)` si réussite, plafonné à +20 % | progresser reste utile après avoir « débloqué » une recette (P4) |
-| C | **Artisanat au service du royaume** : munitions ou améliorations d'armes de siège, kits de réparation de constructions, provisions qui atténuent la famine pour un joueur | relie l'artisanat à la guerre, comme l'architecture |
-| D | **Commandes du roi** : le roi publie une commande (objet, quantité, prix payé par le trésor) ; les artisans la remplissent | débouché régulier, rôle social |
-| E | **Signature** : l'objet porte le nom de son fabricant ; achievements d'artisan | reconnaissance, réputation entre joueurs |
+### A. Exclusivités
+- Les boutiques ne vendent que les objets de base.
+- **Uniquement par l'artisanat** : les potions au-delà des plus simples, toutes les gemmes, les améliorations de forge.
+- Les artisans vendent leurs produits à l'hôtel des ventes (ch. 6.5).
+
+### B. Qualité selon la marge
+En cas de réussite, l'objet reçoit un bonus de qualité sur ses effets :
+
+`bonus = 20 % × (1 − difficulté / compétence)` si compétence > difficulté, sinon 0.
+
+| Compétence / difficulté | 1 | 1,5 | 2 | 4 | 10 |
+|---|---|---|---|---|---|
+| Bonus | 0 % | 6,7 % | 10 % | 15 % | 18 % |
+
+La courbe est continue et tend vers +20 % (P4). Le bonus est stocké sur l'objet et arrondi seulement à l'affichage.
+
+### C. Au service du royaume
+- **Munitions renforcées** (forge) : +X % de dégâts pour les N prochains tirs d'une arme de siège.
+- **Kits de réparation** (forge) : réparent une construction ; la quantité réparée suit la formule de l'architecture (ch. 5).
+- **Provisions** (alchimie) : divisent par deux le malus de famine du joueur pendant 24 h. Elles ne nourrissent pas le royaume.
+
+### D. Commandes du roi
+- Le roi publie une commande : objet, quantité, prix unitaire.
+- Le prix total est **réservé tout de suite** sur le trésor (pas de commande sans fonds).
+- Les artisans du royaume livrent et sont payés à la livraison, sans taxe.
+- Une commande expire après 30 jours ; le reste revient au trésor.
+
+### E. Signature et reconnaissance
+- Chaque objet fabriqué porte le **nom de son fabricant**, que personne ne peut modifier.
+- **Achievements d'artisan** : nombre d'objets fabriqués, premier emplacement de niveau 3, premier bonus de qualité au-delà de 15 %, commandes du roi remplies… La liste complète sera dans le chapitre sur les quêtes et achievements.
 
 Les règles d'échec restent dures (7.7) : ces pistes augmentent le gain, pas la sécurité.
 
@@ -92,8 +115,8 @@ Les règles d'échec restent dures (7.7) : ces pistes augmentent le gain, pas la
   - K4 corrigé : l'enchâssement redevient réellement difficile (10 / 30 / 100).
   - K5 : le `chance = 0` évitait une division par zéro. Correction : `√max(valeur, 1)`. Une compétence à 0 monte comme une compétence à 1. Une compétence non apprise reste inutilisable, et le plafond de classe (0 si la classe ne l'a pas) continue de bloquer la montée.
 - **Dureté conservée** (« pas un jeu de bisounours ») : un échec d'ajout d'emplacement ferme l'objet définitivement ; chaque ingrédient a 1 chance sur 2 d'être perdu à l'échec.
-- **Artisanat à rendre plus intéressant** : pistes en 7.8.
+- **Artisanat rendu plus intéressant** : les cinq pistes de 7.8 sont retenues (exclusivités, qualité selon la marge, objets pour le royaume, commandes du roi, signature).
 
 ## Questions ouvertes
 
-1. Quelles pistes de 7.8 retenir (A à E, ou d'autres idées) ?
+Aucune.
