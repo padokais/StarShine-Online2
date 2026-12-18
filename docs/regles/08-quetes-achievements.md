@@ -132,8 +132,8 @@ Nouvelle règle pour les quêtes répétables de chasse ou de collecte :
 - **Achievements : titres purement cosmétiques.**
 - **Catalogue** : le tableau de 2013 de l'utilisateur fait référence ([annexe](08-annexe-achievements.md), [CSV](donnees/achievements-2013.csv)).
 - **Quêtes à paliers** (8.7).
+- **Annexe** : classement des propositions validé ; les noms signalés ne sont **pas renommés pour l'instant**.
 
 ## Questions ouvertes
 
-1. Annexe : d'accord avec le classement des propositions (faisables / chapitres à venir / non transposables) ?
-2. Annexe : on renomme les quelques noms et titres listés en C ?
+Aucune.

@@ -32,7 +32,7 @@ Points de détail repérés dans le tableau :
 - ids 185 à 187 sont vides ; id 188 (classe Champion) n'avait pas de statut.
 - ids 60–64 (gobelin artiste, abomination) dépendent de quêtes et d'un événement : à reprendre avec le chapitre des donjons et événements.
 
-## B. Propositions non codées (rouge et bleu dans le tableau, puis lignes sans statut) 🟡
+## B. Propositions non codées (rouge et bleu dans le tableau, puis lignes sans statut) 🟢 (classement validé)
 
 Environ 125 idées. Classement proposé :
 
@@ -55,6 +55,6 @@ Groupes 100 % (Branlette intellectuelle, Celui qui vit par l'épée) : faisables
 - **I am the swarm** (membre de l'Apokalyxte Now) : achievement honorifique, attribué à la main aux anciens membres qui reviennent.
 - **Hors jeu** (forum, Daily SSO, bugs signalés) : Tu ne feras pas de faux témoignage, Wikileaks, Reporter, « ne pas cliquer sur le lien forum ». Possibles seulement si le jeu a son propre forum.
 
-## C. Noms à revoir 🟡
+## C. Noms à revoir 🟢 (décision : on ne renomme pas pour l'instant)
 
 Quelques noms ou titres visent une personne réelle ou sont insultants : titre « DSK » (id 74), « Homophobe » (id 137), « Your mother is a whore », et le titre « raciste » (id 88). À renommer, en gardant l'humour.
