@@ -89,7 +89,7 @@ Modificateurs, appliqués dans cet ordre :
 3. ~~Diagonale : +1.~~ Supprimé : la carte devient un globe en hexagones, sans diagonale (ch. 9.6).
 4. Mal de résurrection : × effet. Maladies : ÷ ou × effet. Enracinement : + effet.
 5. Bâtiment ennemi sur la case (ex. mur) : × `augmentation_pa`.
-6. Arrondi au plus proche.
+6. Arrondi vers le bas (règle de l'ancienne ligne droite).
 7. Minimum : 2 PA.
 
 Ordre de grandeur : traverser 20 cases de plaine hors royaume coûte 80 PA (≈ 13 h de régénération si 1 PA = 10 min).
