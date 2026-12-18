@@ -7,7 +7,7 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 ---
 
-## 10.1 Ce qui existait 🟡
+## 10.1 Ce qui existait 🟢
 
 - Aucune fin de partie n'est codée. Les points de victoire **totaux** servaient seulement au classement des royaumes.
 - Gains (ch. 5.6) :
@@ -17,7 +17,7 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
   - **capitale rasée : 100**.
 - Tous ces gains sont multipliés par le coefficient de rattrapage `(100 + total du visé) / (100 + total de l'attaquant)`.
 
-## 10.2 Règle proposée par l'utilisateur 🟡
+## 10.2 Règle proposée par l'utilisateur 🟢 (seuil porté à 500)
 
 > **100 points de victoire**, puis la partie se termine dans les jours qui suivent.
 
@@ -30,11 +30,11 @@ Selon l'intention, deux réglages :
 | A | 100, comme proposé, et raser une capitale rapporte moins (par exemple 25) | il faut plusieurs grandes victoires |
 | B | seuil plus haut (par exemple 300), gains inchangés | même effet, sans toucher au ch. 5 |
 
-## 10.3 Déroulé proposé 🟡
+## 10.3 Déroulé 🟢
 
 1. **Déclenchement** : un royaume atteint le seuil de points de victoire **totaux**.
-2. **Dernière saison** : annonce à tous les joueurs. La partie se termine **N jours plus tard** (par exemple 7 jours). Les autres royaumes peuvent encore rattraper leur retard, grâce au multiplicateur.
-3. **Vainqueur** : le royaume qui a le plus de points de victoire totaux à la fin de la saison. Ce n'est pas forcément celui qui a déclenché la fin.
+2. **Vainqueur** : ce royaume, le premier à atteindre le seuil. Il est annoncé à tous les joueurs.
+3. **Épilogue** : la partie se termine 7 jours plus tard ; le vainqueur ne change plus.
 4. **Après la partie** :
    - le classement final est archivé (royaumes, joueurs, achievements) ;
    - les achievements et les titres restent attachés au **compte**, et le joueur les garde d'une partie à l'autre ;
