@@ -3,11 +3,13 @@
 Sources : `sql/map.sql` (carte de l'époque), `fonction/base.inc.php` (`type_terrain_find_all`, `cout_pa`, `cout_pa2`, `detection_distance`), `inc/ressource.inc.php`, `maree.php`, `journalier2-royaumes.php`.
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
+**Chapitre validé le 2026-12-18.** Carte : globe en hexagones, générée à chaque partie, coordonnées cachées (9.6). Les sections 9.1 à 9.3 décrivent l'ancienne carte.
+
 Décisions déjà prises au ch. 4 : races tirées au hasard à chaque partie, capitales **non figées**, espacées, avec le terrain favori de la race à proximité. Le territoire d'une race non ouverte est une zone neutre.
 
 ---
 
-## 9.1 La carte de l'époque 🟡
+## 9.1 La carte de l'époque 🟢 (référence)
 
 - **Monde principal** : environ **190 × 195 cases** (36 000 cases), avec des **bords** : on ne peut pas aller au-delà.
 - **Donjons** : sur une zone à part de la même table (au-delà de y = 200, environ 12 000 cases), dont un **donjon aquatique avec marées** (`maree.php`).
@@ -28,7 +30,7 @@ Décisions déjà prises au ch. 4 : races tirées au hasard à chaque partie, ca
 | Marais | 5 % |
 | Route | 4,6 % |
 
-## 9.2 Déplacement 🟡
+## 9.2 Déplacement 🟢 (sans diagonale, voir 9.6)
 
 Coût en PA par case :
 
@@ -40,11 +42,11 @@ Coût en PA par case :
 
 Modificateurs, dans l'ordre :
 1. −1 PA sur son propre royaume, et −1 PA avec un buff de vitesse (sans descendre sous 2) ;
-2. +1 PA en diagonale ;
+2. ~~+1 PA en diagonale~~ : supprimé, les 6 voisins d'un hexagone sont à égale distance ;
 3. multiplicateurs : mal de résurrection, maladies, enracinement, et bâtiments ennemis qui ralentissent ;
-4. arrondi, puis minimum 2 PA (3 en diagonale).
+4. arrondi, puis minimum 2 PA.
 
-## 9.3 Problèmes de l'ancienne carte 🔴
+## 9.3 Problèmes de l'ancienne carte 🟢 (tous réglés par la nouvelle carte)
 
 | # | Problème | Effet | Source |
 |---|---|---|---|
@@ -55,7 +57,7 @@ Modificateurs, dans l'ordre :
 
 ---
 
-## 9.4 Proposition : une carte en globe 🟡
+## 9.4 Carte en globe : premières pistes 🟢 (remplacées par 9.6)
 
 Idée de l'utilisateur : **une carte en forme de globe**. Personne ne se retrouve dans un coin, et les **îles sont réservées aux donjons**.
 
@@ -72,7 +74,7 @@ Dans les deux cas, la distance devient `max(min(|dx|, L − |dx|), …)` : on pr
 
 **Îles** : des **océans** séparent les continents des îles. Les îles portent les donjons, et aucun drapeau ni aucune construction n'y est possible. On y accède par un **port** (bâtiment côtier) ou un portail. Le moyen d'accès sera fixé au chapitre des donjons.
 
-## 9.5 Proposition : une carte générée à chaque partie 🟡
+## 9.5 Carte générée à chaque partie 🟢
 
 Sans graphiste, on ne peut pas dessiner une belle carte à la main à chaque partie. On propose plutôt de la **générer** :
 
@@ -88,7 +90,7 @@ Sans graphiste, on ne peut pas dessiner une belle carte à la main à chaque par
 
 ---
 
-## 9.6 Proposition : un vrai globe, en hexagones 🟡
+## 9.6 Un vrai globe, en hexagones 🟢
 
 Question de l'utilisateur : faut-il garder des cases ? Il imagine un déplacement continu, sans coordonnées, où l'on se repère avec des pancartes et des décors, ce qui permettrait une carte sphérique.
 
@@ -122,9 +124,12 @@ Le serveur garde ses cases en interne : toutes les règles des chapitres précé
 
 - **Carte générée à chaque partie**, avec contrôle d'équilibre (9.5).
 - **C4** : on garde tel quel ; humains, corrompus, orcs et trolls n'ont pas de terrain favori.
-- Globe : en discussion (9.6).
+- **Globe en hexagones** (grille géodésique, n = 60, 36 002 cases ; 12 pentagones en mer ou sur les îles des donjons).
+  - Distance = nombre de pas entre hexagones. Les portées (sorts, armes de siège 1 / 2 / 4) et les rayons se comptent ainsi.
+  - Plus de diagonale ni de « +1 PA en diagonale ».
+- **Coordonnées cachées au joueur** (le serveur les garde). Repérage par pancartes, décors remarquables, lieux nommés et **repères** posés sur sa carte, partageables avec son groupe ou son royaume.
+- La zone du tutoriel (C3) est un lieu nommé de la carte générée, plus des coordonnées codées en dur.
 
 ## Questions ouvertes
 
-1. Globe en **hexagones** (9.6) plutôt qu'un déplacement continu ?
-2. **Coordonnées cachées**, remplacées par des pancartes, des lieux nommés et des repères partageables ?
+Aucune.
