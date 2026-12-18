@@ -3,9 +3,11 @@
 Sources : `class/quete.class.php`, `class/quete_etape.class.php`, `class/quete_perso.class.php`, `journalier2-quetes.php`, `bureau_quete.php`, `sql/update_v09_quetes.sql` (catalogue des quêtes), `class/achievement*.php`, `class/perso.class.php` (compteurs, `unlock_achiev`), `class/titre.class.php`, `option.php`, `sql/update_2010*.sql` à `update_2013*.sql` (catalogue des achievements).
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
+**Chapitre validé le 2026-12-18.** Catalogue des achievements : voir [l'annexe](08-annexe-achievements.md).
+
 ---
 
-## 8.1 Les quêtes 🟡
+## 8.1 Les quêtes 🟢
 
 **Catalogue récupérable** : 320 quêtes dans `update_v09_quetes.sql`, avec leurs étapes et leurs textes :
 - 200 quêtes de royaume, 119 individuelles, 1 de groupe ;
@@ -33,7 +35,7 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 **Collaboration** : solo, groupe (les kills du groupe comptent) ou royaume (les actions de tous les joueurs de la race comptent).
 
-## 8.2 Récompenses 🟡
+## 8.2 Récompenses 🟢
 
 **Pour le joueur** : objet (précis, ou tiré au hasard), stars, expérience, honneur, réputation, points de compétence, recette d'alchimie, recette de forge, achievement. Une récompense peut être un **choix au hasard** parmi plusieurs, ou dépendre de prérequis.
 - Stars : ×1,05 pour les nains, puis `× (1 + 2 % × rang du grade)`.
@@ -41,14 +43,14 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 **Pour le royaume** : stars, chacune des 7 ressources, points de victoire, objets au quartier général, et deux effets sur le monde (supprimer un type de monstre, supprimer un type de bâtiment).
 
-## 8.3 Quête de royaume hebdomadaire 🟡
+## 8.3 Quête de royaume hebdomadaire 🟢 (modifiée, voir décisions)
 
 - Chaque **lundi**, s'il n'y a pas de quête de royaume en cours : **1 chance sur 3** qu'une nouvelle apparaisse.
 - Son niveau est le **niveau de référence du serveur** (`⌈avancement / 5⌉`), et il doit correspondre **exactement** au niveau de la première étape. Sinon, pas de quête cette semaine.
 - Une seule quête de royaume à la fois, **commune à toutes les races** : c'est une course.
 - Le premier qui la finit la termine **pour tout le monde**. Seul son groupe (de sa race) reçoit les récompenses de joueur ; son royaume reçoit les récompenses de royaume.
 
-## 8.4 Achievements 🟡
+## 8.4 Achievements 🟢
 
 **Fonctionnement** :
 - Chaque achievement a un **compteur** (variable) et un **seuil**. Le compteur est mis à jour quand le joueur agit ; l'achievement est débloqué dès que le compteur atteint le seuil, une fois pour toutes.
@@ -56,7 +58,7 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 - Certains sont **secrets** : cachés tant qu'ils ne sont pas débloqués.
 - Récompense : **un titre** affiché après le nom (« Machin dit le Maçon »), avec une forme féminine si le joueur l'a choisie. Purement cosmétique.
 
-**Catalogue récupérable** : environ 93 achievements dans les fichiers SQL, par exemple :
+**Catalogue** : environ 93 achievements dans les fichiers SQL, et **195 dans le tableau de travail de 2013** fourni par l'utilisateur, qui fait référence (seuils plus récents, plus ~125 propositions non codées). Voir l'annexe. Exemples (seuils des fichiers SQL) :
 
 | Famille | Exemples (seuil) |
 |---|---|
@@ -71,7 +73,7 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 ---
 
-## 8.5 Bugs repérés 🔴
+## 8.5 Bugs repérés 🟢 (tous corrigés)
 
 ### Quêtes
 
@@ -97,7 +99,7 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 | A3 | Le ratio kills/morts n'est recalculé qu'à chaque kill, pas à chaque mort | « Haut Ratio » obtenu sur un ratio déjà dépassé | `perso.class.php:290-296` |
 | A4 | Chaque gain de stars relit les achievements en base (3 requêtes ou plus) | Lenteur | `perso.class.php:270` |
 
-## 8.6 Seuils à lisser (principe P4) 🟡
+## 8.6 Seuils à lisser (principe P4) 🟢 (propositions retenues)
 
 | Où | Seuil actuel | Piste |
 |---|---|---|
@@ -107,9 +109,31 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 ---
 
+## 8.7 Quêtes à paliers 🟢
+
+Constat de l'époque : on refaisait « tuer 10 lézards » en boucle, alors que cela ne rapportait plus rien.
+
+Nouvelle règle pour les quêtes répétables de chasse ou de collecte :
+- Une quête se fait **au plus 10 fois** à son palier. Ensuite, elle passe au palier suivant : **10 → 25 → 50 → 100** (lézards, objets…).
+- Les récompenses sont **proportionnelles à la quantité** : le palier 25 rapporte 2,5 fois le palier 10. Le gain par lézard reste le même, la quête rapporte toujours un peu mais devient longue.
+- Au palier 100, la quête reste répétable sans limite.
+- L'avancement des paliers est propre à chaque joueur et à chaque quête.
+
+---
+
+## Décisions et idées (2026-12-18)
+
+- **Bugs Q1 à Q10 et A1 à A4 corrigés.** Les 12 achievements jamais débloquables sont codés.
+- **Quête de royaume** :
+  - récompenses **partagées selon la contribution** de chaque joueur (kills, objets rapportés), avec un bonus pour celui qui la termine ;
+  - niveau le plus proche du niveau de référence (et non plus exact) ;
+  - chance d'apparition qui augmente avec les semaines sans quête : `1 − (2/3)^(semaines sans quête + 1)`, soit 33 %, 56 %, 70 %, 80 %…
+- **Seuils démesurés** recalibrés ; le tableau de 2013 sert de base.
+- **Achievements : titres purement cosmétiques.**
+- **Catalogue** : le tableau de 2013 de l'utilisateur fait référence ([annexe](08-annexe-achievements.md), [CSV](donnees/achievements-2013.csv)).
+- **Quêtes à paliers** (8.7).
+
 ## Questions ouvertes
 
-1. On corrige Q1 à Q10 et A1 à A4 ? Pour A1, cela veut dire **coder les 12 achievements** qui ne pouvaient pas être débloqués.
-2. Quête de royaume : on garde la course où le gagnant prend tout, ou on récompense aussi les contributeurs (8.6) ?
-3. Achievements : on garde des **titres uniquement cosmétiques**, ou ils donnent un petit avantage ?
-4. Te souviens-tu des achievements que **tu** as proposés ? Et en veux-tu de nouveaux, en plus de ceux d'artisan du chapitre 7 ?
+1. Annexe : d'accord avec le classement des propositions (faisables / chapitres à venir / non transposables) ?
+2. Annexe : on renomme les quelques noms et titres listés en C ?
