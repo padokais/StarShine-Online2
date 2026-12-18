@@ -86,11 +86,11 @@ Coût de base par terrain :
 Modificateurs, appliqués dans cet ordre :
 1. Sur une case de son royaume : −1 (si le coût est > 2).
 2. Buff « rapide comme le vent », enchantement « course » ou « rush » : −1 (si le coût est > 2).
-3. Diagonale : +1.
+3. ~~Diagonale : +1.~~ Supprimé : la carte devient un globe en hexagones, sans diagonale (ch. 9.6).
 4. Mal de résurrection : × effet. Maladies : ÷ ou × effet. Enracinement : + effet.
 5. Bâtiment ennemi sur la case (ex. mur) : × `augmentation_pa`.
-6. Arrondi : vers le bas en ligne droite, vers le haut en diagonale.
-7. Minimum : 2 PA (3 en diagonale).
+6. Arrondi au plus proche.
+7. Minimum : 2 PA.
 
 Ordre de grandeur : traverser 20 cases de plaine hors royaume coûte 80 PA (≈ 13 h de régénération si 1 PA = 10 min).
 
