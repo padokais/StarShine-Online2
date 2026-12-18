@@ -88,8 +88,43 @@ Sans graphiste, on ne peut pas dessiner une belle carte à la main à chaque par
 
 ---
 
+## 9.6 Proposition : un vrai globe, en hexagones 🟡
+
+Question de l'utilisateur : faut-il garder des cases ? Il imagine un déplacement continu, sans coordonnées, où l'on se repère avec des pancartes et des décors, ce qui permettrait une carte sphérique.
+
+**Les cases portent presque toutes les règles** :
+- territoire et drapeaux (ch. 4) ;
+- production par paquets de 10 cases (ch. 6) ;
+- coût en PA d'un déplacement (9.2) ;
+- portées des sorts et des armes de siège (1, 2, 4) ;
+- combats et synchros sur une même case ;
+- limite de bourgs, achievements « cases parcourues ».
+
+Un déplacement continu obligerait à tout réécrire, et toucherait aux synchros (P3).
+
+**Les deux idées se séparent pourtant** :
+
+1. **Sphère** : on peut paver une vraie sphère avec des **hexagones**. C'est une grille géodésique, comme un ballon de foot : des hexagones, plus exactement 12 pentagones.
+   - Pas de coin, pas de bord, pas de pôle : toutes les positions se valent.
+   - 6 voisins à égale distance : **plus de diagonale**, donc la règle « +1 PA en diagonale » disparaît. C'est plus lisse (P4).
+   - Taille : `10 × n² + 2` cases. Avec n = 60, on obtient **36 002 cases**, comme la carte de l'époque.
+   - Les 12 pentagones sont placés en mer ou sur les **îles des donjons**, où ils ne gênent personne.
+2. **Pas de coordonnées affichées** : on peut les cacher sur n'importe quelle grille. Le joueur se repère avec :
+   - des **pancartes** et des **décors** remarquables ;
+   - des **lieux nommés** (bourgs, forts, ruines, cols…) ;
+   - des **repères** qu'il pose sur sa carte et peut partager avec son groupe ou son royaume. Cela garde les synchros possibles (« rendez-vous au fort du Col Noir »).
+
+Le serveur garde ses cases en interne : toutes les règles des chapitres précédents restent valables.
+
+---
+
+## Décisions et idées (2026-12-18)
+
+- **Carte générée à chaque partie**, avec contrôle d'équilibre (9.5).
+- **C4** : on garde tel quel ; humains, corrompus, orcs et trolls n'ont pas de terrain favori.
+- Globe : en discussion (9.6).
+
 ## Questions ouvertes
 
-1. Globe : **A (tore)** ou **B (cylindre avec pôles glacés)** ?
-2. Carte générée à chaque partie, avec contrôle d'équilibre : d'accord ?
-3. C4 : humains, corrompus, orcs et trolls doivent-ils avoir un terrain favori ? Par exemple plaine pour les humains et marais pour les trolls, ou un autre avantage ?
+1. Globe en **hexagones** (9.6) plutôt qu'un déplacement continu ?
+2. **Coordonnées cachées**, remplacées par des pancartes, des lieux nommés et des repères partageables ?

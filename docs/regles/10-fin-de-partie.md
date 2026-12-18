@@ -3,6 +3,8 @@
 Sources : `journalier2-royaumes.php` (points de victoire quotidiens), ch. 5.6 (gains de points de victoire), `interface/interf_classements.class.php`.
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
+**Chapitre validé le 2026-12-18** (voir les décisions en fin de chapitre).
+
 ---
 
 ## 10.1 Ce qui existait 🟡
@@ -41,9 +43,13 @@ Selon l'intention, deux réglages :
 
 ---
 
+## Décisions et idées (2026-12-18)
+
+- **Seuil : 500 points de victoire totaux.** Les gains du ch. 5.6 ne changent pas : il faut plusieurs grandes victoires, ou une longue domination.
+- **Le vainqueur est le premier royaume à atteindre 500.** Il est désigné tout de suite.
+- **Épilogue** : la partie se termine dans les jours qui suivent (7 jours par défaut). Le jeu continue normalement, mais le vainqueur ne change plus. Ensuite, la partie est archivée.
+- Nouvelle partie : nouvelle carte, nouveau tirage des races, personnages remis à zéro. Les achievements et les titres restent attachés au compte.
+
 ## Questions ouvertes
 
-1. Seuil : **A** (100 points, capitale qui rapporte moins) ou **B** (seuil plus haut) ? Ou une autre idée ?
-2. Durée de la dernière saison : 7 jours ?
-3. Le vainqueur est-il celui qui a le plus de points à la fin, ou celui qui a atteint le seuil en premier ?
-4. Entre deux parties, les personnages repartent de zéro, et seuls les achievements et titres du compte sont conservés : d'accord ?
+Aucune.
