@@ -3,6 +3,8 @@
 Propositions de l'utilisateur, faites une fois la revue de l'existant terminée (2026-12-23).
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
+**Chapitre validé le 2026-12-23.**
+
 Les quêtes à plusieurs niveaux sont déjà traitées au ch. 8.7.
 
 Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœur d'une capitale. Les donjons à explorer du ch. 11 sont appelés ici **donjons-îles**.
@@ -62,7 +64,7 @@ Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœ
 - **L'épuisement s'accumule** : raser une capitale alors que l'épuisement de guerre est encore actif l'ajoute au débuff restant, sans plafond. Un royaume qui enchaîne les destructions s'épuise lui-même.
 - **Rattrapage** : le multiplicateur de points de victoire (ch. 5.6) favorise déjà le royaume en retard.
 
-## 13.4 Sièges et incursions 🟡
+## 13.4 Sièges et incursions 🟢
 
 **Assiégé** : une place forte (capitale, forteresse, fort, fortin) est **assiégée** quand son **mur tombe sous 75 % de ses PV**. Le siège prend fin quand le mur repasse au-dessus de 75 %.
 
@@ -96,7 +98,7 @@ Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœ
 - **Cibles** : les envahisseurs peuvent dégrader les **bâtiments** de l'intérieur (ch. 5 : dégradation, points de victoire), mais **jamais le temple**.
 - **Mort** : un envahisseur tué en ville ressuscite chez lui, avec le mal de résurrection.
 
-## 13.5 Le donjon de la capitale 🟡
+## 13.5 Le donjon de la capitale 🟢
 
 **Idée de l'utilisateur** : une fois la capitale rasée, son **donjon** devient accessible aux armes de siège, mais l'attaque doit coûter très très cher et durer longtemps. Le donjon contient les ressources du royaume, éventuellement le roi, les bijoux de la couronne, les femmes et les enfants.
 
@@ -115,7 +117,7 @@ Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœ
 
 **Contre l'acharnement** : après sa chute, le donjon est relevé avec la capitale et bénéficie de la même trêve.
 
-## 13.6 L'armistice et le Conseil des royaumes 🟡
+## 13.6 L'armistice et le Conseil des royaumes 🟢
 
 **Constat** : on était souvent en guerre permanente, sans issue. L'utilisateur veut un moyen de régler un conflit qui dure, **sans pour autant bloquer la destruction d'une capitale ni de son donjon**.
 
@@ -140,12 +142,12 @@ Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœ
 - **13.1** : ville en mini-carte. Il faut se déplacer pour utiliser les bâtiments. Les PNJ bougent de temps en temps. Déplacements gratuits pour les habitants, accès à certains secteurs pour les alliés. Le menu de raccourcis initialement proposé est abandonné.
 - **13.2** : défis anti-bot seulement en cas de doute (« essayons »).
 - **13.3** : débuffs acceptés. Il faut éviter l'acharnement qui démotive les joueurs : trêve de reconstruction, gains décroissants, épuisement cumulé.
-- **13.4** : siège dès que le mur passe sous 75 % de ses PV. Incursion quand le mur est à 0. Un pas coûte 5 × le coût d'une route à l'envahisseur. Mêlée de défense jusqu'à 30 tours (idée de l'utilisateur, formule à valider).
-- **13.5** : donjon de la capitale attaquable après sa chute, très cher et long (idée de l'utilisateur, détails à valider).
+- **13.4** : siège dès que le mur passe sous 75 % de ses PV. Incursion quand le mur est à 0. Un pas coûte 5 × le coût d'une route à l'envahisseur. Mêlée de défense jusqu'à 30 tours (idée de l'utilisateur ; formule `min(30, 7,5 + 2,5 × n)`, gardes et barricades validés).
+- **13.5** : donjon de la capitale attaquable après sa chute, très cher et long (idée de l'utilisateur ; pillage, joyaux, roi captif et otages validés).
 - **13.6** : régler les guerres sans fin, sans jamais bloquer la destruction d'une capitale ou d'un donjon.
+
+- **13.6 validé** : le conseil propose sans imposer, la durée est choisie dans les termes, la reddition est possible.
 
 ## Questions ouvertes
 
-1. **Mêlée de défense (13.4)** : la formule `min(30, 7,5 + 2,5 × n)` retrouve tes exemples (10, 6 × 2, 5 × 3). Te convient-elle, ainsi que les gardes et les barricades ?
-2. **Donjon (13.5)** : les quatre effets (pillage, joyaux, roi captif, otages) et leurs valeurs te conviennent-ils ?
-3. **Armistice (13.6)** : conseil qui propose sans imposer, durée choisie dans les termes, reddition possible. D'accord ?
+Aucune.
