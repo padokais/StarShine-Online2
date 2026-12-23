@@ -8,7 +8,7 @@ from django.utils import timezone
 
 from carte.combat import ActionImpossible, attaquer_monstre, ressusciter
 from carte.models import MonstreSurCarte
-from carte.peuplement import NIVEAU_MAX, niveaux_des_zones, terrains_du_monstre
+from carte.peuplement import NIVEAU_MAX, terrains_du_monstre
 from carte.services import DeplacementImpossible, deplacer, globe, nouvelle_partie
 from catalogue.importation import importer
 from catalogue.models import Monstre
@@ -40,13 +40,9 @@ class MonstresTests(TestCase):
             self.assertLessEqual(msc.monstre.niveau, NIVEAU_MAX)
             self.assertIn(msc.case.sous_terrain or msc.case.terrain, terrains_du_monstre(msc.monstre))
 
-    def test_monstres_faibles_pres_des_capitales(self):
-        zones = niveaux_des_zones(globe(60), self.partie)
-        pres = MonstreSurCarte.objects.filter(case__partie=self.partie, case__indice__in=[c for c, n in zones.items() if n <= 3])
-        loin = MonstreSurCarte.objects.filter(case__partie=self.partie, case__indice__in=[c for c, n in zones.items() if n >= 15])
-        moyenne = lambda qs: sum(m.monstre.niveau for m in qs) / max(1, qs.count())
-        self.assertLess(moyenne(pres), 6)
-        self.assertGreater(moyenne(loin), 10)
+    def test_tous_les_niveaux_partout(self):
+        niveaux = set(MonstreSurCarte.objects.filter(case__partie=self.partie).values_list("monstre__niveau", flat=True))
+        self.assertGreater(len(niveaux), 20)
 
     def test_tuer_un_lapin(self):
         # Un personnage aguerri (mêlée 60) : un débutant à 1 touche rarement un lapin.
