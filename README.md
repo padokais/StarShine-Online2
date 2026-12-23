@@ -11,6 +11,19 @@ Phase 1 : le **livre des règles** ([docs/regles/](docs/regles/)). Chaque chapit
 Phase 2 (en cours) : le **socle** du jeu.
 - Comptes : un seul personnage par compte, suivi des IP, accord des admins pour une connexion partagée, alertes de multicompte dans l'administration.
 - Création du personnage selon les règles (races, Combattant ou Magicien).
+- Catalogues d'origine importés : 194 monstres, 39 classes (prérequis, plafonds, dons), 252 constructions.
+
+## Données d'origine
+
+[donnees/catalogue/](donnees/catalogue/) contient 47 tables de référence en JSON : monstres, classes, techniques, sorts, objets, armes, armures, recettes, quêtes, PNJ, rumeurs… C'est l'état final du jeu, reconstruit à partir du dump de 2013 et des mises à jour SQL de 2013 à 2018 (dépôt d'origine), rejouées dans leur ordre d'ajout. Les accents abîmés à l'origine sont réparés.
+
+Pour reconstruire ces fichiers :
+
+```bash
+outils/mariadb_portable.sh                       # MariaDB portable, sans droits d'administrateur
+outils/reconstruire_donnees.sh ../Starshine-Online
+.venv/bin/python manage.py importer_catalogue
+```
 
 ## Lancer le jeu sur son ordinateur
 
@@ -20,6 +33,7 @@ Il faut Python 3.12 ou plus récent. Aucun droit d'administrateur n'est nécessa
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python manage.py migrate
+.venv/bin/python manage.py importer_catalogue
 .venv/bin/python manage.py createsuperuser   # compte admin
 .venv/bin/python manage.py runserver
 ```

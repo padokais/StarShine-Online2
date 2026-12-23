@@ -1,0 +1,3712 @@
+[
+ {
+  "id": 1,
+  "nom": "Epée courte bloque-lame",
+  "objet": "a2",
+  "difficulte": 20,
+  "type_bonus": "blocage",
+  "effet_bonus": 5,
+  "type_malus": "esquive",
+  "effet_malus": 5
+ },
+ {
+  "id": 2,
+  "nom": "Epée courte empoisonnée",
+  "objet": "a2",
+  "difficulte": 20,
+  "type_bonus": "poison",
+  "effet_bonus": 1,
+  "type_malus": "blocage_adv",
+  "effet_malus": 15
+ },
+ {
+  "id": 3,
+  "nom": "Epée simplifiée",
+  "objet": "a10",
+  "difficulte": 35,
+  "type_bonus": "coefficient",
+  "effet_bonus": 200,
+  "type_malus": "toucher",
+  "effet_malus": 5
+ },
+ {
+  "id": 4,
+  "nom": "Epée de réduction des domages",
+  "objet": "a10",
+  "difficulte": 35,
+  "type_bonus": "reduction",
+  "effet_bonus": 10,
+  "type_malus": "critique_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 5,
+  "nom": "Glaive bloque-lame",
+  "objet": "a11",
+  "difficulte": 55,
+  "type_bonus": "blocage",
+  "effet_bonus": 10,
+  "type_malus": "coefficient",
+  "effet_malus": 400
+ },
+ {
+  "id": 6,
+  "nom": "Glaive empoisonnée",
+  "objet": "a11",
+  "difficulte": 55,
+  "type_bonus": "poison",
+  "effet_bonus": 2,
+  "type_malus": "poison",
+  "effet_malus": 2
+ },
+ {
+  "id": 7,
+  "nom": "Epée longue simplifiée",
+  "objet": "a13",
+  "difficulte": 85,
+  "type_bonus": "coefficient",
+  "effet_bonus": 600,
+  "type_malus": "blocage",
+  "effet_malus": 30
+ },
+ {
+  "id": 8,
+  "nom": "Epée longue de réduction des domages",
+  "objet": "a13",
+  "difficulte": 85,
+  "type_bonus": "reduction",
+  "effet_bonus": 15,
+  "type_malus": "coefficient",
+  "effet_malus": 900
+ },
+ {
+  "id": 9,
+  "nom": "Falchion bloque-lame",
+  "objet": "a14",
+  "difficulte": 130,
+  "type_bonus": "blocage",
+  "effet_bonus": 15,
+  "type_malus": "toucher",
+  "effet_malus": 20
+ },
+ {
+  "id": 10,
+  "nom": "Fachion empoisonnée",
+  "objet": "a14",
+  "difficulte": 130,
+  "type_bonus": "poison",
+  "effet_bonus": 3,
+  "type_malus": "parer",
+  "effet_malus": 30
+ },
+ {
+  "id": 11,
+  "nom": "Sabre simplifiée",
+  "objet": "a15",
+  "difficulte": 200,
+  "type_bonus": "coefficient",
+  "effet_bonus": 900,
+  "type_malus": "epines",
+  "effet_malus": 15
+ },
+ {
+  "id": 12,
+  "nom": "Sabre de réduction des domages",
+  "objet": "a15",
+  "difficulte": 200,
+  "type_bonus": "reduction",
+  "effet_bonus": 20,
+  "type_malus": "blocage",
+  "effet_malus": 25
+ },
+ {
+  "id": 13,
+  "nom": "Epée batarde bloque-lame",
+  "objet": "a21",
+  "difficulte": 300,
+  "type_bonus": "blocage",
+  "effet_bonus": 20,
+  "type_malus": "esquive",
+  "effet_malus": 40
+ },
+ {
+  "id": 14,
+  "nom": "Epée batarde empoisonnée",
+  "objet": "a21",
+  "difficulte": 300,
+  "type_bonus": "poison",
+  "effet_bonus": 3,
+  "type_malus": "poison",
+  "effet_malus": 3
+ },
+ {
+  "id": 15,
+  "nom": "Epée batarde de champion simplifiée",
+  "objet": "a73",
+  "difficulte": 445,
+  "type_bonus": "coefficient",
+  "effet_bonus": 2000,
+  "type_malus": "toucher",
+  "effet_malus": 20
+ },
+ {
+  "id": 16,
+  "nom": "Epée batarde de champion de réduction des domages",
+  "objet": "a73",
+  "difficulte": 445,
+  "type_bonus": "reduction",
+  "effet_bonus": 20,
+  "type_malus": "critique_adv",
+  "effet_malus": 30
+ },
+ {
+  "id": 17,
+  "nom": "Hachette améliorée",
+  "objet": "a3",
+  "difficulte": 25,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 5,
+  "type_malus": "critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 18,
+  "nom": "Hachette anti-bouclier",
+  "objet": "a3",
+  "difficulte": 25,
+  "type_bonus": "blocage_adv",
+  "effet_bonus": 20,
+  "type_malus": "toucher",
+  "effet_malus": 5
+ },
+ {
+  "id": 19,
+  "nom": "Hache d'enchainement",
+  "objet": "a12",
+  "difficulte": 40,
+  "type_bonus": "enchainement",
+  "effet_bonus": 10,
+  "type_malus": "coefficient",
+  "effet_malus": 500
+ },
+ {
+  "id": 20,
+  "nom": "Hache vampirique",
+  "objet": "a12",
+  "difficulte": 40,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 1,
+  "type_malus": "degats_red",
+  "effet_malus": 1
+ },
+ {
+  "id": 21,
+  "nom": "Grande Hache améliorée",
+  "objet": "a16",
+  "difficulte": 65,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 10,
+  "type_malus": "blocage_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 22,
+  "nom": "Grande Hache anti-bouclier",
+  "objet": "a16",
+  "difficulte": 65,
+  "type_bonus": "blocage_adv",
+  "effet_bonus": 40,
+  "type_malus": "coefficient",
+  "effet_malus": 800
+ },
+ {
+  "id": 23,
+  "nom": "Hallebarde d'enchainement",
+  "objet": "a17",
+  "difficulte": 100,
+  "type_bonus": "enchainement",
+  "effet_bonus": 20,
+  "type_malus": "surcharge",
+  "effet_malus": 2
+ },
+ {
+  "id": 24,
+  "nom": "Hallebarde vampirique",
+  "objet": "a17",
+  "difficulte": 100,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 2,
+  "type_malus": "blocage",
+  "effet_malus": 15
+ },
+ {
+  "id": 25,
+  "nom": "Hache de guerre améliorée",
+  "objet": "a18",
+  "difficulte": 150,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 20,
+  "type_malus": "coefficient",
+  "effet_malus": 2000
+ },
+ {
+  "id": 26,
+  "nom": "Hache de guerre anti-bouclier",
+  "objet": "a18",
+  "difficulte": 150,
+  "type_bonus": "blocage_adv",
+  "effet_bonus": 20,
+  "type_malus": "reduction",
+  "effet_malus": 10
+ },
+ {
+  "id": 27,
+  "nom": "Hache de guerre naine d'enchainement",
+  "objet": "a20",
+  "difficulte": 230,
+  "type_bonus": "enchainement",
+  "effet_bonus": 30,
+  "type_malus": "degats_supp",
+  "effet_malus": 3
+ },
+ {
+  "id": 28,
+  "nom": "Hache de guerre naine vampirique",
+  "objet": "a20",
+  "difficulte": 230,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 3,
+  "type_malus": "coefficient",
+  "effet_malus": 3000
+ },
+ {
+  "id": 29,
+  "nom": "Hache de guerre troll améliorée",
+  "objet": "a19",
+  "difficulte": 345,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 30,
+  "type_malus": "toucher",
+  "effet_malus": 15
+ },
+ {
+  "id": 30,
+  "nom": "Hache de guerre troll anti-bouclier",
+  "objet": "a19",
+  "difficulte": 345,
+  "type_bonus": "blocage_adv",
+  "effet_bonus": 30,
+  "type_malus": "parer",
+  "effet_malus": 25
+ },
+ {
+  "id": 31,
+  "nom": "Hache à 2 mains améliorée",
+  "objet": "a36",
+  "difficulte": 40,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 10,
+  "type_malus": "blocage_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 32,
+  "nom": "Hache à 2 mains anti-bouclier",
+  "objet": "a36",
+  "difficulte": 40,
+  "type_bonus": "blocage_adv",
+  "effet_bonus": 25,
+  "type_malus": "toucher",
+  "effet_malus": 5
+ },
+ {
+  "id": 33,
+  "nom": "Hache à 2 mains orc d'enchainement",
+  "objet": "a37",
+  "difficulte": 65,
+  "type_bonus": "enchainement",
+  "effet_bonus": 10,
+  "type_malus": "coefficient",
+  "effet_malus": 1000
+ },
+ {
+  "id": 34,
+  "nom": "Hache à 2 mains orc vampirique",
+  "objet": "a37",
+  "difficulte": 2310,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 1,
+  "type_malus": "blocage",
+  "effet_malus": 10
+ },
+ {
+  "id": 35,
+  "nom": "Hache à 2 mains orc sanglante",
+  "objet": "a37",
+  "difficulte": 65,
+  "type_bonus": "saignement",
+  "effet_bonus": 10,
+  "type_malus": "blocage_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 36,
+  "nom": "Hache à 2 mains troll améliorée",
+  "objet": "a38",
+  "difficulte": 105,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 20,
+  "type_malus": "coefficient",
+  "effet_malus": 1200
+ },
+ {
+  "id": 37,
+  "nom": "Hache à 2 mains troll anti-bouclier",
+  "objet": "a38",
+  "difficulte": 105,
+  "type_bonus": "blocage_adv",
+  "effet_bonus": 40,
+  "type_malus": "parer",
+  "effet_malus": 10
+ },
+ {
+  "id": 38,
+  "nom": "Pourfendeur de guerre d'enchainement",
+  "objet": "a39",
+  "difficulte": 155,
+  "type_bonus": "enchainement",
+  "effet_bonus": 20,
+  "type_malus": "surcharge",
+  "effet_malus": 2
+ },
+ {
+  "id": 39,
+  "nom": "Pourfendeur de guerre vampirique",
+  "objet": "a39",
+  "difficulte": 155,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 2,
+  "type_malus": "coefficient",
+  "effet_malus": 2000
+ },
+ {
+  "id": 40,
+  "nom": "Pourfendeur de guerre sanglante",
+  "objet": "a39",
+  "difficulte": 155,
+  "type_bonus": "saignement",
+  "effet_bonus": 25,
+  "type_malus": "critique_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 41,
+  "nom": "Hache du champion améliorée",
+  "objet": "a40",
+  "difficulte": 220,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 30,
+  "type_malus": "critique",
+  "effet_malus": 20
+ },
+ {
+  "id": 42,
+  "nom": "Hache du champion anti-bouclier",
+  "objet": "a40",
+  "difficulte": 220,
+  "type_bonus": "blocage_adv",
+  "effet_bonus": 40,
+  "type_malus": "coefficient",
+  "effet_malus": 3000
+ },
+ {
+  "id": 43,
+  "nom": "Pourfendeur de champion d'enchainement",
+  "objet": "a41",
+  "difficulte": 355,
+  "type_bonus": "enchainement",
+  "effet_bonus": 30,
+  "type_malus": "degats_supp",
+  "effet_malus": 3
+ },
+ {
+  "id": 44,
+  "nom": "Pourfendeur de champion vampirique",
+  "objet": "a41",
+  "difficulte": 355,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 3,
+  "type_malus": "degats_red",
+  "effet_malus": 3
+ },
+ {
+  "id": 45,
+  "nom": "Pourfendeur de champion sanglante",
+  "objet": "a41",
+  "difficulte": 355,
+  "type_bonus": "saignement",
+  "effet_bonus": 50,
+  "type_malus": "coefficient",
+  "effet_malus": 3000
+ },
+ {
+  "id": 46,
+  "nom": "Pourfendeur de champion Orc améliorée",
+  "objet": "a72",
+  "difficulte": 460,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 40,
+  "type_malus": "toucher",
+  "effet_malus": 20
+ },
+ {
+  "id": 47,
+  "nom": "Pourfendeur de champion Orc anti-bouclier",
+  "objet": "a72",
+  "difficulte": 460,
+  "type_bonus": "blocage_adv",
+  "effet_bonus": 40,
+  "type_malus": "reduction",
+  "effet_malus": 25
+ },
+ {
+  "id": 48,
+  "nom": "Couteau amplificateur de dommages",
+  "objet": "a1",
+  "difficulte": 5,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 3,
+  "type_malus": "critique",
+  "effet_malus": 5
+ },
+ {
+  "id": 49,
+  "nom": "Couteau de précision",
+  "objet": "a1",
+  "difficulte": 5,
+  "type_bonus": "critique",
+  "effet_bonus": 15,
+  "type_malus": "toucher",
+  "effet_malus": 3
+ },
+ {
+  "id": 50,
+  "nom": "Couteau de Survie éguisé",
+  "objet": "a4",
+  "difficulte": 30,
+  "type_bonus": "eguise",
+  "effet_bonus": 2,
+  "type_malus": "blocage",
+  "effet_malus": 10
+ },
+ {
+  "id": 51,
+  "nom": "Couteau de Survie équilibré",
+  "objet": "a4",
+  "difficulte": 30,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "parer",
+  "effet_malus": 10
+ },
+ {
+  "id": 52,
+  "nom": "Dague amplificatrice de dommages",
+  "objet": "a5",
+  "difficulte": 50,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 5,
+  "type_malus": "coefficient",
+  "effet_malus": 200
+ },
+ {
+  "id": 53,
+  "nom": "Dague de précision",
+  "objet": "a5",
+  "difficulte": 50,
+  "type_bonus": "critique",
+  "effet_bonus": 15,
+  "type_malus": "anticipation",
+  "effet_malus": 2
+ },
+ {
+  "id": 54,
+  "nom": "Lame éguisée",
+  "objet": "a6",
+  "difficulte": 65,
+  "type_bonus": "eguise",
+  "effet_bonus": 7,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 55,
+  "nom": "Lame équilibrée",
+  "objet": "a6",
+  "difficulte": 65,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "coefficient",
+  "effet_malus": 400
+ },
+ {
+  "id": 56,
+  "nom": "Dague Eclatante amplificatrice de dommages",
+  "objet": "a7",
+  "difficulte": 100,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 10,
+  "type_malus": "anticipation",
+  "effet_malus": 3
+ },
+ {
+  "id": 57,
+  "nom": "Dague Eclatante de précision",
+  "objet": "a7",
+  "difficulte": 100,
+  "type_bonus": "critique",
+  "effet_bonus": 20,
+  "type_malus": "blocage",
+  "effet_malus": 20
+ },
+ {
+  "id": 58,
+  "nom": "Brise Lame éguisé",
+  "objet": "a8",
+  "difficulte": 155,
+  "type_bonus": "eguise",
+  "effet_bonus": 3,
+  "type_malus": "coefficient",
+  "effet_malus": 1300
+ },
+ {
+  "id": 59,
+  "nom": "Brise Lame équilibré",
+  "objet": "a8",
+  "difficulte": 155,
+  "type_bonus": "toucher",
+  "effet_bonus": 20,
+  "type_malus": "critique",
+  "effet_malus": 40
+ },
+ {
+  "id": 60,
+  "nom": "Dague d'assassin amplificatrice de dommages",
+  "objet": "a9",
+  "difficulte": 230,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 10,
+  "type_malus": "blocage",
+  "effet_malus": 30
+ },
+ {
+  "id": 61,
+  "nom": "Dague d'assassin de précision",
+  "objet": "a9",
+  "difficulte": 230,
+  "type_bonus": "critique",
+  "effet_bonus": 10,
+  "type_malus": "coefficient",
+  "effet_malus": 1500
+ },
+ {
+  "id": 62,
+  "nom": "Lame d'assassin éguisée",
+  "objet": "a74",
+  "difficulte": 245,
+  "type_bonus": "eguise",
+  "effet_bonus": 5,
+  "type_malus": "degats",
+  "effet_malus": 1
+ },
+ {
+  "id": 63,
+  "nom": "Lame d'assassin équilibrée",
+  "objet": "a74",
+  "difficulte": 245,
+  "type_bonus": "toucher",
+  "effet_bonus": 25,
+  "type_malus": "mult_critique",
+  "effet_malus": 20
+ },
+ {
+  "id": 64,
+  "nom": "Dague éclatante d assassin amplificatrice de domma",
+  "objet": "a75",
+  "difficulte": 500,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 15,
+  "type_malus": "toucher",
+  "effet_malus": 15
+ },
+ {
+  "id": 65,
+  "nom": "Dague éclatante d assassin de précision",
+  "objet": "a75",
+  "difficulte": 500,
+  "type_bonus": "critique",
+  "effet_bonus": 40,
+  "type_malus": "parer",
+  "effet_malus": 40
+ },
+ {
+  "id": 66,
+  "nom": "Couteau (G) amplificateur de dommages",
+  "objet": "a50",
+  "difficulte": 35,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 2,
+  "type_malus": "anticipation",
+  "effet_malus": 3
+ },
+ {
+  "id": 67,
+  "nom": "Couteau (G) éguisée",
+  "objet": "a50",
+  "difficulte": 35,
+  "type_bonus": "eguise",
+  "effet_bonus": 1,
+  "type_malus": "coefficient",
+  "effet_malus": 700
+ },
+ {
+  "id": 68,
+  "nom": "Couteau de Survie (G) de précision",
+  "objet": "a51",
+  "difficulte": 100,
+  "type_bonus": "critique",
+  "effet_bonus": 10,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 69,
+  "nom": "Couteau de Survie (G) équilibré",
+  "objet": "a51",
+  "difficulte": 100,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "coefficient",
+  "effet_malus": 900
+ },
+ {
+  "id": 70,
+  "nom": "Dague (G) amplificatrice de dommages",
+  "objet": "a52",
+  "difficulte": 180,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 4,
+  "type_malus": "parer",
+  "effet_malus": 10
+ },
+ {
+  "id": 71,
+  "nom": "Dague (G) éguisée",
+  "objet": "a52",
+  "difficulte": 180,
+  "type_bonus": "eguise",
+  "effet_bonus": 3,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 72,
+  "nom": "Lame (G) de précision",
+  "objet": "a53",
+  "difficulte": 300,
+  "type_bonus": "critique",
+  "effet_bonus": 20,
+  "type_malus": "toucher",
+  "effet_malus": 15
+ },
+ {
+  "id": 73,
+  "nom": "Lame (G) équilibrée",
+  "objet": "a53",
+  "difficulte": 300,
+  "type_bonus": "toucher",
+  "effet_bonus": 20,
+  "type_malus": "critique",
+  "effet_malus": 20
+ },
+ {
+  "id": 74,
+  "nom": "Dague éclatante (G) amplificatrice de dommages",
+  "objet": "a76",
+  "difficulte": 500,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 10,
+  "type_malus": "critique",
+  "effet_malus": 10
+ },
+ {
+  "id": 75,
+  "nom": "Dague éclatante (G) éguisée",
+  "objet": "a76",
+  "difficulte": 500,
+  "type_bonus": "eguise",
+  "effet_bonus": 4,
+  "type_malus": "degats",
+  "effet_malus": 1
+ },
+ {
+  "id": 76,
+  "nom": "Arc Simple transperceur d'armure",
+  "objet": "a22",
+  "difficulte": 10,
+  "type_bonus": "traverser",
+  "effet_bonus": 5,
+  "type_malus": "toucher",
+  "effet_malus": 2
+ },
+ {
+  "id": 77,
+  "nom": "Arc Simple de précision",
+  "objet": "a22",
+  "difficulte": 10,
+  "type_bonus": "critique",
+  "effet_bonus": 10,
+  "type_malus": "blocage_adv",
+  "effet_malus": 5
+ },
+ {
+  "id": 78,
+  "nom": "Arc déstabilisant",
+  "objet": "a23",
+  "difficulte": 30,
+  "type_bonus": "toucher_adv",
+  "effet_bonus": 5,
+  "type_malus": "anticipation",
+  "effet_malus": 3
+ },
+ {
+  "id": 79,
+  "nom": "Arc amélioré",
+  "objet": "a23",
+  "difficulte": 30,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 10,
+  "type_malus": "critique_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 80,
+  "nom": "Arc de Chasse transperceur d'armure",
+  "objet": "a24",
+  "difficulte": 40,
+  "type_bonus": "traverser",
+  "effet_bonus": 5,
+  "type_malus": "coefficient",
+  "effet_malus": 300
+ },
+ {
+  "id": 81,
+  "nom": "Arc de Chasse de précision",
+  "objet": "a24",
+  "difficulte": 40,
+  "type_bonus": "critique",
+  "effet_bonus": 25,
+  "type_malus": "malediction",
+  "effet_malus": 2
+ },
+ {
+  "id": 82,
+  "nom": "Arc Composite déstabilisant",
+  "objet": "a25",
+  "difficulte": 60,
+  "type_bonus": "toucher_adv",
+  "effet_bonus": 8,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 83,
+  "nom": "Arc Composite amélioré",
+  "objet": "a25",
+  "difficulte": 60,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 15,
+  "type_malus": "coefficient",
+  "effet_malus": 500
+ },
+ {
+  "id": 84,
+  "nom": "Arc Elfique transperceur d'armure",
+  "objet": "a26",
+  "difficulte": 85,
+  "type_bonus": "traverser",
+  "effet_bonus": 7,
+  "type_malus": "degats_supp",
+  "effet_malus": 1
+ },
+ {
+  "id": 85,
+  "nom": "Arc Elfique de précision",
+  "objet": "a26",
+  "difficulte": 85,
+  "type_bonus": "critique",
+  "effet_bonus": 40,
+  "type_malus": "anticipation",
+  "effet_malus": 3
+ },
+ {
+  "id": 86,
+  "nom": "Arc Elfique Noble déstabilisant",
+  "objet": "a27",
+  "difficulte": 130,
+  "type_bonus": "toucher_adv",
+  "effet_bonus": 11,
+  "type_malus": "coefficient",
+  "effet_malus": 1500
+ },
+ {
+  "id": 87,
+  "nom": "Arc Elfique Noble amélioré",
+  "objet": "a27",
+  "difficulte": 130,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 20,
+  "type_malus": "toucher",
+  "effet_malus": 15
+ },
+ {
+  "id": 88,
+  "nom": "Arc élémentaire transperceur d'armure",
+  "objet": "a28",
+  "difficulte": 200,
+  "type_bonus": "traverser",
+  "effet_bonus": 10,
+  "type_malus": "critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 89,
+  "nom": "Arc élémentaire de précision",
+  "objet": "a28",
+  "difficulte": 200,
+  "type_bonus": "critique",
+  "effet_bonus": 20,
+  "type_malus": "coefficient",
+  "effet_malus": 2000
+ },
+ {
+  "id": 90,
+  "nom": "Arc de chasse élémentaire déstabilisant",
+  "objet": "a69",
+  "difficulte": 305,
+  "type_bonus": "toucher_adv",
+  "effet_bonus": 14,
+  "type_malus": "degats_supp",
+  "effet_malus": 3
+ },
+ {
+  "id": 91,
+  "nom": "Arc de chasse élémentaire amélioré",
+  "objet": "a69",
+  "difficulte": 305,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 25,
+  "type_malus": "blocage_adv",
+  "effet_malus": 25
+ },
+ {
+  "id": 92,
+  "nom": "Arc de chasse composite transperceur d'armure",
+  "objet": "a70",
+  "difficulte": 465,
+  "type_bonus": "traverser",
+  "effet_bonus": 12,
+  "type_malus": "retour",
+  "effet_malus": 2
+ },
+ {
+  "id": 93,
+  "nom": "Arc de chasse composite de précision",
+  "objet": "a70",
+  "difficulte": 465,
+  "type_bonus": "critique",
+  "effet_bonus": 25,
+  "type_malus": "toucher",
+  "effet_malus": 20
+ },
+ {
+  "id": 94,
+  "nom": "Bouclier en bois bloque-lame",
+  "objet": "a29",
+  "difficulte": 20,
+  "type_bonus": "blocage",
+  "effet_bonus": 10,
+  "type_malus": "toucher",
+  "effet_malus": 5
+ },
+ {
+  "id": 95,
+  "nom": "Bouclier en bois étourdissant",
+  "objet": "a29",
+  "difficulte": 20,
+  "type_bonus": "coup_bouclier",
+  "effet_bonus": 10,
+  "type_malus": "blocage",
+  "effet_malus": 10
+ },
+ {
+  "id": 96,
+  "nom": "Bouclier épineux",
+  "objet": "a30",
+  "difficulte": 30,
+  "type_bonus": "epines",
+  "effet_bonus": 10,
+  "type_malus": "coefficient",
+  "effet_malus": 150
+ },
+ {
+  "id": 97,
+  "nom": "Bouclier amélioré",
+  "objet": "a30",
+  "difficulte": 30,
+  "type_bonus": "reduction",
+  "effet_bonus": 10,
+  "type_malus": "blocage",
+  "effet_malus": 20
+ },
+ {
+  "id": 98,
+  "nom": "Bouclier rond bloque-lame",
+  "objet": "a31",
+  "difficulte": 40,
+  "type_bonus": "blocage",
+  "effet_bonus": 20,
+  "type_malus": "blocage_etourdissant",
+  "effet_malus": 20
+ },
+ {
+  "id": 99,
+  "nom": "Bouclier rond étourdissant",
+  "objet": "a31",
+  "difficulte": 40,
+  "type_bonus": "coup_bouclier",
+  "effet_bonus": 20,
+  "type_malus": "coefficient",
+  "effet_malus": 200
+ },
+ {
+  "id": 100,
+  "nom": "Bouclier de cuivre épineux",
+  "objet": "a32",
+  "difficulte": 60,
+  "type_bonus": "epines",
+  "effet_bonus": 15,
+  "type_malus": "esquive",
+  "effet_malus": 15
+ },
+ {
+  "id": 101,
+  "nom": "Bouclier de cuivre amélioré",
+  "objet": "a32",
+  "difficulte": 60,
+  "type_bonus": "reduction",
+  "effet_bonus": 15,
+  "type_malus": "blocage",
+  "effet_malus": 20
+ },
+ {
+  "id": 102,
+  "nom": "Targe bloque-lame",
+  "objet": "a33",
+  "difficulte": 90,
+  "type_bonus": "blocage",
+  "effet_bonus": 30,
+  "type_malus": "coefficient",
+  "effet_malus": 800
+ },
+ {
+  "id": 103,
+  "nom": "Targe étourdissant",
+  "objet": "a33",
+  "difficulte": 90,
+  "type_bonus": "coup_bouclier",
+  "effet_bonus": 30,
+  "type_malus": "toucher",
+  "effet_malus": 20
+ },
+ {
+  "id": 104,
+  "nom": "Ecu épineux",
+  "objet": "a34",
+  "difficulte": 145,
+  "type_bonus": "epines",
+  "effet_bonus": 20,
+  "type_malus": "parer",
+  "effet_malus": 15
+ },
+ {
+  "id": 105,
+  "nom": "Ecu amélioré",
+  "objet": "a34",
+  "difficulte": 145,
+  "type_bonus": "reduction",
+  "effet_bonus": 20,
+  "type_malus": "coefficient",
+  "effet_malus": 1200
+ },
+ {
+  "id": 106,
+  "nom": "Bouclier de bronze bloque-lame",
+  "objet": "a35",
+  "difficulte": 245,
+  "type_bonus": "blocage",
+  "effet_bonus": 40,
+  "type_malus": "toucher",
+  "effet_malus": 20
+ },
+ {
+  "id": 107,
+  "nom": "Bouclier de bronze étourdissant",
+  "objet": "a35",
+  "difficulte": 245,
+  "type_bonus": "coup_bouclier",
+  "effet_bonus": 40,
+  "type_malus": "blocage",
+  "effet_malus": 30
+ },
+ {
+  "id": 108,
+  "nom": "Ecu en Mithril épineux",
+  "objet": "a77",
+  "difficulte": 425,
+  "type_bonus": "epines",
+  "effet_bonus": 25,
+  "type_malus": "esquive",
+  "effet_malus": 30
+ },
+ {
+  "id": 109,
+  "nom": "Ecu en Mithril améiloré",
+  "objet": "a77",
+  "difficulte": 425,
+  "type_bonus": "reduction",
+  "effet_bonus": 25,
+  "type_malus": "blocage",
+  "effet_malus": 40
+ },
+ {
+  "id": 110,
+  "nom": "Baguette de sureau améliorée",
+  "objet": "a42",
+  "difficulte": 15,
+  "type_bonus": "lancer",
+  "effet_bonus": 5,
+  "type_malus": "blocage",
+  "effet_malus": 20
+ },
+ {
+  "id": 111,
+  "nom": "Baguette de sureau de puissance",
+  "objet": "a42",
+  "difficulte": 15,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 5,
+  "type_malus": "enflamme",
+  "effet_malus": 10
+ },
+ {
+  "id": 112,
+  "nom": "Baguette de saule de mana",
+  "objet": "a43",
+  "difficulte": 30,
+  "type_bonus": "rm_mag",
+  "effet_bonus": 5,
+  "type_malus": "coefficient",
+  "effet_malus": 200
+ },
+ {
+  "id": 113,
+  "nom": "Baguette de saule amplificatrice",
+  "objet": "a43",
+  "difficulte": 30,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 3,
+  "type_malus": "lancer",
+  "effet_malus": 10
+ },
+ {
+  "id": 114,
+  "nom": "Baguette de sorbier améliorée",
+  "objet": "a44",
+  "difficulte": 40,
+  "type_bonus": "lancer",
+  "effet_bonus": 10,
+  "type_malus": "magie_etourdissante",
+  "effet_malus": 5
+ },
+ {
+  "id": 115,
+  "nom": "Baguette de sorbier de puissance",
+  "objet": "a44",
+  "difficulte": 40,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 10,
+  "type_malus": "coefficient",
+  "effet_malus": 300
+ },
+ {
+  "id": 116,
+  "nom": "Baguette de noisetier de mana",
+  "objet": "a45",
+  "difficulte": 60,
+  "type_bonus": "rm_mag",
+  "effet_bonus": 10,
+  "type_malus": "lancer",
+  "effet_malus": 15
+ },
+ {
+  "id": 117,
+  "nom": "Baguette de noisetier amplificatrice",
+  "objet": "a45",
+  "difficulte": 60,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 6,
+  "type_malus": "enflamme",
+  "effet_malus": 10
+ },
+ {
+  "id": 118,
+  "nom": "Baguette de chêne améliorée",
+  "objet": "a46",
+  "difficulte": 90,
+  "type_bonus": "lancer",
+  "effet_bonus": 5,
+  "type_malus": "coefficient",
+  "effet_malus": 1000
+ },
+ {
+  "id": 119,
+  "nom": "Baguette de chêne de puissance",
+  "objet": "a46",
+  "difficulte": 90,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 15,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 120,
+  "nom": "Baguette de gui de mana",
+  "objet": "a47",
+  "difficulte": 140,
+  "type_bonus": "rm_mag",
+  "effet_bonus": 15,
+  "type_malus": "armure",
+  "effet_malus": 20
+ },
+ {
+  "id": 121,
+  "nom": "Baguette de gui amplificatrice",
+  "objet": "a47",
+  "difficulte": 140,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 9,
+  "type_malus": "coefficient",
+  "effet_malus": 1500
+ },
+ {
+  "id": 122,
+  "nom": "Baguette de quartz améliorée",
+  "objet": "a48",
+  "difficulte": 210,
+  "type_bonus": "lancer",
+  "effet_bonus": 20,
+  "type_malus": "critique",
+  "effet_malus": 25
+ },
+ {
+  "id": 123,
+  "nom": "Baguette de quartz de puissance",
+  "objet": "a48",
+  "difficulte": 210,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 20,
+  "type_malus": "magie_etourdissante",
+  "effet_malus": 10
+ },
+ {
+  "id": 124,
+  "nom": "Baguette de topaze de mana",
+  "objet": "a49",
+  "difficulte": 330,
+  "type_bonus": "rm_mag",
+  "effet_bonus": 20,
+  "type_malus": "enflamme",
+  "effet_malus": 20
+ },
+ {
+  "id": 125,
+  "nom": "Baguette de topaze amplificatrice",
+  "objet": "a49",
+  "difficulte": 330,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 12,
+  "type_malus": "rm_mag",
+  "effet_malus": 10
+ },
+ {
+  "id": 126,
+  "nom": "Baguette de diamant améliorée",
+  "objet": "a78",
+  "difficulte": 470,
+  "type_bonus": "lancer",
+  "effet_bonus": 25,
+  "type_malus": "blocage",
+  "effet_malus": 30
+ },
+ {
+  "id": 127,
+  "nom": "Baguette de diamant de puissance",
+  "objet": "a78",
+  "difficulte": 470,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 30,
+  "type_malus": "lancer",
+  "effet_malus": 15
+ },
+ {
+  "id": 128,
+  "nom": "Bâton de sureau de mana",
+  "objet": "a54",
+  "difficulte": 30,
+  "type_bonus": "rm_mag",
+  "effet_bonus": 3,
+  "type_malus": "coefficient",
+  "effet_malus": 400
+ },
+ {
+  "id": 129,
+  "nom": "Bâton de sureau amplificateur",
+  "objet": "a54",
+  "difficulte": 15,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 4,
+  "type_malus": "lancer",
+  "effet_malus": 5
+ },
+ {
+  "id": 130,
+  "nom": "Bâton de saule améliorée",
+  "objet": "a55",
+  "difficulte": 40,
+  "type_bonus": "lancer",
+  "effet_bonus": 5,
+  "type_malus": "critique",
+  "effet_malus": 50
+ },
+ {
+  "id": 131,
+  "nom": "Bâton de saule de puissance",
+  "objet": "a55",
+  "difficulte": 40,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 10,
+  "type_malus": "coefficient",
+  "effet_malus": 300
+ },
+ {
+  "id": 132,
+  "nom": "Bâton de sorbier de mana",
+  "objet": "a56",
+  "difficulte": 55,
+  "type_bonus": "rm_mag",
+  "effet_bonus": 10,
+  "type_malus": "lancer",
+  "effet_malus": 10
+ },
+ {
+  "id": 133,
+  "nom": "Bâton de sorbier amplificateur",
+  "objet": "a56",
+  "difficulte": 55,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 8,
+  "type_malus": "enflamme",
+  "effet_malus": 10
+ },
+ {
+  "id": 134,
+  "nom": "Bâton de noisetier améliorée",
+  "objet": "a57",
+  "difficulte": 75,
+  "type_bonus": "lancer",
+  "effet_bonus": 5,
+  "type_malus": "coefficient",
+  "effet_malus": 600
+ },
+ {
+  "id": 135,
+  "nom": "Bâton de noisetier de puissance",
+  "objet": "a57",
+  "difficulte": 75,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 15,
+  "type_malus": "enflamme",
+  "effet_malus": 20
+ },
+ {
+  "id": 136,
+  "nom": "Bâton de chêne de mana",
+  "objet": "a58",
+  "difficulte": 110,
+  "type_bonus": "rm_mag",
+  "effet_bonus": 20,
+  "type_malus": "armure",
+  "effet_malus": 20
+ },
+ {
+  "id": 137,
+  "nom": "Bâton de chêne amplificateur",
+  "objet": "a58",
+  "difficulte": 110,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 12,
+  "type_malus": "coefficient",
+  "effet_malus": 1000
+ },
+ {
+  "id": 138,
+  "nom": "Bâton de gui améliorée",
+  "objet": "a59",
+  "difficulte": 170,
+  "type_bonus": "lancer",
+  "effet_bonus": 30,
+  "type_malus": "armure",
+  "effet_malus": 30
+ },
+ {
+  "id": 139,
+  "nom": "Bâton de gui de puissance",
+  "objet": "a59",
+  "difficulte": 170,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 20,
+  "type_malus": "lancer",
+  "effet_malus": 20
+ },
+ {
+  "id": 140,
+  "nom": "Bâton de quartz de mana",
+  "objet": "a79",
+  "difficulte": 260,
+  "type_bonus": "rm_mag",
+  "effet_bonus": 30,
+  "type_malus": "enflamme",
+  "effet_malus": 30
+ },
+ {
+  "id": 141,
+  "nom": "Bâton de quartz amplificateur",
+  "objet": "a79",
+  "difficulte": 260,
+  "type_bonus": "mult_critique",
+  "effet_bonus": 16,
+  "type_malus": "rm_mag",
+  "effet_malus": 15
+ },
+ {
+  "id": 142,
+  "nom": "Bâton de topaze améliorée",
+  "objet": "a80",
+  "difficulte": 460,
+  "type_bonus": "lancer",
+  "effet_bonus": 40,
+  "type_malus": "critique",
+  "effet_malus": 40
+ },
+ {
+  "id": 143,
+  "nom": "Bâton de topaze de puissance",
+  "objet": "a80",
+  "difficulte": 460,
+  "type_bonus": "degats_supp",
+  "effet_bonus": 30,
+  "type_malus": "magie_etourdissante",
+  "effet_malus": 15
+ },
+ {
+  "id": 144,
+  "nom": "Chapeau en lin anti-étourdissement",
+  "objet": "p4",
+  "difficulte": 60,
+  "type_bonus": "resiste_etourdit",
+  "effet_bonus": 10,
+  "type_malus": "pp",
+  "effet_malus": 2
+ },
+ {
+  "id": 145,
+  "nom": "Chapeau en lin amélioré",
+  "objet": "p4",
+  "difficulte": 60,
+  "type_bonus": "pp",
+  "effet_bonus": 2,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 146,
+  "nom": "Chapeau en lin de bonne qualité de précision magiq",
+  "objet": "p22",
+  "difficulte": 160,
+  "type_bonus": "critique_mag",
+  "effet_bonus": 30,
+  "type_malus": "lancer",
+  "effet_malus": 2
+ },
+ {
+  "id": 147,
+  "nom": "Chapeau en lin de bonne qualité anti-étourdissemen",
+  "objet": "p22",
+  "difficulte": 160,
+  "type_bonus": "resiste_etourdit",
+  "effet_bonus": 15,
+  "type_malus": "toucher",
+  "effet_malus": 5
+ },
+ {
+  "id": 148,
+  "nom": "Chapeau en laine amélioré",
+  "objet": "p40",
+  "difficulte": 260,
+  "type_bonus": "pp",
+  "effet_bonus": 5,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 149,
+  "nom": "Chapeau en laine de précision magique",
+  "objet": "p40",
+  "difficulte": 260,
+  "type_bonus": "critique_mag",
+  "effet_bonus": 20,
+  "type_malus": "pp",
+  "effet_malus": 10
+ },
+ {
+  "id": 150,
+  "nom": "Chapeau en laine de bonne qualité anti-étourdissem",
+  "objet": "p59",
+  "difficulte": 360,
+  "type_bonus": "resiste_etourdit",
+  "effet_bonus": 20,
+  "type_malus": "enflamme",
+  "effet_malus": 10
+ },
+ {
+  "id": 151,
+  "nom": "Chapeau en laine de bonne qualité amélioré",
+  "objet": "p59",
+  "difficulte": 360,
+  "type_bonus": "pp",
+  "effet_bonus": 10,
+  "type_malus": "critique_adv",
+  "effet_malus": 5
+ },
+ {
+  "id": 152,
+  "nom": "Chapeau en chanvre de précision magique",
+  "objet": "p77",
+  "difficulte": 460,
+  "type_bonus": "critique_mag",
+  "effet_bonus": 30,
+  "type_malus": "enflamme",
+  "effet_malus": 10
+ },
+ {
+  "id": 153,
+  "nom": "Chapeau en chanvre amélioré",
+  "objet": "p77",
+  "difficulte": 460,
+  "type_bonus": "pp",
+  "effet_bonus": 20,
+  "type_malus": "parer",
+  "effet_malus": 15
+ },
+ {
+  "id": 154,
+  "nom": "Bonnet en peau anti-étourdissement",
+  "objet": "p10",
+  "difficulte": 65,
+  "type_bonus": "resiste_etourdit",
+  "effet_bonus": 10,
+  "type_malus": "pp",
+  "effet_malus": 4
+ },
+ {
+  "id": 155,
+  "nom": "Bonnet en peau amélioré",
+  "objet": "p10",
+  "difficulte": 65,
+  "type_bonus": "pp",
+  "effet_bonus": 3,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 156,
+  "nom": "Bonnet en peau tannée de précision magique",
+  "objet": "p28",
+  "difficulte": 165,
+  "type_bonus": "critique_mag",
+  "effet_bonus": 30,
+  "type_malus": "lancer",
+  "effet_malus": 2
+ },
+ {
+  "id": 157,
+  "nom": "Bonnet en peau tannée anti-étourdissement",
+  "objet": "p28",
+  "difficulte": 165,
+  "type_bonus": "resiste_etourdit",
+  "effet_bonus": 15,
+  "type_malus": "toucher",
+  "effet_malus": 5
+ },
+ {
+  "id": 158,
+  "nom": "Bonnet en peau cloutée amélioré",
+  "objet": "p46",
+  "difficulte": 265,
+  "type_bonus": "pp",
+  "effet_bonus": 10,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 159,
+  "nom": "Bonnet en peau cloutée de précision magique",
+  "objet": "p46",
+  "difficulte": 265,
+  "type_bonus": "critique_mag",
+  "effet_bonus": 20,
+  "type_malus": "pp",
+  "effet_malus": 15
+ },
+ {
+  "id": 160,
+  "nom": "Bonnet en cuir anti-étourdissement",
+  "objet": "p65",
+  "difficulte": 365,
+  "type_bonus": "resiste_etourdit",
+  "effet_bonus": 20,
+  "type_malus": "enflamme",
+  "effet_malus": 10
+ },
+ {
+  "id": 161,
+  "nom": "Bonnet en cuir amélioré",
+  "objet": "p65",
+  "difficulte": 365,
+  "type_bonus": "pp",
+  "effet_bonus": 20,
+  "type_malus": "critique_adv",
+  "effet_malus": 7
+ },
+ {
+  "id": 162,
+  "nom": "Bonnet en cuir tanné de précision magique",
+  "objet": "p83",
+  "difficulte": 465,
+  "type_bonus": "critique_mag",
+  "effet_bonus": 30,
+  "type_malus": "enflamme",
+  "effet_malus": 10
+ },
+ {
+  "id": 163,
+  "nom": "Bonnet en cuir tanné amélioré",
+  "objet": "p83",
+  "difficulte": 465,
+  "type_bonus": "pp",
+  "effet_bonus": 40,
+  "type_malus": "parer",
+  "effet_malus": 15
+ },
+ {
+  "id": 164,
+  "nom": "Casque en fer anti-étourdissement",
+  "objet": "p16",
+  "difficulte": 70,
+  "type_bonus": "resiste_etourdit",
+  "effet_bonus": 10,
+  "type_malus": "pp",
+  "effet_malus": 10
+ },
+ {
+  "id": 165,
+  "nom": "Casque en fer amélioré",
+  "objet": "p16",
+  "difficulte": 70,
+  "type_bonus": "pp",
+  "effet_bonus": 6,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 166,
+  "nom": "Casque en fer forgé de précision magique",
+  "objet": "p34",
+  "difficulte": 170,
+  "type_bonus": "critique_mag",
+  "effet_bonus": 30,
+  "type_malus": "lancer",
+  "effet_malus": 2
+ },
+ {
+  "id": 167,
+  "nom": "Casque en fer forgé anti-étourdissement",
+  "objet": "p34",
+  "difficulte": 170,
+  "type_bonus": "resiste_etourdit",
+  "effet_bonus": 10,
+  "type_malus": "toucher",
+  "effet_malus": 5
+ },
+ {
+  "id": 168,
+  "nom": "Casque en bronze amélioré",
+  "objet": "p52",
+  "difficulte": 270,
+  "type_bonus": "pp",
+  "effet_bonus": 25,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 169,
+  "nom": "Casque en bronze de précision magique",
+  "objet": "p52",
+  "difficulte": 270,
+  "type_bonus": "critique_mag",
+  "effet_bonus": 20,
+  "type_malus": "pp",
+  "effet_malus": 40
+ },
+ {
+  "id": 170,
+  "nom": "Casque en bronze forgé anti-étourdissement",
+  "objet": "p71",
+  "difficulte": 370,
+  "type_bonus": "resiste_etourdit",
+  "effet_bonus": 15,
+  "type_malus": "enflamme",
+  "effet_malus": 10
+ },
+ {
+  "id": 171,
+  "nom": "Casque en bronze forgé amélioré",
+  "objet": "p71",
+  "difficulte": 370,
+  "type_bonus": "pp",
+  "effet_bonus": 50,
+  "type_malus": "critique_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 172,
+  "nom": "Casque en argent de précision magique",
+  "objet": "p89",
+  "difficulte": 470,
+  "type_bonus": "critique_mag",
+  "effet_bonus": 30,
+  "type_malus": "enflamme",
+  "effet_malus": 10
+ },
+ {
+  "id": 173,
+  "nom": "Casque en argent amélioré",
+  "objet": "p89",
+  "difficulte": 470,
+  "type_bonus": "pp",
+  "effet_bonus": 80,
+  "type_malus": "parer",
+  "effet_malus": 15
+ },
+ {
+  "id": 174,
+  "nom": "Chemise en lin renforcée",
+  "objet": "p6",
+  "difficulte": 85,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 5,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 3
+ },
+ {
+  "id": 175,
+  "nom": "Chemise en lin amélioré",
+  "objet": "p6",
+  "difficulte": 85,
+  "type_bonus": "pp",
+  "effet_bonus": 3,
+  "type_malus": "anticipation",
+  "effet_malus": 2
+ },
+ {
+  "id": 176,
+  "nom": "Chemise en lin de bonne qualité rembourrée",
+  "objet": "p24",
+  "difficulte": 185,
+  "type_bonus": "mult_critique_adv",
+  "effet_bonus": 3,
+  "type_malus": "anticipation",
+  "effet_malus": 3
+ },
+ {
+  "id": 177,
+  "nom": "Chemise en lin de bonne qualité renforcée",
+  "objet": "p24",
+  "difficulte": 185,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "esquive",
+  "effet_malus": 5
+ },
+ {
+  "id": 178,
+  "nom": "Chemise en laine amélioré",
+  "objet": "p42",
+  "difficulte": 285,
+  "type_bonus": "pp",
+  "effet_bonus": 10,
+  "type_malus": "esquive",
+  "effet_malus": 3
+ },
+ {
+  "id": 179,
+  "nom": "Chemise en laine rembourrée",
+  "objet": "p42",
+  "difficulte": 285,
+  "type_bonus": "mult_critique_adv",
+  "effet_bonus": 6,
+  "type_malus": "mult_critique",
+  "effet_malus": 6
+ },
+ {
+  "id": 180,
+  "nom": "Chemise en laine de bonne qualité renforcée",
+  "objet": "p60",
+  "difficulte": 385,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 181,
+  "nom": "Chemise en laine de bonne qualité améliorée",
+  "objet": "p60",
+  "difficulte": 385,
+  "type_bonus": "pp",
+  "effet_bonus": 20,
+  "type_malus": "critique_adv",
+  "effet_malus": 5
+ },
+ {
+  "id": 182,
+  "nom": "Chemise en chanvre rembourrée",
+  "objet": "p78",
+  "difficulte": 485,
+  "type_bonus": "mult_critique_adv",
+  "effet_bonus": 15,
+  "type_malus": "critique_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 183,
+  "nom": "Chemise en chanvre renforcée",
+  "objet": "p78",
+  "difficulte": 485,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 15
+ },
+ {
+  "id": 184,
+  "nom": "Gilet en peau renforcé",
+  "objet": "p12",
+  "difficulte": 90,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 5,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 3
+ },
+ {
+  "id": 185,
+  "nom": "Gilet en peau amélioré",
+  "objet": "p12",
+  "difficulte": 90,
+  "type_bonus": "pp",
+  "effet_bonus": 5,
+  "type_malus": "anticipation",
+  "effet_malus": 2
+ },
+ {
+  "id": 186,
+  "nom": "Gilet en peau tannée rembourré",
+  "objet": "p30",
+  "difficulte": 190,
+  "type_bonus": "mult_critique_adv",
+  "effet_bonus": 3,
+  "type_malus": "anticipation",
+  "effet_malus": 3
+ },
+ {
+  "id": 187,
+  "nom": "Gilet en peau tannée renforcé",
+  "objet": "p30",
+  "difficulte": 190,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "esquive",
+  "effet_malus": 5
+ },
+ {
+  "id": 188,
+  "nom": "Gilet en peau cloutée amélioré",
+  "objet": "p48",
+  "difficulte": 290,
+  "type_bonus": "pp",
+  "effet_bonus": 20,
+  "type_malus": "esquive",
+  "effet_malus": 6
+ },
+ {
+  "id": 189,
+  "nom": "Gilet en peau cloutée rembourré",
+  "objet": "p48",
+  "difficulte": 290,
+  "type_bonus": "mult_critique_adv",
+  "effet_bonus": 6,
+  "type_malus": "mult_critique",
+  "effet_malus": 6
+ },
+ {
+  "id": 190,
+  "nom": "Gilet en cuir renforcé",
+  "objet": "p66",
+  "difficulte": 390,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 191,
+  "nom": "Gilet en cuir amélioré",
+  "objet": "p66",
+  "difficulte": 390,
+  "type_bonus": "pp",
+  "effet_bonus": 40,
+  "type_malus": "critique_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 192,
+  "nom": "Gilet en cuir tanné rembourré",
+  "objet": "p84",
+  "difficulte": 490,
+  "type_bonus": "mult_critique_adv",
+  "effet_bonus": 15,
+  "type_malus": "critique_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 193,
+  "nom": "Gilet en cuir tanné renforcé",
+  "objet": "p84",
+  "difficulte": 490,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 15
+ },
+ {
+  "id": 194,
+  "nom": "Plastron en fer renforcée",
+  "objet": "p18",
+  "difficulte": 95,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 5,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 3
+ },
+ {
+  "id": 195,
+  "nom": "Plastron en fer amélioré",
+  "objet": "p18",
+  "difficulte": 95,
+  "type_bonus": "pp",
+  "effet_bonus": 12,
+  "type_malus": "anticipation",
+  "effet_malus": 2
+ },
+ {
+  "id": 196,
+  "nom": "Plastron en fer forgé rembourré",
+  "objet": "p36",
+  "difficulte": 195,
+  "type_bonus": "mult_critique_adv",
+  "effet_bonus": 3,
+  "type_malus": "anticipation",
+  "effet_malus": 3
+ },
+ {
+  "id": 197,
+  "nom": "Plastron en fer forgé renforcé",
+  "objet": "p36",
+  "difficulte": 195,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "esquive",
+  "effet_malus": 5
+ },
+ {
+  "id": 198,
+  "nom": "Plastron en bronze amélioré",
+  "objet": "p54",
+  "difficulte": 295,
+  "type_bonus": "pp",
+  "effet_bonus": 50,
+  "type_malus": "esquive",
+  "effet_malus": 9
+ },
+ {
+  "id": 199,
+  "nom": "Plastron en bronze rembourré",
+  "objet": "p54",
+  "difficulte": 295,
+  "type_bonus": "mult_critique_adv",
+  "effet_bonus": 6,
+  "type_malus": "mult_critique",
+  "effet_malus": 6
+ },
+ {
+  "id": 200,
+  "nom": "Plastron en bronze forgé renforcé",
+  "objet": "p72",
+  "difficulte": 395,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 201,
+  "nom": "Plastron en bronze forgé amélioré",
+  "objet": "p72",
+  "difficulte": 395,
+  "type_bonus": "pp",
+  "effet_bonus": 100,
+  "type_malus": "critique_adv",
+  "effet_malus": 15
+ },
+ {
+  "id": 202,
+  "nom": "Plastron en argent rembourré",
+  "objet": "p90",
+  "difficulte": 495,
+  "type_bonus": "mult_critique_adv",
+  "effet_bonus": 15,
+  "type_malus": "critique_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 203,
+  "nom": "Plastron en argent renforcé",
+  "objet": "p90",
+  "difficulte": 495,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 15
+ },
+ {
+  "id": 204,
+  "nom": "Gants en lin améliorés",
+  "objet": "p3",
+  "difficulte": 35,
+  "type_bonus": "pp",
+  "effet_bonus": 1,
+  "type_malus": "maladresse",
+  "effet_malus": 2
+ },
+ {
+  "id": 205,
+  "nom": "Gants en lin d'attaque",
+  "objet": "p3",
+  "difficulte": 35,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 206,
+  "nom": "Gants en lin de bonne qualité d'escrime",
+  "objet": "p21",
+  "difficulte": 135,
+  "type_bonus": "critique_phys",
+  "effet_bonus": 10,
+  "type_malus": "blocage_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 207,
+  "nom": "Gants en lin de bonne qualité améliorés",
+  "objet": "p21",
+  "difficulte": 135,
+  "type_bonus": "pp",
+  "effet_bonus": 2,
+  "type_malus": "critique",
+  "effet_malus": 5
+ },
+ {
+  "id": 208,
+  "nom": "Gants en laine d'attaque",
+  "objet": "p39",
+  "difficulte": 10,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "critique",
+  "effet_malus": 30
+ },
+ {
+  "id": 209,
+  "nom": "Gants en laine d'escrime",
+  "objet": "p39",
+  "difficulte": 235,
+  "type_bonus": "critique_phys",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 6
+ },
+ {
+  "id": 210,
+  "nom": "Gants en laine de bonne qualité améliorés",
+  "objet": "p58",
+  "difficulte": 335,
+  "type_bonus": "pp",
+  "effet_bonus": 8,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 211,
+  "nom": "Gants en laine de bonne qualité d'attaque",
+  "objet": "p58",
+  "difficulte": 335,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 10
+ },
+ {
+  "id": 212,
+  "nom": "Gants en chanvre d'escrime",
+  "objet": "p76",
+  "difficulte": 435,
+  "type_bonus": "critique_phys",
+  "effet_bonus": 20,
+  "type_malus": "mirroir_critique",
+  "effet_malus": 10
+ },
+ {
+  "id": 213,
+  "nom": "Gants en chanvre améliorés",
+  "objet": "p76",
+  "difficulte": 435,
+  "type_bonus": "pp",
+  "effet_bonus": 16,
+  "type_malus": "maladresse",
+  "effet_malus": 5
+ },
+ {
+  "id": 214,
+  "nom": "Gants en peau améliorés",
+  "objet": "p9",
+  "difficulte": 40,
+  "type_bonus": "pp",
+  "effet_bonus": 2,
+  "type_malus": "maladresse",
+  "effet_malus": 2
+ },
+ {
+  "id": 215,
+  "nom": "Gants en peau d'attaque",
+  "objet": "p9",
+  "difficulte": 40,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 216,
+  "nom": "Gants en peau tannée d'escrime",
+  "objet": "p27",
+  "difficulte": 140,
+  "type_bonus": "critique_phys",
+  "effet_bonus": 10,
+  "type_malus": "blocage_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 217,
+  "nom": "Gants en peau tannée améliorés",
+  "objet": "p27",
+  "difficulte": 140,
+  "type_bonus": "pp",
+  "effet_bonus": 4,
+  "type_malus": "critique",
+  "effet_malus": 5
+ },
+ {
+  "id": 218,
+  "nom": "Gants en peau cloutée d'attaque",
+  "objet": "p45",
+  "difficulte": 240,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "critique",
+  "effet_malus": 30
+ },
+ {
+  "id": 219,
+  "nom": "Gants en peau cloutée d'escrime",
+  "objet": "p45",
+  "difficulte": 240,
+  "type_bonus": "critique_phys",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 10
+ },
+ {
+  "id": 220,
+  "nom": "Gants en cuir améliorés",
+  "objet": "p64",
+  "difficulte": 340,
+  "type_bonus": "pp",
+  "effet_bonus": 16,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 221,
+  "nom": "Gants en cuir d'attaque",
+  "objet": "p64",
+  "difficulte": 340,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 20
+ },
+ {
+  "id": 222,
+  "nom": "Gants en cuir tanné d'escrime",
+  "objet": "p82",
+  "difficulte": 440,
+  "type_bonus": "critique_phys",
+  "effet_bonus": 20,
+  "type_malus": "mirroir_critique",
+  "effet_malus": 10
+ },
+ {
+  "id": 223,
+  "nom": "Gants en cuir tanné améliorés",
+  "objet": "p82",
+  "difficulte": 440,
+  "type_bonus": "pp",
+  "effet_bonus": 30,
+  "type_malus": "maladresse",
+  "effet_malus": 5
+ },
+ {
+  "id": 224,
+  "nom": "Gants en fer améliorés",
+  "objet": "p15",
+  "difficulte": 45,
+  "type_bonus": "pp",
+  "effet_bonus": 5,
+  "type_malus": "maladresse",
+  "effet_malus": 2
+ },
+ {
+  "id": 225,
+  "nom": "Gants en fer d'attaque",
+  "objet": "p15",
+  "difficulte": 45,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 226,
+  "nom": "Gants en fer forgé d'escrime",
+  "objet": "p33",
+  "difficulte": 145,
+  "type_bonus": "critique_phys",
+  "effet_bonus": 10,
+  "type_malus": "blocage_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 227,
+  "nom": "Gants en fer forgé améliorés",
+  "objet": "p33",
+  "difficulte": 145,
+  "type_bonus": "pp",
+  "effet_bonus": 10,
+  "type_malus": "critique",
+  "effet_malus": 5
+ },
+ {
+  "id": 228,
+  "nom": "Gants en bronze d'attaque",
+  "objet": "p51",
+  "difficulte": 245,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "critique",
+  "effet_malus": 30
+ },
+ {
+  "id": 229,
+  "nom": "Gants en bronze d'escrime",
+  "objet": "p51",
+  "difficulte": 245,
+  "type_bonus": "critique_phys",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 30
+ },
+ {
+  "id": 230,
+  "nom": "Gants en bronze forgé améliorés",
+  "objet": "p70",
+  "difficulte": 345,
+  "type_bonus": "pp",
+  "effet_bonus": 40,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 231,
+  "nom": "Gants en bronze forgé d'attaque",
+  "objet": "p70",
+  "difficulte": 345,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 60
+ },
+ {
+  "id": 232,
+  "nom": "Gants en argent d'escrime",
+  "objet": "p88",
+  "difficulte": 445,
+  "type_bonus": "critique_phys",
+  "effet_bonus": 20,
+  "type_malus": "mirroir_critique",
+  "effet_malus": 10
+ },
+ {
+  "id": 233,
+  "nom": "Gants en argent améliorés",
+  "objet": "p88",
+  "difficulte": 445,
+  "type_bonus": "pp",
+  "effet_bonus": 40,
+  "type_malus": "maladresse",
+  "effet_malus": 5
+ },
+ {
+  "id": 234,
+  "nom": "Pantalon en lin d'évitement",
+  "objet": "p5",
+  "difficulte": 10,
+  "type_bonus": "parer",
+  "effet_bonus": 10,
+  "type_malus": "degats_supp",
+  "effet_malus": 1
+ },
+ {
+  "id": 235,
+  "nom": "Pantalon en lin d'attaque",
+  "objet": "p5",
+  "difficulte": 10,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "mult_critique",
+  "effet_malus": 3
+ },
+ {
+  "id": 236,
+  "nom": "Pantalon en lin de bonne qualité renforcé",
+  "objet": "p23",
+  "difficulte": 110,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 10,
+  "type_malus": "mult_critique",
+  "effet_malus": 5
+ },
+ {
+  "id": 237,
+  "nom": "Pantalon en lin de bonne qualité d'évitement",
+  "objet": "p23",
+  "difficulte": 110,
+  "type_bonus": "parer",
+  "effet_bonus": 10,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 238,
+  "nom": "Pantalon en laine d'attaque",
+  "objet": "p41",
+  "difficulte": 210,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 239,
+  "nom": "Pantalon en laine renforcé",
+  "objet": "p41",
+  "difficulte": 210,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 15,
+  "type_malus": "critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 240,
+  "nom": "Pantalon en laine de bonne qualité d'évitement",
+  "objet": "p57",
+  "difficulte": 310,
+  "type_bonus": "parer",
+  "effet_bonus": 15,
+  "type_malus": "surcharge",
+  "effet_malus": 3
+ },
+ {
+  "id": 241,
+  "nom": "Pantalon en laine de bonne qualité d'attaque",
+  "objet": "p57",
+  "difficulte": 310,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "critique_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 242,
+  "nom": "Pantalon en chanvre renforcé",
+  "objet": "p75",
+  "difficulte": 410,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "anticipation",
+  "effet_malus": 6
+ },
+ {
+  "id": 243,
+  "nom": "Pantalon en chanvre d'évitement",
+  "objet": "p75",
+  "difficulte": 410,
+  "type_bonus": "parer",
+  "effet_bonus": 10,
+  "type_malus": "pp",
+  "effet_malus": 40
+ },
+ {
+  "id": 244,
+  "nom": "Pantalon en peau d'évitement",
+  "objet": "p11",
+  "difficulte": 15,
+  "type_bonus": "parer",
+  "effet_bonus": 10,
+  "type_malus": "degats_supp",
+  "effet_malus": 1
+ },
+ {
+  "id": 245,
+  "nom": "Pantalon en peau d'attaque",
+  "objet": "p11",
+  "difficulte": 15,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "mult_critique",
+  "effet_malus": 3
+ },
+ {
+  "id": 246,
+  "nom": "Pantalon en peau tannée renforcé",
+  "objet": "p29",
+  "difficulte": 115,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 10,
+  "type_malus": "mult_critique",
+  "effet_malus": 5
+ },
+ {
+  "id": 247,
+  "nom": "Pantalon en peau tannée d'évitement",
+  "objet": "p29",
+  "difficulte": 115,
+  "type_bonus": "parer",
+  "effet_bonus": 10,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 248,
+  "nom": "Pantalon en peau cloutée d'attaque",
+  "objet": "p47",
+  "difficulte": 215,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 249,
+  "nom": "Pantalon en peau cloutée renforcé",
+  "objet": "p47",
+  "difficulte": 215,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 15,
+  "type_malus": "critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 250,
+  "nom": "Pantalon en cuir d'évitement",
+  "objet": "p63",
+  "difficulte": 13,
+  "type_bonus": "parer",
+  "effet_bonus": 15,
+  "type_malus": "surcharge",
+  "effet_malus": 3
+ },
+ {
+  "id": 251,
+  "nom": "Pantalon en cuir d'attaque",
+  "objet": "p63",
+  "difficulte": 315,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "critique_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 252,
+  "nom": "Pantalon en cuir tanné renforcé",
+  "objet": "p81",
+  "difficulte": 415,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "anticipation",
+  "effet_malus": 6
+ },
+ {
+  "id": 253,
+  "nom": "Pantalon en cuir tanné d'évitement",
+  "objet": "p81",
+  "difficulte": 415,
+  "type_bonus": "parer",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 90
+ },
+ {
+  "id": 254,
+  "nom": "Jambières en fer d'évitement",
+  "objet": "p17",
+  "difficulte": 20,
+  "type_bonus": "parer",
+  "effet_bonus": 10,
+  "type_malus": "degats_supp",
+  "effet_malus": 1
+ },
+ {
+  "id": 255,
+  "nom": "Jambières en fer d'attaque",
+  "objet": "p17",
+  "difficulte": 20,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "mult_critique",
+  "effet_malus": 3
+ },
+ {
+  "id": 256,
+  "nom": "Jambières en fer forgé renforcé",
+  "objet": "p35",
+  "difficulte": 120,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 10,
+  "type_malus": "mult_critique",
+  "effet_malus": 5
+ },
+ {
+  "id": 257,
+  "nom": "Jambières en fer forgé d'évitement",
+  "objet": "p35",
+  "difficulte": 120,
+  "type_bonus": "parer",
+  "effet_bonus": 10,
+  "type_malus": "toucher",
+  "effet_malus": 10
+ },
+ {
+  "id": 258,
+  "nom": "Jambières en bronze d'attaque",
+  "objet": "p53",
+  "difficulte": 220,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 259,
+  "nom": "Jambières en bronze renforcé",
+  "objet": "p53",
+  "difficulte": 220,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 15,
+  "type_malus": "critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 260,
+  "nom": "Jambières en bronze forgé d'évitement",
+  "objet": "p69",
+  "difficulte": 320,
+  "type_bonus": "parer",
+  "effet_bonus": 15,
+  "type_malus": "surcharge",
+  "effet_malus": 3
+ },
+ {
+  "id": 261,
+  "nom": "Jambières en bronze forgé d'attaque",
+  "objet": "p69",
+  "difficulte": 320,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "critique_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 262,
+  "nom": "Jambières en argent renforcé",
+  "objet": "p87",
+  "difficulte": 420,
+  "type_bonus": "critique_adv",
+  "effet_bonus": 20,
+  "type_malus": "anticipation",
+  "effet_malus": 6
+ },
+ {
+  "id": 263,
+  "nom": "Jambières en argent d'évitement",
+  "objet": "p87",
+  "difficulte": 420,
+  "type_bonus": "parer",
+  "effet_bonus": 30,
+  "type_malus": "pp",
+  "effet_malus": 200
+ },
+ {
+  "id": 264,
+  "nom": "Chaussons en lin d'attaque",
+  "objet": "p2",
+  "difficulte": 35,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "critique_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 265,
+  "nom": "Chaussons en lin anti-anticipation",
+  "objet": "p2",
+  "difficulte": 35,
+  "type_bonus": "anticipation",
+  "effet_bonus": 2,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 266,
+  "nom": "Chaussons en lin de bonne qualité de précision",
+  "objet": "p20",
+  "difficulte": 135,
+  "type_bonus": "critique",
+  "effet_bonus": 20,
+  "type_malus": "anticipation",
+  "effet_malus": 2
+ },
+ {
+  "id": 267,
+  "nom": "Chaussons en lin de bonne qualité d'attaque",
+  "objet": "p20",
+  "difficulte": 135,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "mult_critique",
+  "effet_malus": 30
+ },
+ {
+  "id": 268,
+  "nom": "Chaussons en laine anti-anticipation",
+  "objet": "p38",
+  "difficulte": 235,
+  "type_bonus": "anticipation",
+  "effet_bonus": 4,
+  "type_malus": "pp",
+  "effet_malus": 5
+ },
+ {
+  "id": 269,
+  "nom": "Chaussons en laine de précision",
+  "objet": "p38",
+  "difficulte": 235,
+  "type_bonus": "critique",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 6
+ },
+ {
+  "id": 270,
+  "nom": "Chaussons en laine de bonne qualité d'attaque",
+  "objet": "p56",
+  "difficulte": 335,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 271,
+  "nom": "Chaussons en laine de bonne qualité anti-anticipat",
+  "objet": "p56",
+  "difficulte": 335,
+  "type_bonus": "anticipation",
+  "effet_bonus": 6,
+  "type_malus": "anticipation_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 272,
+  "nom": "Chaussons en chanvre de précision",
+  "objet": "p74",
+  "difficulte": 435,
+  "type_bonus": "critique",
+  "effet_bonus": 30,
+  "type_malus": "critique_adv",
+  "effet_malus": 30
+ },
+ {
+  "id": 273,
+  "nom": "Chaussons en chanvre d'attaque",
+  "objet": "p74",
+  "difficulte": 18,
+  "type_bonus": "toucher",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 274,
+  "nom": "Chaussures en peau",
+  "objet": "p8",
+  "difficulte": 40,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "critique_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 275,
+  "nom": "Chaussures en peau anti-anticipation",
+  "objet": "p8",
+  "difficulte": 40,
+  "type_bonus": "anticipation",
+  "effet_bonus": 2,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 276,
+  "nom": "Chaussures en peau tannée de précision",
+  "objet": "p26",
+  "difficulte": 140,
+  "type_bonus": "critique",
+  "effet_bonus": 20,
+  "type_malus": "anticipation",
+  "effet_malus": 2
+ },
+ {
+  "id": 277,
+  "nom": "Chaussures en peau tannée d'attaque",
+  "objet": "p26",
+  "difficulte": 140,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "mult_critique",
+  "effet_malus": 30
+ },
+ {
+  "id": 278,
+  "nom": "Chaussures en peau cloutée anti-anticipation",
+  "objet": "p44",
+  "difficulte": 240,
+  "type_bonus": "anticipation",
+  "effet_bonus": 4,
+  "type_malus": "pp",
+  "effet_malus": 10
+ },
+ {
+  "id": 279,
+  "nom": "Chaussures en peau cloutée de précision",
+  "objet": "p44",
+  "difficulte": 240,
+  "type_bonus": "critique",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 6
+ },
+ {
+  "id": 280,
+  "nom": "Chaussures en cuir d'attaque",
+  "objet": "p62",
+  "difficulte": 340,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 281,
+  "nom": "Chaussures en cuir anti-anticipation",
+  "objet": "p62",
+  "difficulte": 340,
+  "type_bonus": "anticipation",
+  "effet_bonus": 6,
+  "type_malus": "anticipation_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 282,
+  "nom": "Chaussures en cuir tanné de précision",
+  "objet": "p80",
+  "difficulte": 440,
+  "type_bonus": "critique",
+  "effet_bonus": 30,
+  "type_malus": "critique_adv",
+  "effet_malus": 30
+ },
+ {
+  "id": 283,
+  "nom": "Chaussures en cuir tanné d'attaque",
+  "objet": "p80",
+  "difficulte": 440,
+  "type_bonus": "toucher",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 284,
+  "nom": "Chausses en fer d'attaque",
+  "objet": "p14",
+  "difficulte": 45,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "critique_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 285,
+  "nom": "Chausses en fer anti-anticipation",
+  "objet": "p14",
+  "difficulte": 45,
+  "type_bonus": "anticipation",
+  "effet_bonus": 2,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 286,
+  "nom": "Chausses en fer forgé de précision",
+  "objet": "p32",
+  "difficulte": 145,
+  "type_bonus": "critique",
+  "effet_bonus": 20,
+  "type_malus": "anticipation",
+  "effet_malus": 2
+ },
+ {
+  "id": 287,
+  "nom": "Chausses en fer forgé d'attaque",
+  "objet": "p32",
+  "difficulte": 145,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "mult_critique",
+  "effet_malus": 30
+ },
+ {
+  "id": 288,
+  "nom": "Chausses en bronze anti-anticipation",
+  "objet": "p50",
+  "difficulte": 245,
+  "type_bonus": "anticipation",
+  "effet_bonus": 4,
+  "type_malus": "pp",
+  "effet_malus": 20
+ },
+ {
+  "id": 289,
+  "nom": "Chausses en bronze de précision",
+  "objet": "p50",
+  "difficulte": 245,
+  "type_bonus": "critique",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 6
+ },
+ {
+  "id": 290,
+  "nom": "Chausses en bronze forgé d'attaque",
+  "objet": "p68",
+  "difficulte": 345,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 291,
+  "nom": "Chausses en bronze forgé anti-anticipation",
+  "objet": "p68",
+  "difficulte": 345,
+  "type_bonus": "anticipation",
+  "effet_bonus": 6,
+  "type_malus": "anticipation_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 292,
+  "nom": "Chausses en argent de précision",
+  "objet": "p86",
+  "difficulte": 445,
+  "type_bonus": "critique",
+  "effet_bonus": 30,
+  "type_malus": "critique_adv",
+  "effet_malus": 30
+ },
+ {
+  "id": 293,
+  "nom": "Chausses en argent d'attaque",
+  "objet": "p86",
+  "difficulte": 445,
+  "type_bonus": "toucher",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 294,
+  "nom": "Ceinture en lin de mage",
+  "objet": "p1",
+  "difficulte": 60,
+  "type_bonus": "lancer",
+  "effet_bonus": 5,
+  "type_malus": "mult_critique",
+  "effet_malus": 3
+ },
+ {
+  "id": 295,
+  "nom": "Ceinture en lin empoisonneuse",
+  "objet": "p1",
+  "difficulte": 60,
+  "type_bonus": "poison",
+  "effet_bonus": 1,
+  "type_malus": "toucher_phys",
+  "effet_malus": 5
+ },
+ {
+  "id": 296,
+  "nom": "Ceinture en lin de bonne qualité d'absorption des ",
+  "objet": "p19",
+  "difficulte": 160,
+  "type_bonus": "divise_mineur",
+  "effet_bonus": 10,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 297,
+  "nom": "Ceinture en lin de bonne qualité de mage",
+  "objet": "p19",
+  "difficulte": 160,
+  "type_bonus": "lancer",
+  "effet_bonus": 10,
+  "type_malus": "critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 298,
+  "nom": "Ceinture en laine empoisonneuse",
+  "objet": "p37",
+  "difficulte": 260,
+  "type_bonus": "poison",
+  "effet_bonus": 2,
+  "type_malus": "epines",
+  "effet_malus": 10
+ },
+ {
+  "id": 299,
+  "nom": "Ceinture en laine d'absorption des domages",
+  "objet": "p37",
+  "difficulte": 260,
+  "type_bonus": "divise_mineur",
+  "effet_bonus": 15,
+  "type_malus": "degats_supp",
+  "effet_malus": 10
+ },
+ {
+  "id": 300,
+  "nom": "Ceinture en laine de bonne qualité de mage",
+  "objet": "p55",
+  "difficulte": 360,
+  "type_bonus": "lancer",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 6
+ },
+ {
+  "id": 301,
+  "nom": "Ceinture en laine de bonne qualité empoisonneuse",
+  "objet": "p55",
+  "difficulte": 360,
+  "type_bonus": "poison",
+  "effet_bonus": 2,
+  "type_malus": "poison",
+  "effet_malus": 2
+ },
+ {
+  "id": 302,
+  "nom": "Ceinture en chanvre d'absorption des domages",
+  "objet": "p73",
+  "difficulte": 19,
+  "type_bonus": "divise_mineur",
+  "effet_bonus": 20,
+  "type_malus": "epines",
+  "effet_malus": 20
+ },
+ {
+  "id": 303,
+  "nom": "Ceinture en chanvre de mage",
+  "objet": "p73",
+  "difficulte": 460,
+  "type_bonus": "lancer",
+  "effet_bonus": 20,
+  "type_malus": "magie_etourdissante",
+  "effet_malus": 10
+ },
+ {
+  "id": 304,
+  "nom": "Ceinture en peau de mage",
+  "objet": "p7",
+  "difficulte": 65,
+  "type_bonus": "lancer",
+  "effet_bonus": 5,
+  "type_malus": "mult_critique",
+  "effet_malus": 3
+ },
+ {
+  "id": 305,
+  "nom": "Ceinture en peau empoisonneuse",
+  "objet": "p7",
+  "difficulte": 65,
+  "type_bonus": "poison",
+  "effet_bonus": 1,
+  "type_malus": "toucher_phys",
+  "effet_malus": 5
+ },
+ {
+  "id": 306,
+  "nom": "Ceinture en peau tannée d'absorption des domages",
+  "objet": "p25",
+  "difficulte": 165,
+  "type_bonus": "divise_mineur",
+  "effet_bonus": 10,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 307,
+  "nom": "Ceinture en peau tannée de mage",
+  "objet": "p25",
+  "difficulte": 165,
+  "type_bonus": "lancer",
+  "effet_bonus": 10,
+  "type_malus": "critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 308,
+  "nom": "Ceinture en peau cloutée empoisonneuse",
+  "objet": "p43",
+  "difficulte": 265,
+  "type_bonus": "poison",
+  "effet_bonus": 2,
+  "type_malus": "epines",
+  "effet_malus": 10
+ },
+ {
+  "id": 309,
+  "nom": "Ceinture en peau cloutée d'absorption des domages",
+  "objet": "p43",
+  "difficulte": 265,
+  "type_bonus": "divise_mineur",
+  "effet_bonus": 15,
+  "type_malus": "degats_supp",
+  "effet_malus": 10
+ },
+ {
+  "id": 310,
+  "nom": "Ceinture en cuir de mage",
+  "objet": "p61",
+  "difficulte": 365,
+  "type_bonus": "lancer",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 15
+ },
+ {
+  "id": 311,
+  "nom": "Ceinture en cuir empoisonneuse",
+  "objet": "p61",
+  "difficulte": 365,
+  "type_bonus": "poison",
+  "effet_bonus": 2,
+  "type_malus": "poison",
+  "effet_malus": 2
+ },
+ {
+  "id": 312,
+  "nom": "Ceinture en cuir tanné d'absorption des domages",
+  "objet": "p79",
+  "difficulte": 465,
+  "type_bonus": "divise_mineur",
+  "effet_bonus": 20,
+  "type_malus": "epines",
+  "effet_malus": 20
+ },
+ {
+  "id": 313,
+  "nom": "Ceinture en cuir tanné de mage",
+  "objet": "p79",
+  "difficulte": 465,
+  "type_bonus": "lancer",
+  "effet_bonus": 20,
+  "type_malus": "magie_etourdissante",
+  "effet_malus": 10
+ },
+ {
+  "id": 314,
+  "nom": "Ceinture en fer",
+  "objet": "p13",
+  "difficulte": 70,
+  "type_bonus": "lancer",
+  "effet_bonus": 5,
+  "type_malus": "mult_critique",
+  "effet_malus": 3
+ },
+ {
+  "id": 315,
+  "nom": "Ceinture en fer empoisonneuse",
+  "objet": "p13",
+  "difficulte": 70,
+  "type_bonus": "poison",
+  "effet_bonus": 1,
+  "type_malus": "toucher_phys",
+  "effet_malus": 5
+ },
+ {
+  "id": 316,
+  "nom": "Ceinture en fer forgé d'absorption des domages",
+  "objet": "p31",
+  "difficulte": 170,
+  "type_bonus": "divise_mineur",
+  "effet_bonus": 10,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 317,
+  "nom": "Ceinture en fer forgé de mage",
+  "objet": "p31",
+  "difficulte": 170,
+  "type_bonus": "lancer",
+  "effet_bonus": 10,
+  "type_malus": "critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 318,
+  "nom": "Ceinture en bronze empoisonneuse",
+  "objet": "p49",
+  "difficulte": 270,
+  "type_bonus": "poison",
+  "effet_bonus": 2,
+  "type_malus": "epines",
+  "effet_malus": 10
+ },
+ {
+  "id": 319,
+  "nom": "Ceinture en bronze d'absorption des domages",
+  "objet": "p49",
+  "difficulte": 270,
+  "type_bonus": "divise_mineur",
+  "effet_bonus": 15,
+  "type_malus": "degats_supp",
+  "effet_malus": 10
+ },
+ {
+  "id": 320,
+  "nom": "Ceinture en bronze forgé de mage",
+  "objet": "p67",
+  "difficulte": 370,
+  "type_bonus": "lancer",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 30
+ },
+ {
+  "id": 321,
+  "nom": "Ceinture en bronze forgé empoisonneuse",
+  "objet": "p67",
+  "difficulte": 370,
+  "type_bonus": "poison",
+  "effet_bonus": 2,
+  "type_malus": "poison",
+  "effet_malus": 2
+ },
+ {
+  "id": 322,
+  "nom": "Ceinture en argent d'absorption des domages",
+  "objet": "p85",
+  "difficulte": 470,
+  "type_bonus": "divise_mineur",
+  "effet_bonus": 20,
+  "type_malus": "epines",
+  "effet_malus": 20
+ },
+ {
+  "id": 323,
+  "nom": "Ceinture en argent de mage",
+  "objet": "p85",
+  "difficulte": 19,
+  "type_bonus": "lancer",
+  "effet_bonus": 20,
+  "type_malus": "magie_etourdissante",
+  "effet_malus": 10
+ },
+ {
+  "id": 324,
+  "nom": "Cape en lin de vampirisme",
+  "objet": "p91",
+  "difficulte": 5,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 1,
+  "type_malus": "anticipation",
+  "effet_malus": 2
+ },
+ {
+  "id": 325,
+  "nom": "Cape en lin d'attaque",
+  "objet": "p91",
+  "difficulte": 5,
+  "type_bonus": "toucher",
+  "effet_bonus": 5,
+  "type_malus": "critique_adv",
+  "effet_malus": 5
+ },
+ {
+  "id": 326,
+  "nom": "Cape de réduction des dommages",
+  "objet": "p92",
+  "difficulte": 80,
+  "type_bonus": "reduction",
+  "effet_bonus": 10,
+  "type_malus": "armure",
+  "effet_malus": 5
+ },
+ {
+  "id": 327,
+  "nom": "Cape paralysante",
+  "objet": "p92",
+  "difficulte": 80,
+  "type_bonus": "paralysie",
+  "effet_bonus": 5,
+  "type_malus": "enflamme",
+  "effet_malus": 5
+ },
+ {
+  "id": 328,
+  "nom": "Cape à motif de vampirisme",
+  "objet": "p93",
+  "difficulte": 130,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 2,
+  "type_malus": "pm",
+  "effet_malus": 6
+ },
+ {
+  "id": 329,
+  "nom": "Cape à motif d'attaque",
+  "objet": "p93",
+  "difficulte": 130,
+  "type_bonus": "toucher",
+  "effet_bonus": 10,
+  "type_malus": "anticipation",
+  "effet_malus": 5
+ },
+ {
+  "id": 330,
+  "nom": "Cape brodée de protection physique",
+  "objet": "p94",
+  "difficulte": 205,
+  "type_bonus": "pp",
+  "effet_bonus": 8,
+  "type_malus": "pm",
+  "effet_malus": 6
+ },
+ {
+  "id": 331,
+  "nom": "Cape brodée de protection magique",
+  "objet": "p94",
+  "difficulte": 205,
+  "type_bonus": "pm",
+  "effet_bonus": 6,
+  "type_malus": "pp",
+  "effet_malus": 8
+ },
+ {
+  "id": 332,
+  "nom": "Cape en soie de vampirisme",
+  "objet": "p95",
+  "difficulte": 255,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 2,
+  "type_malus": "mult_critique",
+  "effet_malus": 4
+ },
+ {
+  "id": 333,
+  "nom": "Cape en soie d'attaque",
+  "objet": "p95",
+  "difficulte": 255,
+  "type_bonus": "toucher",
+  "effet_bonus": 15,
+  "type_malus": "pp",
+  "effet_malus": 16
+ },
+ {
+  "id": 334,
+  "nom": "Cape en satin de réduction des dommages",
+  "objet": "p96",
+  "difficulte": 330,
+  "type_bonus": "reduction",
+  "effet_bonus": 25,
+  "type_malus": "parer",
+  "effet_malus": 20
+ },
+ {
+  "id": 335,
+  "nom": "Cape en satin paralysante",
+  "objet": "p96",
+  "difficulte": 330,
+  "type_bonus": "paralysie",
+  "effet_bonus": 10,
+  "type_malus": "degats_etourdissants",
+  "effet_malus": 10
+ },
+ {
+  "id": 336,
+  "nom": "Cape en satin brodée de vampirisme",
+  "objet": "p121",
+  "difficulte": 405,
+  "type_bonus": "vampirisme",
+  "effet_bonus": 3,
+  "type_malus": "critique_adv",
+  "effet_malus": 20
+ },
+ {
+  "id": 337,
+  "nom": "Cape en satin brodée d'attaque",
+  "objet": "p121",
+  "difficulte": 405,
+  "type_bonus": "toucher",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique",
+  "effet_malus": 15
+ },
+ {
+  "id": 338,
+  "nom": "Cape en velour de protection physique",
+  "objet": "p122",
+  "difficulte": 455,
+  "type_bonus": "pp",
+  "effet_bonus": 50,
+  "type_malus": "pm",
+  "effet_malus": 30
+ },
+ {
+  "id": 339,
+  "nom": "Cape en velour de protection magique",
+  "objet": "p122",
+  "difficulte": 455,
+  "type_bonus": "pm",
+  "effet_bonus": 30,
+  "type_malus": "pp",
+  "effet_malus": 50
+ },
+ {
+  "id": 340,
+  "nom": "Collier de cuivre amélioré",
+  "objet": "p103",
+  "difficulte": 30,
+  "type_bonus": "pm",
+  "effet_bonus": 3,
+  "type_malus": "rm",
+  "effet_malus": 5
+ },
+ {
+  "id": 341,
+  "nom": "Collier de cuivre d'absorption des domages",
+  "objet": "p103",
+  "difficulte": 30,
+  "type_bonus": "divise",
+  "effet_bonus": 2,
+  "type_malus": "parer",
+  "effet_malus": 5
+ },
+ {
+  "id": 342,
+  "nom": "Collier de cuivre d'ornement de resistance aux sor",
+  "objet": "p104",
+  "difficulte": 105,
+  "type_bonus": "resiste_debuff",
+  "effet_bonus": 10,
+  "type_malus": "duree_debuff_subis",
+  "effet_malus": 25
+ },
+ {
+  "id": 343,
+  "nom": "Collier de cuivre d'ornement de protection physiqu",
+  "objet": "p104",
+  "difficulte": 105,
+  "type_bonus": "pp",
+  "effet_bonus": 10,
+  "type_malus": "critique_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 344,
+  "nom": "Collier en bronze amélioré",
+  "objet": "p105",
+  "difficulte": 155,
+  "type_bonus": "pm",
+  "effet_bonus": 9,
+  "type_malus": "critique_mag_adv",
+  "effet_malus": 15
+ },
+ {
+  "id": 345,
+  "nom": "Collier en bronze d'absorption des domages",
+  "objet": "p105",
+  "difficulte": 155,
+  "type_bonus": "divise",
+  "effet_bonus": 4,
+  "type_malus": "toucher",
+  "effet_malus": 15
+ },
+ {
+  "id": 346,
+  "nom": "Collier en bronze d'ornement de resistance aux sor",
+  "objet": "p106",
+  "difficulte": 230,
+  "type_bonus": "resiste_debuff",
+  "effet_bonus": 20,
+  "type_malus": "debuf_mana",
+  "effet_malus": 10
+ },
+ {
+  "id": 347,
+  "nom": "Collier en bronze d'ornement de protection physiqu",
+  "objet": "p106",
+  "difficulte": 230,
+  "type_bonus": "pp",
+  "effet_bonus": 40,
+  "type_malus": "pm",
+  "effet_malus": 30
+ },
+ {
+  "id": 348,
+  "nom": "Collier en argent amélioré",
+  "objet": "p107",
+  "difficulte": 280,
+  "type_bonus": "pm",
+  "effet_bonus": 36,
+  "type_malus": "pp",
+  "effet_malus": 50
+ },
+ {
+  "id": 349,
+  "nom": "Collier en argent d'absorption des domages",
+  "objet": "p107",
+  "difficulte": 280,
+  "type_bonus": "divise",
+  "effet_bonus": 6,
+  "type_malus": "critique_adv",
+  "effet_malus": 30
+ },
+ {
+  "id": 350,
+  "nom": "Collier en argent d'ornement de resistance aux sor",
+  "objet": "p108",
+  "difficulte": 355,
+  "type_bonus": "resiste_debuff",
+  "effet_bonus": 30,
+  "type_malus": "double_debuff",
+  "effet_malus": 20
+ },
+ {
+  "id": 351,
+  "nom": "Collier en argent d'ornement de protection physiqu",
+  "objet": "p108",
+  "difficulte": 355,
+  "type_bonus": "pp",
+  "effet_bonus": 50,
+  "type_malus": "toucher_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 352,
+  "nom": "Collier en or amélioré",
+  "objet": "p117",
+  "difficulte": 430,
+  "type_bonus": "pm",
+  "effet_bonus": 40,
+  "type_malus": "rm",
+  "effet_malus": 20
+ },
+ {
+  "id": 353,
+  "nom": "Collier en or d'absorption des domages",
+  "objet": "p117",
+  "difficulte": 430,
+  "type_bonus": "divise",
+  "effet_bonus": 8,
+  "type_malus": "parer",
+  "effet_malus": 25
+ },
+ {
+  "id": 354,
+  "nom": "Collier en or d'ornement de resistance aux sorts",
+  "objet": "p118",
+  "difficulte": 480,
+  "type_bonus": "resiste_debuff",
+  "effet_bonus": 40,
+  "type_malus": "duree_debuff_subis",
+  "effet_malus": 50
+ },
+ {
+  "id": 355,
+  "nom": "Collier en or d'ornement de protection physique",
+  "objet": "p118",
+  "difficulte": 480,
+  "type_bonus": "pp",
+  "effet_bonus": 60,
+  "type_malus": "pm",
+  "effet_malus": 40
+ },
+ {
+  "id": 356,
+  "nom": "Anneau en cuivre amélioré",
+  "objet": "p97",
+  "difficulte": 5,
+  "type_bonus": "pm",
+  "effet_bonus": 2,
+  "type_malus": "critique_mag_adv",
+  "effet_malus": 5
+ },
+ {
+  "id": 357,
+  "nom": "Anneau en cuivre d'amplification magique",
+  "objet": "p97",
+  "difficulte": 5,
+  "type_bonus": "mult_critique_mag",
+  "effet_bonus": 3,
+  "type_malus": "surcharge_mag",
+  "effet_malus": 10
+ },
+ {
+  "id": 358,
+  "nom": "Anneau de cuivre d'ornement d'empoisonnement",
+  "objet": "p98",
+  "difficulte": 55,
+  "type_bonus": "empoisonner",
+  "effet_bonus": 10,
+  "type_malus": "attaque_etourdissante",
+  "effet_malus": 5
+ },
+ {
+  "id": 359,
+  "nom": "Anneau de cuivre d'ornement de silence",
+  "objet": "p98",
+  "difficulte": 55,
+  "type_bonus": "silence",
+  "effet_bonus": 10,
+  "type_malus": "toucher_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 360,
+  "nom": "Anneau en bronze amélioré",
+  "objet": "p99",
+  "difficulte": 130,
+  "type_bonus": "pm",
+  "effet_bonus": 6,
+  "type_malus": "rm",
+  "effet_malus": 5
+ },
+ {
+  "id": 361,
+  "nom": "Anneau en bronze d'amplification magique",
+  "objet": "p99",
+  "difficulte": 130,
+  "type_bonus": "mult_critique_mag",
+  "effet_bonus": 6,
+  "type_malus": "parer",
+  "effet_malus": 20
+ },
+ {
+  "id": 362,
+  "nom": "Anneau en bronze d'ornement d'empoisonnement",
+  "objet": "p100",
+  "difficulte": 180,
+  "type_bonus": "empoisonner",
+  "effet_bonus": 20,
+  "type_malus": "armure",
+  "effet_malus": 15
+ },
+ {
+  "id": 363,
+  "nom": "Anneau en bronze d'ornement anti-paralysie",
+  "objet": "p100",
+  "difficulte": 180,
+  "type_bonus": "resiste_paralysie",
+  "effet_bonus": 20,
+  "type_malus": "lancer_adv",
+  "effet_malus": 15
+ },
+ {
+  "id": 364,
+  "nom": "Anneau en argent amélioré",
+  "objet": "p101",
+  "difficulte": 255,
+  "type_bonus": "pm",
+  "effet_bonus": 24,
+  "type_malus": "critique_mag_adv",
+  "effet_malus": 9
+ },
+ {
+  "id": 365,
+  "nom": "Anneau en argent d'amplification magique",
+  "objet": "p101",
+  "difficulte": 255,
+  "type_bonus": "mult_critique_mag",
+  "effet_bonus": 10,
+  "type_malus": "critique_mag",
+  "effet_malus": 20
+ },
+ {
+  "id": 366,
+  "nom": "Anneau en argent d'ornement d'empoisonnement",
+  "objet": "p102",
+  "difficulte": 305,
+  "type_bonus": "empoisonner",
+  "effet_bonus": 30,
+  "type_malus": "poison",
+  "effet_malus": 2
+ },
+ {
+  "id": 367,
+  "nom": "Anneau en argent d'ornement de silence",
+  "objet": "p102",
+  "difficulte": 305,
+  "type_bonus": "silence",
+  "effet_bonus": 20,
+  "type_malus": "mult_critique_adv",
+  "effet_malus": 10
+ },
+ {
+  "id": 368,
+  "nom": "Anneau en or amélioré",
+  "objet": "p119",
+  "difficulte": 380,
+  "type_bonus": "pm",
+  "effet_bonus": 30,
+  "type_malus": "pp",
+  "effet_malus": 50
+ },
+ {
+  "id": 369,
+  "nom": "Anneau en or d'amplification magique",
+  "objet": "p119",
+  "difficulte": 380,
+  "type_bonus": "mult_critique_mag",
+  "effet_bonus": 12,
+  "type_malus": "surcharge_mag",
+  "effet_malus": 20
+ },
+ {
+  "id": 370,
+  "nom": "Anneau en or d'ornement d'empoisonnement",
+  "objet": "p120",
+  "difficulte": 455,
+  "type_bonus": "empoisonner",
+  "effet_bonus": 40,
+  "type_malus": "attaque_etourdissante",
+  "effet_malus": 15
+ },
+ {
+  "id": 371,
+  "nom": "Anneau en or d'ornement anti-paralysie",
+  "objet": "p120",
+  "difficulte": 455,
+  "type_bonus": "resiste_paralysie",
+  "effet_bonus": 30,
+  "type_malus": "pm",
+  "effet_malus": 40
+ }
+]

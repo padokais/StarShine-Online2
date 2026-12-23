@@ -1,0 +1,5140 @@
+[
+ {
+  "id": 1,
+  "type": "perso-star",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est riche."
+ },
+ {
+  "id": 2,
+  "type": "perso-melee",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un bon escrimeur."
+ },
+ {
+  "id": 3,
+  "type": "perso-esquive",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est difficile à toucher."
+ },
+ {
+  "id": 4,
+  "type": "perso-blocage",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% manie bien le bouclier."
+ },
+ {
+  "id": 5,
+  "type": "perso-distance",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% vise très bien."
+ },
+ {
+  "id": 6,
+  "type": "perso-incantation",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un des meilleurs magiciens que l'on connaisse."
+ },
+ {
+  "id": 7,
+  "type": "perso-element",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un puissant sorcier"
+ },
+ {
+  "id": 8,
+  "type": "perso-vie",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% parle directement avec les dieux."
+ },
+ {
+  "id": 9,
+  "type": "perso-mort",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% contrôle la Mort elle-même."
+ },
+ {
+  "id": 10,
+  "type": "perso-survie",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% peut survivre n'importe où."
+ },
+ {
+  "id": 11,
+  "type": "perso-dressage",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un excellent dresseur."
+ },
+ {
+  "id": 12,
+  "type": "perso-artisanat",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un très bon artisan."
+ },
+ {
+  "id": 13,
+  "type": "perso-honneur",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tiens, tu sais quoi ? J'ai encore entendu parlé des exploits de %nom%. Un vrai aventurier celui-là !"
+ },
+ {
+  "id": 14,
+  "type": "perso-reputation",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- C'est vraiment quelqu'un d’impressionnant ce %nom% !"
+ },
+ {
+  "id": 15,
+  "type": "perso-niveau",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est impressionnant sur un champ de bataille."
+ },
+ {
+  "id": 16,
+  "type": "perso-pvp",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est redoutable en temps de guerre, il a beaucoup de morts à son compteur."
+ },
+ {
+  "id": 17,
+  "type": "perso-suicide",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est mort beaucoup de fois."
+ },
+ {
+  "id": 18,
+  "type": "perso-lieu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'on a vu %nom% près de %lieu%."
+ },
+ {
+  "id": 19,
+  "type": "royaume-stock-pierre",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a beaucoup de pierre."
+ },
+ {
+  "id": 20,
+  "type": "royaume-stock-bois",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a beaucoup de bois."
+ },
+ {
+  "id": 21,
+  "type": "royaume-stock-eau",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a beaucoup d'eau."
+ },
+ {
+  "id": 22,
+  "type": "royaume-stock-sable",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a beaucoup de sable."
+ },
+ {
+  "id": 23,
+  "type": "royaume-stock-charbon",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a beaucoup de charbon."
+ },
+ {
+  "id": 24,
+  "type": "royaume-stock-essence",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a beaucoup d'essence magique."
+ },
+ {
+  "id": 25,
+  "type": "royaume-stock-nourriture",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a beaucoup de nourriture."
+ },
+ {
+  "id": 26,
+  "type": "royaume-fstock-nourriture",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a peu de nourriture."
+ },
+ {
+  "id": 27,
+  "type": "royaume-fstock-essence",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a peu d'essence magique."
+ },
+ {
+  "id": 28,
+  "type": "royaume-fstock-charbon",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a peu de charbon."
+ },
+ {
+  "id": 29,
+  "type": "royaume-fstock-sable",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a peu de sable."
+ },
+ {
+  "id": 30,
+  "type": "royaume-fstock-eau",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a peu d'eau."
+ },
+ {
+  "id": 31,
+  "type": "royaume-fstock-bois",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a peu de bois."
+ },
+ {
+  "id": 32,
+  "type": "royaume-fstock-pierre",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a peu de pierre."
+ },
+ {
+  "id": 33,
+  "type": "royaume-prod-nourriture",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit beaucoup de nourriture."
+ },
+ {
+  "id": 34,
+  "type": "royaume-prod-essence",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit beaucoup d'essence magique."
+ },
+ {
+  "id": 35,
+  "type": "royaume-prod-charbon",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit beaucoup de charbon."
+ },
+ {
+  "id": 36,
+  "type": "royaume-prod-sable",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit beaucoup de sable."
+ },
+ {
+  "id": 37,
+  "type": "royaume-prod-eau",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit beaucoup d'eau."
+ },
+ {
+  "id": 38,
+  "type": "royaume-prod-bois",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit beaucoup de bois."
+ },
+ {
+  "id": 39,
+  "type": "royaume-prod-pierre",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit beaucoup de pierre."
+ },
+ {
+  "id": 40,
+  "type": "royaume-fprod-nourriture",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit peu de nourriture."
+ },
+ {
+  "id": 41,
+  "type": "royaume-fprod-essence",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit peu d'essence magique."
+ },
+ {
+  "id": 42,
+  "type": "royaume-fprod-charbon",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit peu de charbon."
+ },
+ {
+  "id": 43,
+  "type": "royaume-fprod-sable",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit peu de sable."
+ },
+ {
+  "id": 44,
+  "type": "royaume-fprod-eau",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit peu d'eau."
+ },
+ {
+  "id": 45,
+  "type": "royaume-fprod-bois",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit peu de bois."
+ },
+ {
+  "id": 46,
+  "type": "royaume-fprod-pierre",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% produit peu de pierre."
+ },
+ {
+  "id": 47,
+  "type": "royaume-pv",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est très puissant."
+ },
+ {
+  "id": 48,
+  "type": "royaume-pv-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est faible."
+ },
+ {
+  "id": 49,
+  "type": "royaume-alchimie",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a de bons alchimiste."
+ },
+ {
+  "id": 50,
+  "type": "royaume-alchimie-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% n'a pas de grandes capacités en alchimie."
+ },
+ {
+  "id": 51,
+  "type": "royaume-batint",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %lieu% est une grande ville."
+ },
+ {
+  "id": 52,
+  "type": "royaume-batint-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %lieu% est une petite ville."
+ },
+ {
+  "id": 53,
+  "type": "royaume-bourg",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un royaume très urbain."
+ },
+ {
+  "id": 54,
+  "type": "royaume-bourg-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% un royaume très rural."
+ },
+ {
+  "id": 55,
+  "type": "royaume-conso_food",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% consomme beaucoup de nourriture."
+ },
+ {
+  "id": 56,
+  "type": "royaume-conso_food-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% consomme peu de nourriture."
+ },
+ {
+  "id": 57,
+  "type": "royaume-entretien",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% dépense beaucoup en entretien."
+ },
+ {
+  "id": 58,
+  "type": "royaume-entretien-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% dépense peu en entretien."
+ },
+ {
+  "id": 59,
+  "type": "royaume-batint-bon",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% de %lieu% est en bon état."
+ },
+ {
+  "id": 60,
+  "type": "royaume-batint-mauvais",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% de %lieu% est en mauvais état."
+ },
+ {
+  "id": 61,
+  "type": "royaum-taxe",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a de fortes taxes."
+ },
+ {
+  "id": 62,
+  "type": "royaum-taxe-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a de faibles taxes."
+ },
+ {
+  "id": 63,
+  "type": "royaume-conso-monte",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que la consommation en nourriture de %nom% devrait augmenter."
+ },
+ {
+  "id": 64,
+  "type": "royaume-conso-baisse",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que la consommation en nourriture de %nom% devrait diminuer."
+ },
+ {
+  "id": 65,
+  "type": "royaume-conso-stable",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que la consommation en nourriture de %nom% devrait rester stable."
+ },
+ {
+  "id": 66,
+  "type": "royaume-entretien-stable",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que l'entretien de %nom% devrait rester stable."
+ },
+ {
+  "id": 67,
+  "type": "royaume-entretien-monte",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que l'entretien de %nom% devrait augmenter."
+ },
+ {
+  "id": 68,
+  "type": "royaume-entretien-baisse",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que l'entretien de %nom% devrait diminuer."
+ },
+ {
+  "id": 69,
+  "type": "perso-crime",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un vrai criminel."
+ },
+ {
+  "id": 70,
+  "type": "groupe-honneur",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait qu'ils ont fait beaucoup d'exploits ces derniers temps."
+ },
+ {
+  "id": 71,
+  "type": "groupe-reputation",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait qu'ils sont très réputés."
+ },
+ {
+  "id": 72,
+  "type": "groupe-niveau",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait qu'ils sont très forts."
+ },
+ {
+  "id": 73,
+  "type": "groupe-star",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait qu'ils sont très riches."
+ },
+ {
+  "id": 74,
+  "type": "groupe-pvp",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait qu'ils sont tués beaucoup d'ennemis."
+ },
+ {
+  "id": 75,
+  "type": "groupe-suicide",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait qu'ils sont souvent morts."
+ },
+ {
+  "id": 76,
+  "type": "groupe-criminel",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait que se sont des criminels."
+ },
+ {
+  "id": 77,
+  "type": "groupe-survie",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait qu'ils peuvent survivre n'importe où."
+ },
+ {
+  "id": 78,
+  "type": "groupe-artisanat",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait que se sont de très bons artisans."
+ },
+ {
+  "id": 79,
+  "type": "groupe-vie",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait qu'ils sont difficiles à tuer."
+ },
+ {
+  "id": 80,
+  "type": "groupe-mana",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Tu connais \"%nom%\" ? Il parait qu'ils ont de bonnes capacités magiques."
+ },
+ {
+  "id": 81,
+  "type": "royaume-point_victoire",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a beaucoup de ressources."
+ },
+ {
+  "id": 82,
+  "type": "royaume-point_victoire-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a peu de ressources."
+ },
+ {
+  "id": 83,
+  "type": "royaume-case",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est très grand."
+ },
+ {
+  "id": 84,
+  "type": "royaume-case-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est assez petit."
+ },
+ {
+  "id": 85,
+  "type": "royaume-niveau",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% sont très expérimentés."
+ },
+ {
+  "id": 86,
+  "type": "royaume-niveau-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% sont peu expérimentés."
+ },
+ {
+  "id": 87,
+  "type": "royaume-honneur",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Ils parait que les %race% ont fait beaucoup d'exploits ces derniers temps."
+ },
+ {
+  "id": 88,
+  "type": "royaume-honneur-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Ils parait que les %race% n'ont pas fait beaucoup d'exploits ces derniers temps."
+ },
+ {
+  "id": 89,
+  "type": "royaume-reputation",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% sont très valeureux."
+ },
+ {
+  "id": 90,
+  "type": "royaume-reputation-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% n'ont jamais fait grand chose"
+ },
+ {
+  "id": 91,
+  "type": "royaume-pvp",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% sont redoutables, ils ont beaucoup de victimes à leur actifs."
+ },
+ {
+  "id": 92,
+  "type": "royaume-pvp-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% ne sont pas très dangereux, ils n'ont pas fait de mal à grand monde."
+ },
+ {
+  "id": 93,
+  "type": "royaume-suicide",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% sont tombent comme des mouches."
+ },
+ {
+  "id": 94,
+  "type": "royaume-suicide-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% sont intuables."
+ },
+ {
+  "id": 95,
+  "type": "royaume-crime",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est rempli de criminels."
+ },
+ {
+  "id": 96,
+  "type": "royaume-crime-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% sont intègres."
+ },
+ {
+  "id": 97,
+  "type": "stats-classe",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom%."
+ },
+ {
+  "id": 98,
+  "type": "stats-classe-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom%."
+ },
+ {
+  "id": 99,
+  "type": "stats-race",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% sont nombreux."
+ },
+ {
+  "id": 100,
+  "type": "stats-race-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %race% sont peu nombreux."
+ },
+ {
+  "id": 101,
+  "type": "stats-star",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est riche."
+ },
+ {
+  "id": 102,
+  "type": "stats-star-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est pauvre."
+ },
+ {
+  "id": 103,
+  "type": "diplomatie",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% et %nom2% sont %diplo%."
+ },
+ {
+  "id": 104,
+  "type": "conversation",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "[i]Vous ne comprenez rien à travers tout ce brouhaha.[/i]"
+ },
+ {
+  "id": 105,
+  "type": "monstre-plaine",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom% en plaine."
+ },
+ {
+  "id": 106,
+  "type": "monstre-plaine-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom% en plaine."
+ },
+ {
+  "id": 107,
+  "type": "monstre-foret",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom% en forêt."
+ },
+ {
+  "id": 108,
+  "type": "monstre-foret-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom% en forêt."
+ },
+ {
+  "id": 109,
+  "type": "monstre-desert",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom% en désert."
+ },
+ {
+  "id": 110,
+  "type": "monstre-desert-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom% en désert."
+ },
+ {
+  "id": 111,
+  "type": "monstre-glace",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom% sur la banquise."
+ },
+ {
+  "id": 112,
+  "type": "monstre-glace-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom% sur la banquise."
+ },
+ {
+  "id": 113,
+  "type": "monstre-montagne",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom% en montagne."
+ },
+ {
+  "id": 114,
+  "type": "monstre-montagne-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom% en montagne."
+ },
+ {
+  "id": 115,
+  "type": "monstre-marais",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom% dans les marais."
+ },
+ {
+  "id": 116,
+  "type": "monstre-marais-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom% dans les marais."
+ },
+ {
+  "id": 117,
+  "type": "monstre-terre_maudite",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom% en terre maudite."
+ },
+ {
+  "id": 118,
+  "type": "monstre-terre_maudite-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom% en terre maudite."
+ },
+ {
+  "id": 119,
+  "type": "monstre",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom%."
+ },
+ {
+  "id": 120,
+  "type": "monstre-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom%."
+ },
+ {
+  "id": 121,
+  "type": "monstre-royaume",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a beaucoup de %nom% dans le royaume."
+ },
+ {
+  "id": 122,
+  "type": "monstre-royaume-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait qu'il y a peu de %nom% dans le royaume."
+ },
+ {
+  "id": 123,
+  "type": "monstre-prop",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %nom% sont très présents dans leur territoire."
+ },
+ {
+  "id": 124,
+  "type": "monstre-prop-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que les %nom% sont peu présents dans leur territoire."
+ },
+ {
+  "id": 125,
+  "type": "royaume-fort",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un royaume très fortifié."
+ },
+ {
+  "id": 126,
+  "type": "royaume-fort-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% un royaume très peu fortifié."
+ },
+ {
+  "id": 127,
+  "type": "royaume-arme_de_siege",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un royaume très belliqueux."
+ },
+ {
+  "id": 128,
+  "type": "royaume-arme_de_siege-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% un royaume plutôt pacifique."
+ },
+ {
+  "id": 129,
+  "type": "royaume-mur",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% est un royaume très défensif."
+ },
+ {
+  "id": 130,
+  "type": "royaume-mur-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% un royaume mal défendu."
+ },
+ {
+  "id": 131,
+  "type": "royaume-tour",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a de bons éclaireurs."
+ },
+ {
+  "id": 132,
+  "type": "royaume-tour-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% ne sait jamais ce qu'il se passe sur son territoire."
+ },
+ {
+  "id": 133,
+  "type": "royaume-mine",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% a une bonne économie."
+ },
+ {
+  "id": 134,
+  "type": "royaume-mine-peu",
+  "royaumes": 65535,
+  "etape_quete": 0,
+  "texte": "- Il parait que %nom% ne produit pas grand chose."
+ },
+ {
+  "id": 135,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 142,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:53]."
+ },
+ {
+  "id": 136,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 142,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:53]."
+ },
+ {
+  "id": 137,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 142,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:53]."
+ },
+ {
+  "id": 138,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 143,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:54]."
+ },
+ {
+  "id": 139,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 143,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:54]."
+ },
+ {
+  "id": 140,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 143,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:54]."
+ },
+ {
+  "id": 141,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 144,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:55]."
+ },
+ {
+  "id": 142,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 144,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:55]."
+ },
+ {
+  "id": 143,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 144,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:55]."
+ },
+ {
+  "id": 144,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 145,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:56]."
+ },
+ {
+  "id": 145,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 145,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:56]."
+ },
+ {
+  "id": 146,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 145,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:56]."
+ },
+ {
+  "id": 147,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 146,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:57]."
+ },
+ {
+  "id": 148,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 146,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:57]."
+ },
+ {
+  "id": 149,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 146,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:57]."
+ },
+ {
+  "id": 150,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 147,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:58]."
+ },
+ {
+  "id": 151,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 147,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:58]."
+ },
+ {
+  "id": 152,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 147,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:58]."
+ },
+ {
+  "id": 153,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 148,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:59]."
+ },
+ {
+  "id": 154,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 148,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:59]."
+ },
+ {
+  "id": 155,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 148,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:59]."
+ },
+ {
+  "id": 156,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 149,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:60]."
+ },
+ {
+  "id": 157,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 149,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:60]."
+ },
+ {
+  "id": 158,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 149,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:60]."
+ },
+ {
+  "id": 159,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 150,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:61]."
+ },
+ {
+  "id": 160,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 150,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:61]."
+ },
+ {
+  "id": 161,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 150,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:61]."
+ },
+ {
+  "id": 162,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 151,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:62]."
+ },
+ {
+  "id": 163,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 151,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:62]."
+ },
+ {
+  "id": 164,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 151,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:62]."
+ },
+ {
+  "id": 165,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 152,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:63]."
+ },
+ {
+  "id": 166,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 152,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:63]."
+ },
+ {
+  "id": 167,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 152,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:63]."
+ },
+ {
+  "id": 168,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 153,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:64]."
+ },
+ {
+  "id": 169,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 153,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:64]."
+ },
+ {
+  "id": 170,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 153,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:64]."
+ },
+ {
+  "id": 171,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 154,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:65]."
+ },
+ {
+  "id": 172,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 154,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:65]."
+ },
+ {
+  "id": 173,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 154,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:65]."
+ },
+ {
+  "id": 174,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 155,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:66]."
+ },
+ {
+  "id": 175,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 155,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:66]."
+ },
+ {
+  "id": 176,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 155,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:66]."
+ },
+ {
+  "id": 177,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 156,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:67]."
+ },
+ {
+  "id": 178,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 156,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:67]."
+ },
+ {
+  "id": 179,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 156,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:67]."
+ },
+ {
+  "id": 180,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 157,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:68]."
+ },
+ {
+  "id": 181,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 157,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:68]."
+ },
+ {
+  "id": 182,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 157,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:68]."
+ },
+ {
+  "id": 183,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 158,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:69]."
+ },
+ {
+  "id": 184,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 158,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:69]."
+ },
+ {
+  "id": 185,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 158,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:69]."
+ },
+ {
+  "id": 186,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 159,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:70]."
+ },
+ {
+  "id": 187,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 159,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:70]."
+ },
+ {
+  "id": 188,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 159,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:70]."
+ },
+ {
+  "id": 189,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 160,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:71]."
+ },
+ {
+  "id": 190,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 160,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:71]."
+ },
+ {
+  "id": 191,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 160,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:71]."
+ },
+ {
+  "id": 192,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 161,
+  "texte": "- Tiens, j'ai parlé avec des chasseurs aujourd'hui, il parait qu'il y a une vielle tour abandonnée [pos-constr:72]."
+ },
+ {
+  "id": 193,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 161,
+  "texte": "- Tu connais la dernière ? Il parait qu'il y a une vielle tour abandonnée [roy-constr:72]."
+ },
+ {
+  "id": 194,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 161,
+  "texte": "- Tiens, j'ai entendu parlé d'une vielle tour abandonnée qui serait [terr-constr:72]."
+ },
+ {
+  "id": 195,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 162,
+  "texte": "- Tiens, j'ai parlé avec les éclaireurs aujourd'hui, il parait qu'il y a un vieux poste avancé en ruine [pos-constr:73]."
+ },
+ {
+  "id": 196,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 162,
+  "texte": "- Tu as entendu parler de ce vieux poste avancé en ruine ? Apparement il serait [roy-constr:73]."
+ },
+ {
+  "id": 197,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 162,
+  "texte": "- Si tu cherche l'aventure, il parait qu'il y a un vieux poste avancé en ruine [terr-constr:73]."
+ },
+ {
+  "id": 198,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 163,
+  "texte": "- Tiens, j'ai parlé avec les éclaireurs aujourd'hui, il parait qu'il y a un vieux poste avancé en ruine [pos-constr:74]."
+ },
+ {
+  "id": 199,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 163,
+  "texte": "- Tu as entendu parler de ce vieux poste avancé en ruine ? Apparement il serait [roy-constr:74]."
+ },
+ {
+  "id": 200,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 163,
+  "texte": "- Si tu cherche l'aventure, il parait qu'il y a un vieux poste avancé en ruine [terr-constr:74]."
+ },
+ {
+  "id": 201,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 164,
+  "texte": "- Tiens, j'ai parlé avec les éclaireurs aujourd'hui, il parait qu'il y a un vieux poste avancé en ruine [pos-constr:75]."
+ },
+ {
+  "id": 202,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 164,
+  "texte": "- Tu as entendu parler de ce vieux poste avancé en ruine ? Apparement il serait [roy-constr:75]."
+ },
+ {
+  "id": 203,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 164,
+  "texte": "- Si tu cherche l'aventure, il parait qu'il y a un vieux poste avancé en ruine [terr-constr:75]."
+ },
+ {
+  "id": 204,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 165,
+  "texte": "- Tiens, j'ai parlé avec les éclaireurs aujourd'hui, il parait qu'il y a un vieux poste avancé en ruine [pos-constr:76]."
+ },
+ {
+  "id": 205,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 165,
+  "texte": "- Tu as entendu parler de ce vieux poste avancé en ruine ? Apparement il serait [roy-constr:76]."
+ },
+ {
+  "id": 206,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 165,
+  "texte": "- Si tu cherche l'aventure, il parait qu'il y a un vieux poste avancé en ruine [terr-constr:76]."
+ },
+ {
+  "id": 207,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 166,
+  "texte": "- Tiens, j'ai parlé avec les éclaireurs aujourd'hui, il parait qu'il y a un vieux poste avancé en ruine [pos-constr:77]."
+ },
+ {
+  "id": 208,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 166,
+  "texte": "- Tu as entendu parler de ce vieux poste avancé en ruine ? Apparement il serait [roy-constr:77]."
+ },
+ {
+  "id": 209,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 166,
+  "texte": "- Si tu cherche l'aventure, il parait qu'il y a un vieux poste avancé en ruine [terr-constr:77]."
+ },
+ {
+  "id": 210,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 167,
+  "texte": "- Apparement il y aurait un vieux fortin en ruine [pos-constr:78] qui aurait été récupéré par ds indigènes."
+ },
+ {
+  "id": 211,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 167,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:78]."
+ },
+ {
+  "id": 212,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 167,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:78]."
+ },
+ {
+  "id": 213,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 168,
+  "texte": "- Apparement il y aurait un vieux fortin en ruine [pos-constr:79] qui aurait été récupéré par ds indigènes."
+ },
+ {
+  "id": 214,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 168,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:79]."
+ },
+ {
+  "id": 215,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 168,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:79]."
+ },
+ {
+  "id": 216,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 169,
+  "texte": "- Apparement il y aurait un vieux fortin en ruine [pos-constr:81] qui aurait été récupéré par ds indigènes."
+ },
+ {
+  "id": 217,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 169,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:81]."
+ },
+ {
+  "id": 218,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 169,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:81]."
+ },
+ {
+  "id": 219,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 170,
+  "texte": "- Apparement il y aurait un vieux fortin en ruine [pos-constr:82] qui aurait été récupéré par ds indigènes."
+ },
+ {
+  "id": 220,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 170,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:82]."
+ },
+ {
+  "id": 221,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 170,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:82]."
+ },
+ {
+  "id": 222,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 171,
+  "texte": "- Apparement il y aurait un vieux fortin en ruine [pos-constr:83] qui aurait été récupéré par ds indigènes."
+ },
+ {
+  "id": 223,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 171,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:83]."
+ },
+ {
+  "id": 224,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 171,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:83]."
+ },
+ {
+  "id": 225,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 172,
+  "texte": "- Je te déconseilles d'aller [pos-constr:84], ça serait par là que serait ce fort pris par des bandits."
+ },
+ {
+  "id": 226,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 172,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:84]."
+ },
+ {
+  "id": 227,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 172,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:84]."
+ },
+ {
+  "id": 228,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 173,
+  "texte": "- Je te déconseilles d'aller [pos-constr:85], ça serait par là que serait ce fort pris par des bandits."
+ },
+ {
+  "id": 229,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 173,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:85]."
+ },
+ {
+  "id": 230,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 173,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:85]."
+ },
+ {
+  "id": 231,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 174,
+  "texte": "- Je te déconseilles d'aller [pos-constr:86], ça serait par là que serait ce fort pris par des bandits."
+ },
+ {
+  "id": 232,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 174,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:86]."
+ },
+ {
+  "id": 233,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 174,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:86]."
+ },
+ {
+  "id": 234,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 175,
+  "texte": "- Je te déconseilles d'aller [pos-constr:87], ça serait par là que serait ce fort pris par des bandits."
+ },
+ {
+  "id": 235,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 175,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:87]."
+ },
+ {
+  "id": 236,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 175,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:87]."
+ },
+ {
+  "id": 237,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 176,
+  "texte": "- Je te déconseilles d'aller [pos-constr:88], ça serait par là que serait ce fort pris par des bandits."
+ },
+ {
+  "id": 238,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 176,
+  "texte": "- Il parait que des indigènes se serait installé dans vieux fortin abandonné [roy-constr:88]."
+ },
+ {
+  "id": 239,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 176,
+  "texte": "- Tu as entendu parlé de ce fortin abandonné qui aurait été pris par des indigènes ?[br]- Oui il parait qu'il serait [terr-constr:88]."
+ },
+ {
+  "id": 240,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 177,
+  "texte": "- Apparement il y aurait encore quelqu'un qui aurait disparu [pos-constr:89], je te parie que c'est là que se trouve fortesse qui a été récupéré par ce peuple ennemi dont tout le monde parle."
+ },
+ {
+  "id": 241,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 177,
+  "texte": "- Une fortesse [roy-constr:89] ! Une forteresse ! Donnée à nos ennemis ! Quel bandes d'incapables !."
+ },
+ {
+  "id": 242,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 177,
+  "texte": "- Nos ennemis qui ont réussi à récupérer une vielle forteresse [terr-constr:89], ça fait froid dans le dos ![br] - Ouais, il y a des endroits où il ne vaut mieux pas aller en ce moment."
+ },
+ {
+  "id": 243,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 178,
+  "texte": "- Apparement il y aurait encore quelqu'un qui aurait disparu [pos-constr:90], je te parie que c'est là que se trouve fortesse qui a été récupéré par ce peuple ennemi dont tout le monde parle."
+ },
+ {
+  "id": 244,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 178,
+  "texte": "- Une fortesse [roy-constr:90] ! Une forteresse ! Donnée à nos ennemis ! Quel bandes d'incapables !."
+ },
+ {
+  "id": 245,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 178,
+  "texte": "- Nos ennemis qui ont réussi à récupérer une vielle forteresse [terr-constr:90], ça fait froid dans le dos ![br] - Ouais, il y a des endroits où il ne vaut mieux pas aller en ce moment."
+ },
+ {
+  "id": 246,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 179,
+  "texte": "- Apparement il y aurait encore quelqu'un qui aurait disparu [pos-constr:91], je te parie que c'est là que se trouve fortesse qui a été récupéré par ce peuple ennemi dont tout le monde parle."
+ },
+ {
+  "id": 247,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 179,
+  "texte": "- Une fortesse [roy-constr:91] ! Une forteresse ! Donnée à nos ennemis ! Quel bandes d'incapables !."
+ },
+ {
+  "id": 248,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 179,
+  "texte": "- Nos ennemis qui ont réussi à récupérer une vielle forteresse [terr-constr:91], ça fait froid dans le dos ![br] - Ouais, il y a des endroits où il ne vaut mieux pas aller en ce moment."
+ },
+ {
+  "id": 249,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 180,
+  "texte": "- Apparement il y aurait encore quelqu'un qui aurait disparu [pos-constr:92], je te parie que c'est là que se trouve fortesse qui a été récupéré par ce peuple ennemi dont tout le monde parle."
+ },
+ {
+  "id": 250,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 180,
+  "texte": "- Une fortesse [roy-constr:92] ! Une forteresse ! Donnée à nos ennemis ! Quel bandes d'incapables !."
+ },
+ {
+  "id": 251,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 180,
+  "texte": "- Nos ennemis qui ont réussi à récupérer une vielle forteresse [terr-constr:92], ça fait froid dans le dos ![br] - Ouais, il y a des endroits où il ne vaut mieux pas aller en ce moment."
+ },
+ {
+  "id": 252,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 181,
+  "texte": "- Apparement il y aurait encore quelqu'un qui aurait disparu [pos-constr:93], je te parie que c'est là que se trouve fortesse qui a été récupéré par ce peuple ennemi dont tout le monde parle."
+ },
+ {
+  "id": 253,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 181,
+  "texte": "- Une fortesse [roy-constr:93] ! Une forteresse ! Donnée à nos ennemis ! Quel bandes d'incapables !."
+ },
+ {
+  "id": 254,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 181,
+  "texte": "- Nos ennemis qui ont réussi à récupérer une vielle forteresse [terr-constr:93], ça fait froid dans le dos ![br] - Ouais, il y a des endroits où il ne vaut mieux pas aller en ce moment."
+ },
+ {
+  "id": 255,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 182,
+  "texte": "- Tu connais la dernière ? On aurait trouvé les ruines d'un village abandonné [pos-constr:94] ![br]- Sérieux ? Tu sais pourqoi il a été abandonné ?"
+ },
+ {
+  "id": 256,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 182,
+  "texte": "- Apparement on aurait encore trouvé les ruines d'un village [roy-constr:94].[br] - Vu toutes les guerres qu'il y a eut, ça ne m'étonne pas…"
+ },
+ {
+  "id": 257,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 182,
+  "texte": "- Tiens, tu as entendu ? Ce vieux village en ruine [terr-constr:94] refait parler de lui ![br] - Ouais, je ne sais pas pourquoi on en fait tout un foin maintenant. Ça fait un moment qu'on sait qu'il est là pourtant."
+ },
+ {
+  "id": 258,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 183,
+  "texte": "- Tu connais la dernière ? On aurait trouvé les ruines d'un village abandonné [pos-constr:95] ![br]- Sérieux ? Tu sais pourqoi il a été abandonné ?"
+ },
+ {
+  "id": 259,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 183,
+  "texte": "- Apparement on aurait encore trouvé les ruines d'un village [roy-constr:95].[br] - Vu toutes les guerres qu'il y a eut, ça ne m'étonne pas…"
+ },
+ {
+  "id": 260,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 183,
+  "texte": "- Tiens, tu as entendu ? Ce vieux village en ruine [terr-constr:95] refait parler de lui ![br] - Ouais, je ne sais pas pourquoi on en fait tout un foin maintenant. Ça fait un moment qu'on sait qu'il est là pourtant."
+ },
+ {
+  "id": 261,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 184,
+  "texte": "- Tu connais la dernière ? On aurait trouvé les ruines d'un village abandonné [pos-constr:96] ![br]- Sérieux ? Tu sais pourqoi il a été abandonné ?"
+ },
+ {
+  "id": 262,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 184,
+  "texte": "- Apparement on aurait encore trouvé les ruines d'un village [roy-constr:96].[br] - Vu toutes les guerres qu'il y a eut, ça ne m'étonne pas…"
+ },
+ {
+  "id": 263,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 184,
+  "texte": "- Tiens, tu as entendu ? Ce vieux village en ruine [terr-constr:96] refait parler de lui ![br] - Ouais, je ne sais pas pourquoi on en fait tout un foin maintenant. Ça fait un moment qu'on sait qu'il est là pourtant."
+ },
+ {
+  "id": 264,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 185,
+  "texte": "- Tu connais la dernière ? On aurait trouvé les ruines d'un village abandonné [pos-constr:97] ![br]- Sérieux ? Tu sais pourqoi il a été abandonné ?"
+ },
+ {
+  "id": 265,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 185,
+  "texte": "- Apparement on aurait encore trouvé les ruines d'un village [roy-constr:97].[br] - Vu toutes les guerres qu'il y a eut, ça ne m'étonne pas…"
+ },
+ {
+  "id": 266,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 185,
+  "texte": "- Tiens, tu as entendu ? Ce vieux village en ruine [terr-constr:97] refait parler de lui ![br] - Ouais, je ne sais pas pourquoi on en fait tout un foin maintenant. Ça fait un moment qu'on sait qu'il est là pourtant."
+ },
+ {
+  "id": 267,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 186,
+  "texte": "- Tu connais la dernière ? On aurait trouvé les ruines d'un village abandonné [pos-constr:98] ![br]- Sérieux ? Tu sais pourqoi il a été abandonné ?"
+ },
+ {
+  "id": 268,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 186,
+  "texte": "- Apparement on aurait encore trouvé les ruines d'un village [roy-constr:98].[br] - Vu toutes les guerres qu'il y a eut, ça ne m'étonne pas…"
+ },
+ {
+  "id": 269,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 186,
+  "texte": "- Tiens, tu as entendu ? Ce vieux village en ruine [terr-constr:98] refait parler de lui ![br] - Ouais, je ne sais pas pourquoi on en fait tout un foin maintenant. Ça fait un moment qu'on sait qu'il est là pourtant."
+ },
+ {
+  "id": 270,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 187,
+  "texte": "- Tu sais quoi ? On aurait trouvé une bourgade indigène [pos-constr:99] ![br]- Ah oui ? On sait quel peuple l'habite ?"
+ },
+ {
+  "id": 271,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 187,
+  "texte": "- Tu connais la meilleure ? Il y a de nouveaux en habitants [roy-constr:99], on y a trouvé une bourgade indigène ![br] - Ah des nouveaux venus ?[br]- Oui, Je ne sais pas trop à quoi il ressemblent…"
+ },
+ {
+  "id": 272,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 187,
+  "texte": "- C'est fou ! On a découvert un nouveau peuple [terr-constr:99] ! Je ne pensais pas que ça pouvait encore arriver à notre époque."
+ },
+ {
+  "id": 273,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 188,
+  "texte": "- Tu sais quoi ? On aurait trouvé une bourgade indigène [pos-constr:100] ![br]- Ah oui ? On sait quel peuple l'habite ?"
+ },
+ {
+  "id": 274,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 188,
+  "texte": "- Tu connais la meilleure ? Il y a de nouveaux en habitants [roy-constr:100], on y a trouvé une bourgade indigène ![br] - Ah des nouveaux venus ?[br]- Oui, Je ne sais pas trop à quoi il ressemblent…"
+ },
+ {
+  "id": 275,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 188,
+  "texte": "- C'est fou ! On a découvert un nouveau peuple [terr-constr:100] ! Je ne pensais pas que ça pouvait encore arriver à notre époque."
+ },
+ {
+  "id": 276,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 189,
+  "texte": "- Tu sais quoi ? On aurait trouvé une bourgade indigène [pos-constr:101] ![br]- Ah oui ? On sait quel peuple l'habite ?"
+ },
+ {
+  "id": 277,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 189,
+  "texte": "- Tu connais la meilleure ? Il y a de nouveaux en habitants [roy-constr:101], on y a trouvé une bourgade indigène ![br] - Ah des nouveaux venus ?[br]- Oui, Je ne sais pas trop à quoi il ressemblent…"
+ },
+ {
+  "id": 278,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 189,
+  "texte": "- C'est fou ! On a découvert un nouveau peuple [terr-constr:101] ! Je ne pensais pas que ça pouvait encore arriver à notre époque."
+ },
+ {
+  "id": 279,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 190,
+  "texte": "- Tu sais quoi ? On aurait trouvé une bourgade indigène [pos-constr:102] ![br]- Ah oui ? On sait quel peuple l'habite ?"
+ },
+ {
+  "id": 280,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 190,
+  "texte": "- Tu connais la meilleure ? Il y a de nouveaux en habitants [roy-constr:102], on y a trouvé une bourgade indigène ![br] - Ah des nouveaux venus ?[br]- Oui, Je ne sais pas trop à quoi il ressemblent…"
+ },
+ {
+  "id": 281,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 190,
+  "texte": "- C'est fou ! On a découvert un nouveau peuple [terr-constr:102] ! Je ne pensais pas que ça pouvait encore arriver à notre époque."
+ },
+ {
+  "id": 282,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 191,
+  "texte": "- Tu sais quoi ? On aurait trouvé une bourgade indigène [pos-constr:103] ![br]- Ah oui ? On sait quel peuple l'habite ?"
+ },
+ {
+  "id": 283,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 191,
+  "texte": "- Tu connais la meilleure ? Il y a de nouveaux en habitants [roy-constr:103], on y a trouvé une bourgade indigène ![br] - Ah des nouveaux venus ?[br]- Oui, Je ne sais pas trop à quoi il ressemblent…"
+ },
+ {
+  "id": 284,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 191,
+  "texte": "- C'est fou ! On a découvert un nouveau peuple [terr-constr:103] ! Je ne pensais pas que ça pouvait encore arriver à notre époque."
+ },
+ {
+  "id": 285,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 192,
+  "texte": "- D'après les rumeurs ces bandits auraient installé leur bourg [pos-constr:104]."
+ },
+ {
+  "id": 286,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 192,
+  "texte": "- Tu as entendu parlé de ces bandits qui veulent former leur propre bourg au dessus des lois ?[br]- Oui, il parait qu'ils se sont installés [roy-constr:104]."
+ },
+ {
+  "id": 287,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 192,
+  "texte": "- Tiens, apparement le bourg formé par ces bandits rebels serait [terr-constr:104]. Du coup je ne sais pas si c'est une bonne idée ou non d'y aller."
+ },
+ {
+  "id": 288,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 193,
+  "texte": "- D'après les rumeurs ces bandits auraient installé leur bourg [pos-constr:105]."
+ },
+ {
+  "id": 289,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 193,
+  "texte": "- Tu as entendu parlé de ces bandits qui veulent former leur propre bourg au dessus des lois ?[br]- Oui, il parait qu'ils se sont installés [roy-constr:105]."
+ },
+ {
+  "id": 290,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 193,
+  "texte": "- Tiens, apparement le bourg formé par ces bandits rebels serait [terr-constr:105]. Du coup je ne sais pas si c'est une bonne idée ou non d'y aller."
+ },
+ {
+  "id": 291,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 194,
+  "texte": "- D'après les rumeurs ces bandits auraient installé leur bourg [pos-constr:106]."
+ },
+ {
+  "id": 292,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 194,
+  "texte": "- Tu as entendu parlé de ces bandits qui veulent former leur propre bourg au dessus des lois ?[br]- Oui, il parait qu'ils se sont installés [roy-constr:106]."
+ },
+ {
+  "id": 293,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 194,
+  "texte": "- Tiens, apparement le bourg formé par ces bandits rebels serait [terr-constr:106]. Du coup je ne sais pas si c'est une bonne idée ou non d'y aller."
+ },
+ {
+  "id": 294,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 195,
+  "texte": "- D'après les rumeurs ces bandits auraient installé leur bourg [pos-constr:107]."
+ },
+ {
+  "id": 295,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 195,
+  "texte": "- Tu as entendu parlé de ces bandits qui veulent former leur propre bourg au dessus des lois ?[br]- Oui, il parait qu'ils se sont installés [roy-constr:107]."
+ },
+ {
+  "id": 296,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 195,
+  "texte": "- Tiens, apparement le bourg formé par ces bandits rebels serait [terr-constr:107]. Du coup je ne sais pas si c'est une bonne idée ou non d'y aller."
+ },
+ {
+  "id": 297,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 196,
+  "texte": "- D'après les rumeurs ces bandits auraient installé leur bourg [pos-constr:108]."
+ },
+ {
+  "id": 298,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 196,
+  "texte": "- Tu as entendu parlé de ces bandits qui veulent former leur propre bourg au dessus des lois ?[br]- Oui, il parait qu'ils se sont installés [roy-constr:108]."
+ },
+ {
+  "id": 299,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 196,
+  "texte": "- Tiens, apparement le bourg formé par ces bandits rebels serait [terr-constr:108]. Du coup je ne sais pas si c'est une bonne idée ou non d'y aller."
+ },
+ {
+  "id": 300,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 197,
+  "texte": "- J'ai réussi à en savoir plus sur cette cité ennemie dont ont parlait hier, elle serait [pos-constr:109].[br] - La vache, je ne la pensais pas aussi proche !"
+ },
+ {
+  "id": 301,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 197,
+  "texte": "- Ça m'étonne qu'on ai pas vu cette cité ennemi plus tôt.[br]- Moi aussi, mais apparement elle serait récente, ils l'auraient installée [roy-constr:109], probalement en utilisant la magie."
+ },
+ {
+  "id": 302,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 197,
+  "texte": "- C'est étrange cette histoire de cité ennemie [terr-constr:109]. Comment on-t-ils fait pour arriver là sans que personne ne les vois ?[br] - Il paratrait qu'il ont utilisé une puissante magie. Moi je te dis, c'est pas rassurant !."
+ },
+ {
+  "id": 303,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 198,
+  "texte": "- J'ai réussi à en savoir plus sur cette cité ennemie dont ont parlait hier, elle serait [pos-constr:110].[br] - La vache, je ne la pensais pas aussi proche !"
+ },
+ {
+  "id": 304,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 198,
+  "texte": "- Ça m'étonne qu'on ai pas vu cette cité ennemi plus tôt.[br]- Moi aussi, mais apparement elle serait récente, ils l'auraient installée [roy-constr:110], probalement en utilisant la magie."
+ },
+ {
+  "id": 305,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 198,
+  "texte": "- C'est étrange cette histoire de cité ennemie [terr-constr:110]. Comment on-t-ils fait pour arriver là sans que personne ne les vois ?[br] - Il paratrait qu'il ont utilisé une puissante magie. Moi je te dis, c'est pas rassurant !."
+ },
+ {
+  "id": 306,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 199,
+  "texte": "- J'ai réussi à en savoir plus sur cette cité ennemie dont ont parlait hier, elle serait [pos-constr:111].[br] - La vache, je ne la pensais pas aussi proche !"
+ },
+ {
+  "id": 307,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 199,
+  "texte": "- Ça m'étonne qu'on ai pas vu cette cité ennemi plus tôt.[br]- Moi aussi, mais apparement elle serait récente, ils l'auraient installée [roy-constr:111], probalement en utilisant la magie."
+ },
+ {
+  "id": 308,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 199,
+  "texte": "- C'est étrange cette histoire de cité ennemie [terr-constr:111]. Comment on-t-ils fait pour arriver là sans que personne ne les vois ?[br] - Il paratrait qu'il ont utilisé une puissante magie. Moi je te dis, c'est pas rassurant !."
+ },
+ {
+  "id": 309,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 200,
+  "texte": "- J'ai réussi à en savoir plus sur cette cité ennemie dont ont parlait hier, elle serait [pos-constr:112].[br] - La vache, je ne la pensais pas aussi proche !"
+ },
+ {
+  "id": 310,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 200,
+  "texte": "- Ça m'étonne qu'on ai pas vu cette cité ennemi plus tôt.[br]- Moi aussi, mais apparement elle serait récente, ils l'auraient installée [roy-constr:112], probalement en utilisant la magie."
+ },
+ {
+  "id": 311,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 200,
+  "texte": "- C'est étrange cette histoire de cité ennemie [terr-constr:112]. Comment on-t-ils fait pour arriver là sans que personne ne les vois ?[br] - Il paratrait qu'il ont utilisé une puissante magie. Moi je te dis, c'est pas rassurant !."
+ },
+ {
+  "id": 312,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 201,
+  "texte": "- J'ai réussi à en savoir plus sur cette cité ennemie dont ont parlait hier, elle serait [pos-constr:113].[br] - La vache, je ne la pensais pas aussi proche !"
+ },
+ {
+  "id": 313,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 201,
+  "texte": "- Ça m'étonne qu'on ai pas vu cette cité ennemi plus tôt.[br]- Moi aussi, mais apparement elle serait récente, ils l'auraient installée [roy-constr:113], probalement en utilisant la magie."
+ },
+ {
+  "id": 314,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 201,
+  "texte": "- C'est étrange cette histoire de cité ennemie [terr-constr:113]. Comment on-t-ils fait pour arriver là sans que personne ne les vois ?[br] - Il paratrait qu'il ont utilisé une puissante magie. Moi je te dis, c'est pas rassurant !."
+ },
+ {
+  "id": 325,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 202,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:114]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 326,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 202,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:114] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 327,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 202,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:114] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 328,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 203,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:115]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 329,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 203,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:115] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 330,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 203,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:115] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 331,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 204,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:116]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 332,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 204,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:116] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 333,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 204,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:116] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 334,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 205,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:117]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 335,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 205,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:117] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 336,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 205,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:117] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 337,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 206,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:118]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 338,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 206,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:118] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 339,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 206,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:118] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 340,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 207,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:119]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 341,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 207,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:119] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 342,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 207,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:119] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 343,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 208,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:120]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 344,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 208,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:120] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 345,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 208,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:120] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 346,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 209,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:121]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 347,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 209,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:121] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 348,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 209,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:121] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 349,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 210,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:122]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 350,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 210,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:122] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 351,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 210,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:122] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 352,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 211,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:123]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 353,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 211,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:123] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 354,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 211,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:123] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 355,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 212,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:124]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 356,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 212,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:124] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 357,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 212,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:124] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 358,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 213,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:125]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 359,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 213,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:125] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 360,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 213,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:125] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 361,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 214,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:126]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 362,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 214,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:126] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 363,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 214,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:126] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 364,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 215,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:127]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 365,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 215,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:127] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 366,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 215,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:127] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 367,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 216,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:128]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 368,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 216,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:128] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 369,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 216,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:128] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 370,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 217,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:129]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 371,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 217,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:129] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 372,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 217,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:129] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 373,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 218,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:130]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 374,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 218,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:130] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 375,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 218,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:130] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 376,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 219,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:131]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 377,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 219,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:131] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 378,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 219,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:131] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 379,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 220,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:132]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 380,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 220,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:132] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 381,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 220,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:132] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 382,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 221,
+  "texte": "- Il parait qu'on aurait trouvé une vieille mine abandonée [pos-constr:133]. Il pourrait même encore il y avoir des pierres dedans."
+ },
+ {
+  "id": 383,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 221,
+  "texte": "- Tu te rappelles cette vielle mine qui serait [roy-constr:133] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de pierres dedans."
+ },
+ {
+  "id": 384,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 221,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille mine [terr-constr:133] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de pierres tout juste sorti de la mine."
+ },
+ {
+  "id": 385,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 222,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:134]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 386,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 222,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:134] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 387,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 222,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:134] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 388,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 223,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:135]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 389,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 223,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:135] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 390,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 223,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:135] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 391,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 224,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:136]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 392,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 224,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:136] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 393,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 224,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:136] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 394,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 225,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:137]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 395,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 225,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:137] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 396,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 225,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:137] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 397,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 226,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:138]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 398,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 226,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:138] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 399,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 226,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:138] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 400,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 227,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:139]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 401,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 227,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:139] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 402,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 227,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:139] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 403,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 228,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:140]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 404,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 228,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:140] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 405,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 228,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:140] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 406,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 229,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:141]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 407,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 229,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:141] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 408,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 229,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:141] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 409,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 230,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:142]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 410,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 230,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:142] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 411,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 230,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:142] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 412,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 231,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:143]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 413,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 231,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:143] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 414,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 231,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:143] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 415,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 232,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:144]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 416,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 232,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:144] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 417,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 232,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:144] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 418,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 233,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:145]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 419,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 233,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:145] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 420,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 233,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:145] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 421,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 234,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:146]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 422,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 234,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:146] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 423,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 234,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:146] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 424,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 235,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:147]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 425,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 235,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:147] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 426,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 235,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:147] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 427,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 236,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:148]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 428,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 236,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:148] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 429,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 236,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:148] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 430,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 237,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:149]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 431,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 237,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:149] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 432,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 237,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:149] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 433,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 238,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:150]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 434,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 238,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:150] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 435,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 238,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:150] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 436,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 239,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:151]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 437,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 239,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:151] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 438,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 239,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:151] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 439,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 240,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:152]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 440,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 240,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:152] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 441,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 240,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:152] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 442,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 241,
+  "texte": "- Il parait qu'on aurait trouvé une vieille meule à charbon abandonée [pos-constr:153]. Il pourrait même encore il y avoir du charbon dedans."
+ },
+ {
+  "id": 443,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 241,
+  "texte": "- Tu te rappelles cette vielle meule à charbon qui serait [roy-constr:153] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de charbon dedans."
+ },
+ {
+  "id": 444,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 241,
+  "texte": "- C'est quoi tout se foin à propos de cette vieille meule à charbon [terr-constr:153] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de charbon tout juste sorti de la meule."
+ },
+ {
+  "id": 445,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 242,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:154]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 446,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 242,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:154] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 447,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 242,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:154] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 448,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 243,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:155]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 449,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 243,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:155] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 450,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 243,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:155] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 451,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 244,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:156]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 452,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 244,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:156] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 453,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 244,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:156] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 454,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 245,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:157]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 455,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 245,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:157] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 456,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 245,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:157] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 457,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 246,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:158]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 458,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 246,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:158] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 459,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 246,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:158] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 460,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 247,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:159]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 461,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 247,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:159] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 462,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 247,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:159] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 463,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 248,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:160]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 464,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 248,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:160] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 465,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 248,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:160] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 466,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 249,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:161]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 467,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 249,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:161] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 468,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 249,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:161] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 469,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 250,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:162]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 470,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 250,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:162] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 471,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 250,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:162] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 472,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 251,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:163]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 473,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 251,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:163] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 474,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 251,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:163] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 475,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 252,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:164]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 476,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 252,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:164] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 477,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 252,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:164] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 478,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 253,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:165]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 479,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 253,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:165] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 480,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 253,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:165] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 481,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 254,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:166]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 482,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 254,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:166] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 483,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 254,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:166] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 484,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 255,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:167]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 485,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 255,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:167] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 486,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 255,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:167] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 487,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 256,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:168]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 488,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 256,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:168] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 489,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 256,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:168] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 490,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 257,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:169]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 491,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 257,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:169] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 492,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 257,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:169] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 493,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 258,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:170]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 494,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 258,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:170] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 495,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 258,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:170] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 496,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 259,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:171]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 497,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 259,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:171] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 498,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 259,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:171] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 499,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 260,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:172]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 500,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 260,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:172] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 501,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 260,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:172] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 502,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 261,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puit abandoné [pos-constr:173]. Il pourrait même encore il y avoir de l'eau dedans."
+ },
+ {
+  "id": 503,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 261,
+  "texte": "- Tu te rappelles ce vieux puit abandoné qui serait [roy-constr:173] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité d'eau dedans."
+ },
+ {
+  "id": 504,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 261,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puit abandoné [terr-constr:173] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'eau dedans."
+ },
+ {
+  "id": 505,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 262,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:174]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 506,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 262,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:174] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 507,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 262,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:174] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 508,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 263,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:175]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 509,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 263,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:175] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 510,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 263,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:175] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 511,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 264,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:176]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 512,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 264,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:176] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 513,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 264,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:176] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 514,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 265,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:177]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 515,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 265,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:177] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 516,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 265,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:177] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 517,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 266,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:178]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 518,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 266,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:178] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 519,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 266,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:178] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 520,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 267,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:179]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 521,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 267,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:179] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 522,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 267,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:179] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 523,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 268,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:180]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 524,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 268,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:180] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 525,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 268,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:180] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 526,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 269,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:181]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 527,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 269,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:181] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 528,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 269,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:181] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 529,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 270,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:182]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 530,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 270,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:182] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 531,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 270,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:182] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 532,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 271,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:183]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 533,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 271,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:183] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 534,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 271,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:183] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 535,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 272,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:184]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 536,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 272,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:184] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 537,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 272,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:184] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 538,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 273,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:185]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 539,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 273,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:185] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 540,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 273,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:185] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 541,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 274,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:186]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 542,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 274,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:186] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 543,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 274,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:186] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 544,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 275,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:187]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 545,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 275,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:187] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 546,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 275,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:187] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 547,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 276,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:189] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 548,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 276,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:189] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 549,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 277,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:190]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 550,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 277,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:190] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 551,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 277,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:190] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 552,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 278,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:191]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 553,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 278,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:191] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 554,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 278,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:191] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 555,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 279,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:192]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 556,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 279,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:192] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 557,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 279,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:192] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 558,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 280,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:193]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 559,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 280,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:193] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 560,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 280,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:193] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 561,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 281,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:194]. Il pourrait même encore il y avoir de la nourriture dedans."
+ },
+ {
+  "id": 562,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 281,
+  "texte": "- Tu te rappelles cette ferme abandonée qui serait [roy-constr:194] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de nourriture dedans."
+ },
+ {
+  "id": 563,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 281,
+  "texte": "- C'est quoi tout se foin à propos de cette ferme abandonée [terr-constr:194] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de nourriture tout juste sorti de la ferme."
+ },
+ {
+  "id": 564,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 282,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:195]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 565,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 282,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:195] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 566,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 282,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:195] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 567,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 283,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:196]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 568,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 283,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:196] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 569,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 283,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:196] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 570,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 284,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:197]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 571,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 284,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:197] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 572,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 284,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:197] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 573,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 285,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:198]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 574,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 285,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:198] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 575,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 285,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:198] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 576,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 286,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:199]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 577,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 286,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:199] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 578,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 286,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:199] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 579,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 287,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:200]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 580,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 287,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:200] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 581,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 287,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:200] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 582,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 288,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:201]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 583,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 288,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:201] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 584,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 288,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:201] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 585,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 289,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:202]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 586,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 289,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:202] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 587,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 289,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:202] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 588,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 290,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:203]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 589,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 290,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:203] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 590,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 290,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:203] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 591,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 291,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:204]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 592,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 291,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:204] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 593,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 291,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:204] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 594,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 292,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:205]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 595,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 292,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:205] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 596,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 292,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:205] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 597,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 293,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:206]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 598,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 293,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:206] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 599,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 293,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:206] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 600,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 294,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:207]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 601,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 294,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:207] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 602,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 294,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:207] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 603,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 295,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:208]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 604,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 295,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:208] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 605,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 295,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:208] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 606,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 296,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:209]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 607,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 296,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:209] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 608,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 296,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:209] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 609,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 297,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:210]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 610,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 297,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:210] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 611,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 297,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:210] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 612,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 298,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:211]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 613,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 298,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:211] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 614,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 298,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:211] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 615,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 299,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:212]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 616,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 299,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:212] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 617,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 299,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:212] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 618,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 300,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:213]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 619,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 300,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:213] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 620,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 300,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:213] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 621,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 301,
+  "texte": "- Il parait qu'on aurait trouvé une vielle scierie abandonée [pos-constr:214]. Il pourrait même encore il y avoir du bois dedans."
+ },
+ {
+  "id": 622,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 301,
+  "texte": "- Tu te rappelles cette vielle scierie abandonée qui serait [roy-constr:214] ? Apparement elle aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de bois dedans."
+ },
+ {
+  "id": 623,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 301,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:214] ?[br] - Certains disent qu'elle aurait été abandonnée avec plein de bois tout juste sorti de la scierie."
+ },
+ {
+  "id": 624,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 302,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:215]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 625,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 302,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:215] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 626,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 302,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:215] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 627,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 303,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:216]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 628,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 303,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:216] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 629,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 303,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:216] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 630,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 304,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:217]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 631,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 304,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:217] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 632,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 304,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:217] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 633,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 305,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:218]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 634,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 305,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:218] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 635,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 305,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:218] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 636,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 306,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:219]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 637,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 306,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:219] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 638,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 306,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:219] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 639,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 307,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:220]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 640,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 307,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:220] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 641,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 307,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:220] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 642,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 308,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:221]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 643,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 308,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:221] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 644,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 308,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:221] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 645,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 309,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:222]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 646,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 309,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:222] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 647,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 309,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:222] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 648,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 310,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:223]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 649,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 310,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:223] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 650,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 310,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:223] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 651,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 311,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:224]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 652,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 311,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:224] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 653,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 311,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:224] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 654,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 312,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:225]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 655,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 312,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:225] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 656,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 312,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:225] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 657,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 313,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:226]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 658,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 313,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:226] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 659,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 313,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:226] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 660,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 314,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:227]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 661,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 314,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:227] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 662,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 314,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:227] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 663,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 315,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:228]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 664,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 315,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:228] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 665,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 315,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:228] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 666,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 316,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:229]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 667,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 316,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:229] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 668,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 316,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:229] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 669,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 317,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:230]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 670,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 317,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:230] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 671,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 317,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:230] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 672,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 318,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:231]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 673,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 318,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:231] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 674,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 318,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:231] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 675,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 319,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:232]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 676,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 319,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:232] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 677,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 319,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:232] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 678,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 320,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:233]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 679,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 320,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:233] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 680,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 320,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:233] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 681,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 321,
+  "texte": "- Il parait qu'on aurait trouvé un vieux puits à essence abandoné [pos-constr:234]. Il pourrait même encore il y avoir d'essence magique dedans."
+ },
+ {
+  "id": 682,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 321,
+  "texte": "- Tu te rappelles ce vieux puits à essence abandoné qui serait [roy-constr:234] ? Apparement il aurait été abandonné tellement vite qu'il resterait encore de bonnes quantité d'essence magique dedans."
+ },
+ {
+  "id": 683,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 321,
+  "texte": "- C'est quoi tout se foin à propos de ce vieux puits à essence [terr-constr:234] ?[br] - Certains disent qu'il aurait été abandonné avec plein d'essence magique tout juste sorti du puit."
+ },
+ {
+  "id": 684,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 322,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:235]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 685,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 322,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:235] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 686,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 322,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:235] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 687,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 323,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:236]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 688,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 323,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:236] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 689,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 323,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:236] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 690,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 324,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:237]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 691,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 324,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:237] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 692,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 324,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:237] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 693,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 325,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:238]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 694,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 325,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:238] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 695,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 325,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:238] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 696,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 326,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:239]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 697,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 326,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:239] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 698,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 326,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:239] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 699,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 327,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:240]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 700,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 327,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:240] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 701,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 327,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:240] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 702,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 328,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:241]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 703,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 328,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:241] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 704,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 328,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:241] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 705,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 329,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:242]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 706,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 329,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:242] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 707,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 329,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:242] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 708,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 330,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:243]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 709,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 330,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:243] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 710,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 330,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:243] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 711,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 331,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:244]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 712,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 331,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:244] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 713,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 331,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:244] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 714,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 332,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:245]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 715,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 332,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:245] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 716,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 332,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:245] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 717,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 333,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:246]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 718,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 333,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:246] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 719,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 333,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:246] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 720,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 334,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:247]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 721,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 334,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:247] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 722,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 334,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:247] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 723,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 335,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:248]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 724,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 335,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:248] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 725,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 335,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:248] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 726,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 336,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:249]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 727,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 336,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:249] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 728,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 336,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:249] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 729,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 337,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:250]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 730,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 337,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:250] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 731,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 337,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:250] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 732,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 338,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:251]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 733,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 338,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:251] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 734,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 338,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:251] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 735,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 339,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:252]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 736,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 339,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:252] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 737,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 339,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:252] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 738,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 340,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:188]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 739,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 340,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:188] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 740,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 340,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:188] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 741,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 341,
+  "texte": "- Il parait qu'on aurait trouvé une vielle carrière de sable abandonée [pos-constr:80]. Il pourrait même encore il y avoir du sable dedans."
+ },
+ {
+  "id": 742,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 341,
+  "texte": "- Tu te rappelles cette vielle carrière de sable abandonée qui serait [roy-constr:80] ? Apparement il aurait été abandonnée tellement vite qu'il resterait encore de bonnes quantité de sable dedans."
+ },
+ {
+  "id": 743,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 341,
+  "texte": "- C'est quoi tout se foin à propos de cette scierie ferme abandonée [terr-constr:80] ?[br] - Certains disent 'elle aurait été abandonnée avec plein de sable tout juste sorti de la carrière."
+ },
+ {
+  "id": 744,
+  "type": "indice",
+  "royaumes": 65535,
+  "etape_quete": 276,
+  "texte": "- Il parait qu'on aurait trouvé une ferme abandonée [pos-constr:189]. Il pourrait même encore il y avoir de la nourriture dedans."
+ }
+]

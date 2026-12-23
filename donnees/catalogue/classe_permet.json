@@ -1,0 +1,1930 @@
+[
+ {
+  "id": 1,
+  "id_classe": 1,
+  "competence": "melee",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 2,
+  "id_classe": 1,
+  "competence": "esquive",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 3,
+  "id_classe": 2,
+  "competence": "incantation",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 4,
+  "id_classe": 3,
+  "competence": "melee",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 5,
+  "id_classe": 3,
+  "competence": "esquive",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 6,
+  "id_classe": 4,
+  "competence": "melee",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 7,
+  "id_classe": 4,
+  "competence": "esquive",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 8,
+  "id_classe": 5,
+  "competence": "incantation",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 9,
+  "id_classe": 5,
+  "competence": "sort_element",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 10,
+  "id_classe": 6,
+  "competence": "incantation",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 11,
+  "id_classe": 6,
+  "competence": "sort_vie",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 12,
+  "id_classe": 1,
+  "competence": "distance",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 18,
+  "id_classe": 8,
+  "competence": "esquive",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 19,
+  "id_classe": 8,
+  "competence": "distance",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 20,
+  "id_classe": 2,
+  "competence": "sort_vie",
+  "permet": 100,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 21,
+  "id_classe": 2,
+  "competence": "sort_mort",
+  "permet": 100,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 22,
+  "id_classe": 2,
+  "competence": "sort_element",
+  "permet": 100,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 23,
+  "id_classe": 1,
+  "competence": "blocage",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 24,
+  "id_classe": 3,
+  "competence": "blocage",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 25,
+  "id_classe": 4,
+  "competence": "blocage",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 26,
+  "id_classe": 3,
+  "competence": "maitrise_critique",
+  "permet": 100,
+  "new": "yes",
+  "categorie": 1
+ },
+ {
+  "id": 27,
+  "id_classe": 3,
+  "competence": "maitrise_dague",
+  "permet": 100,
+  "new": "yes",
+  "categorie": 1
+ },
+ {
+  "id": 28,
+  "id_classe": 8,
+  "competence": "maitrise_arc",
+  "permet": 100,
+  "new": "yes",
+  "categorie": 1
+ },
+ {
+  "id": 29,
+  "id_classe": 8,
+  "competence": "maitrise_critique",
+  "permet": 100,
+  "new": "yes",
+  "categorie": 1
+ },
+ {
+  "id": 30,
+  "id_classe": 4,
+  "competence": "maitrise_epee",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 31,
+  "id_classe": 4,
+  "competence": "maitrise_hache",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 33,
+  "id_classe": 9,
+  "competence": "melee",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 34,
+  "id_classe": 9,
+  "competence": "maitrise_critique",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 35,
+  "id_classe": 9,
+  "competence": "esquive",
+  "permet": 600,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 36,
+  "id_classe": 9,
+  "competence": "maitrise_dague",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 37,
+  "id_classe": 10,
+  "competence": "maitrise_epee",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 38,
+  "id_classe": 10,
+  "competence": "blocage",
+  "permet": 500,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 39,
+  "id_classe": 10,
+  "competence": "maitrise_hache",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 40,
+  "id_classe": 10,
+  "competence": "esquive",
+  "permet": 350,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 41,
+  "id_classe": 10,
+  "competence": "melee",
+  "permet": 600,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 42,
+  "id_classe": 11,
+  "competence": "distance",
+  "permet": 600,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 43,
+  "id_classe": 11,
+  "competence": "maitrise_arc",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 44,
+  "id_classe": 11,
+  "competence": "maitrise_critique",
+  "permet": 150,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 45,
+  "id_classe": 11,
+  "competence": "esquive",
+  "permet": 350,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 46,
+  "id_classe": 12,
+  "competence": "sort_vie",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 47,
+  "id_classe": 12,
+  "competence": "incantation",
+  "permet": 600,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 48,
+  "id_classe": 12,
+  "competence": "esquive",
+  "permet": 200,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 49,
+  "id_classe": 13,
+  "competence": "sort_mort",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 50,
+  "id_classe": 13,
+  "competence": "incantation",
+  "permet": 600,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 51,
+  "id_classe": 13,
+  "competence": "esquive",
+  "permet": 200,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 52,
+  "id_classe": 14,
+  "competence": "sort_element",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 53,
+  "id_classe": 14,
+  "competence": "incantation",
+  "permet": 600,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 54,
+  "id_classe": 14,
+  "competence": "esquive",
+  "permet": 200,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 55,
+  "id_classe": 3,
+  "competence": "art_critique",
+  "permet": 100,
+  "new": "yes",
+  "categorie": 1
+ },
+ {
+  "id": 56,
+  "id_classe": 9,
+  "competence": "art_critique",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 57,
+  "id_classe": 15,
+  "competence": "incantation",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 58,
+  "id_classe": 15,
+  "competence": "sort_mort",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 59,
+  "id_classe": 16,
+  "competence": "facteur_magie",
+  "permet": 1.3,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 60,
+  "id_classe": 16,
+  "competence": "melee",
+  "permet": 450,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 61,
+  "id_classe": 16,
+  "competence": "esquive",
+  "permet": 350,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 62,
+  "id_classe": 16,
+  "competence": "maitrise_epee",
+  "permet": 150,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 63,
+  "id_classe": 16,
+  "competence": "blocage",
+  "permet": 450,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 65,
+  "id_classe": 16,
+  "competence": "sort_vie",
+  "permet": 200,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 66,
+  "id_classe": 6,
+  "competence": "sort_groupe",
+  "permet": 2,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 67,
+  "id_classe": 9,
+  "competence": "blocage",
+  "permet": 350,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 68,
+  "id_classe": 15,
+  "competence": "sort_groupe_sort_mort",
+  "permet": 2,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 69,
+  "id_classe": 5,
+  "competence": "sort_groupe_sort_element",
+  "permet": 2,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 70,
+  "id_classe": 5,
+  "competence": "blocage",
+  "permet": 150,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 71,
+  "id_classe": 5,
+  "competence": "esquive",
+  "permet": 150,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 72,
+  "id_classe": 6,
+  "competence": "blocage",
+  "permet": 150,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 73,
+  "id_classe": 6,
+  "competence": "esquive",
+  "permet": 150,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 74,
+  "id_classe": 15,
+  "competence": "esquive",
+  "permet": 150,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 75,
+  "id_classe": 15,
+  "competence": "blocage",
+  "permet": 150,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 76,
+  "id_classe": 14,
+  "competence": "blocage",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 77,
+  "id_classe": 12,
+  "competence": "blocage",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 78,
+  "id_classe": 13,
+  "competence": "blocage",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 79,
+  "id_classe": 16,
+  "competence": "incantation",
+  "permet": 250,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 80,
+  "id_classe": 12,
+  "competence": "sort_groupe",
+  "permet": 2,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 81,
+  "id_classe": 3,
+  "competence": "survie_humanoide",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 82,
+  "id_classe": 5,
+  "competence": "survie_magique",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 83,
+  "id_classe": 8,
+  "competence": "survie_bete",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 84,
+  "id_classe": 9,
+  "competence": "survie_humanoide",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 85,
+  "id_classe": 11,
+  "competence": "survie_bete",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 86,
+  "id_classe": 13,
+  "competence": "survie_magique",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 87,
+  "id_classe": 14,
+  "competence": "survie_magique",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 88,
+  "id_classe": 15,
+  "competence": "survie_magique",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 89,
+  "id_classe": 16,
+  "competence": "maitrise_bouclier",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 90,
+  "id_classe": 4,
+  "competence": "maitrise_bouclier",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 91,
+  "id_classe": 10,
+  "competence": "maitrise_bouclier",
+  "permet": 100,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 92,
+  "id_classe": 17,
+  "competence": "melee",
+  "permet": 500,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 93,
+  "id_classe": 17,
+  "competence": "esquive",
+  "permet": 800,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 94,
+  "id_classe": 17,
+  "competence": "maitrise_dague",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 95,
+  "id_classe": 17,
+  "competence": "art_critique",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 96,
+  "id_classe": 17,
+  "competence": "survie_humanoide",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 97,
+  "id_classe": 18,
+  "competence": "melee",
+  "permet": 800,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 98,
+  "id_classe": 18,
+  "competence": "maitrise_epee",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 99,
+  "id_classe": 18,
+  "competence": "maitrise_hache",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 100,
+  "id_classe": 18,
+  "competence": "maitrise_bouclier",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 101,
+  "id_classe": 18,
+  "competence": "esquive",
+  "permet": 450,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 102,
+  "id_classe": 18,
+  "competence": "blocage",
+  "permet": 650,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 103,
+  "id_classe": 19,
+  "competence": "distance",
+  "permet": 800,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 104,
+  "id_classe": 19,
+  "competence": "maitrise_arc",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 105,
+  "id_classe": 19,
+  "competence": "maitrise_critique",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 106,
+  "id_classe": 19,
+  "competence": "esquive",
+  "permet": 400,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 107,
+  "id_classe": 19,
+  "competence": "survie_bete",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 108,
+  "id_classe": 20,
+  "competence": "incantation",
+  "permet": 800,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 109,
+  "id_classe": 20,
+  "competence": "sort_vie",
+  "permet": 500,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 110,
+  "id_classe": 20,
+  "competence": "blocage",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 111,
+  "id_classe": 20,
+  "competence": "survie_magique",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 112,
+  "id_classe": 21,
+  "competence": "incantation",
+  "permet": 800,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 113,
+  "id_classe": 21,
+  "competence": "sort_mort",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 114,
+  "id_classe": 21,
+  "competence": "blocage",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 115,
+  "id_classe": 21,
+  "competence": "survie_magique",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 116,
+  "id_classe": 22,
+  "competence": "incantation",
+  "permet": 800,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 117,
+  "id_classe": 22,
+  "competence": "sort_element",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 118,
+  "id_classe": 22,
+  "competence": "blocage",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 119,
+  "id_classe": 22,
+  "competence": "survie_magique",
+  "permet": 300,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 120,
+  "id_classe": 23,
+  "competence": "melee",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 121,
+  "id_classe": 23,
+  "competence": "blocage",
+  "permet": 550,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 122,
+  "id_classe": 23,
+  "competence": "esquive",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 123,
+  "id_classe": 23,
+  "competence": "maitrise_epee",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 124,
+  "id_classe": 23,
+  "competence": "maitrise_bouclier",
+  "permet": 250,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 125,
+  "id_classe": 23,
+  "competence": "incantation",
+  "permet": 400,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 126,
+  "id_classe": 23,
+  "competence": "sort_vie",
+  "permet": 350,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 127,
+  "id_classe": 20,
+  "competence": "esquive",
+  "permet": 250,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 128,
+  "id_classe": 21,
+  "competence": "esquive",
+  "permet": 250,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 129,
+  "id_classe": 22,
+  "competence": "esquive",
+  "permet": 250,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 130,
+  "id_classe": 24,
+  "competence": "distance",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 131,
+  "id_classe": 24,
+  "competence": "esquive",
+  "permet": 200,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 132,
+  "id_classe": 24,
+  "competence": "survie_bete",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 133,
+  "id_classe": 24,
+  "competence": "dressage",
+  "permet": 300,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 134,
+  "id_classe": 24,
+  "competence": "max_pet",
+  "permet": 2,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 135,
+  "id_classe": 25,
+  "competence": "max_pet",
+  "permet": 2,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 136,
+  "id_classe": 25,
+  "competence": "dressage",
+  "permet": 300,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 137,
+  "id_classe": 25,
+  "competence": "sort_vie",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 138,
+  "id_classe": 25,
+  "competence": "incantation",
+  "permet": 250,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 139,
+  "id_classe": 25,
+  "competence": "esquive",
+  "permet": 150,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 140,
+  "id_classe": 25,
+  "competence": "blocage",
+  "permet": 150,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 141,
+  "id_classe": 26,
+  "competence": "dressage",
+  "permet": 300,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 142,
+  "id_classe": 26,
+  "competence": "sort_element",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 143,
+  "id_classe": 26,
+  "competence": "incantation",
+  "permet": 250,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 144,
+  "id_classe": 26,
+  "competence": "esquive",
+  "permet": 150,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 145,
+  "id_classe": 26,
+  "competence": "blocage",
+  "permet": 150,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 146,
+  "id_classe": 26,
+  "competence": "survie_magique",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 147,
+  "id_classe": 26,
+  "competence": "max_pet",
+  "permet": 2,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 148,
+  "id_classe": 27,
+  "competence": "dressage",
+  "permet": 300,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 149,
+  "id_classe": 27,
+  "competence": "sort_mort",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 150,
+  "id_classe": 27,
+  "competence": "incantation",
+  "permet": 250,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 151,
+  "id_classe": 27,
+  "competence": "esquive",
+  "permet": 150,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 152,
+  "id_classe": 27,
+  "competence": "blocage",
+  "permet": 150,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 153,
+  "id_classe": 27,
+  "competence": "survie_magique",
+  "permet": 100,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 154,
+  "id_classe": 27,
+  "competence": "max_pet",
+  "permet": 2,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 155,
+  "id_classe": 28,
+  "competence": "dressage",
+  "permet": 450,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 156,
+  "id_classe": 28,
+  "competence": "incantation",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 157,
+  "id_classe": 28,
+  "competence": "sort_element",
+  "permet": 250,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 158,
+  "id_classe": 28,
+  "competence": "esquive",
+  "permet": 200,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 159,
+  "id_classe": 28,
+  "competence": "blocage",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 160,
+  "id_classe": 28,
+  "competence": "survie_magique",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 161,
+  "id_classe": 28,
+  "competence": "max_pet",
+  "permet": 3,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 162,
+  "id_classe": 29,
+  "competence": "dressage",
+  "permet": 450,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 163,
+  "id_classe": 29,
+  "competence": "incantation",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 164,
+  "id_classe": 29,
+  "competence": "sort_vie",
+  "permet": 250,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 165,
+  "id_classe": 29,
+  "competence": "esquive",
+  "permet": 200,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 166,
+  "id_classe": 29,
+  "competence": "blocage",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 167,
+  "id_classe": 29,
+  "competence": "max_pet",
+  "permet": 3,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 168,
+  "id_classe": 30,
+  "competence": "dressage",
+  "permet": 450,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 169,
+  "id_classe": 30,
+  "competence": "incantation",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 170,
+  "id_classe": 30,
+  "competence": "sort_mort",
+  "permet": 250,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 171,
+  "id_classe": 30,
+  "competence": "esquive",
+  "permet": 200,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 172,
+  "id_classe": 30,
+  "competence": "blocage",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 173,
+  "id_classe": 30,
+  "competence": "survie_magique",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 174,
+  "id_classe": 30,
+  "competence": "max_pet",
+  "permet": 3,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 175,
+  "id_classe": 31,
+  "competence": "dressage",
+  "permet": 450,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 176,
+  "id_classe": 31,
+  "competence": "distance",
+  "permet": 450,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 177,
+  "id_classe": 31,
+  "competence": "esquive",
+  "permet": 300,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 178,
+  "id_classe": 31,
+  "competence": "survie_bete",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 179,
+  "id_classe": 31,
+  "competence": "max_pet",
+  "permet": 3,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 180,
+  "id_classe": 32,
+  "competence": "facteur_magie",
+  "permet": 1.3,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 181,
+  "id_classe": 32,
+  "competence": "esquive",
+  "permet": 450,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 182,
+  "id_classe": 32,
+  "competence": "melee",
+  "permet": 350,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 183,
+  "id_classe": 32,
+  "competence": "blocage",
+  "permet": 350,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 184,
+  "id_classe": 32,
+  "competence": "incantation",
+  "permet": 250,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 185,
+  "id_classe": 32,
+  "competence": "sort_element",
+  "permet": 200,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 186,
+  "id_classe": 32,
+  "competence": "maitrise_dague",
+  "permet": 150,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 187,
+  "id_classe": 32,
+  "competence": "survie_humanoide",
+  "permet": 150,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 188,
+  "id_classe": 32,
+  "competence": "maitrise_critique",
+  "permet": 100,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 189,
+  "id_classe": 32,
+  "competence": "art_critique",
+  "permet": 100,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 190,
+  "id_classe": 33,
+  "competence": "facteur_magie",
+  "permet": 1.3,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 191,
+  "id_classe": 33,
+  "competence": "distance",
+  "permet": 450,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 192,
+  "id_classe": 33,
+  "competence": "maitrise_arc",
+  "permet": 150,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 193,
+  "id_classe": 33,
+  "competence": "esquive",
+  "permet": 350,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 194,
+  "id_classe": 33,
+  "competence": "survie_bete",
+  "permet": 150,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 195,
+  "id_classe": 33,
+  "competence": "incantation",
+  "permet": 250,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 196,
+  "id_classe": 33,
+  "competence": "sort_mort",
+  "permet": 200,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 197,
+  "id_classe": 34,
+  "competence": "dressage",
+  "permet": 600,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 198,
+  "id_classe": 34,
+  "competence": "max_pet",
+  "permet": 4,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 199,
+  "id_classe": 34,
+  "competence": "survie_magique",
+  "permet": 250,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 200,
+  "id_classe": 34,
+  "competence": "incantation",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 201,
+  "id_classe": 34,
+  "competence": "sort_element",
+  "permet": 350,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 202,
+  "id_classe": 34,
+  "competence": "esquive",
+  "permet": 250,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 203,
+  "id_classe": 34,
+  "competence": "blocage",
+  "permet": 250,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 204,
+  "id_classe": 35,
+  "competence": "dressage",
+  "permet": 600,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 205,
+  "id_classe": 35,
+  "competence": "max_pet",
+  "permet": 4,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 206,
+  "id_classe": 35,
+  "competence": "incantation",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 207,
+  "id_classe": 35,
+  "competence": "sort_vie",
+  "permet": 350,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 208,
+  "id_classe": 35,
+  "competence": "esquive",
+  "permet": 250,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 209,
+  "id_classe": 35,
+  "competence": "blocage",
+  "permet": 250,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 210,
+  "id_classe": 36,
+  "competence": "dressage",
+  "permet": 600,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 211,
+  "id_classe": 36,
+  "competence": "max_pet",
+  "permet": 4,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 212,
+  "id_classe": 36,
+  "competence": "survie_magique",
+  "permet": 250,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 213,
+  "id_classe": 36,
+  "competence": "incantation",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 214,
+  "id_classe": 36,
+  "competence": "sort_mort",
+  "permet": 350,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 215,
+  "id_classe": 36,
+  "competence": "esquive",
+  "permet": 250,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 216,
+  "id_classe": 36,
+  "competence": "blocage",
+  "permet": 250,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 217,
+  "id_classe": 37,
+  "competence": "dressage",
+  "permet": 600,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 218,
+  "id_classe": 37,
+  "competence": "max_pet",
+  "permet": 4,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 219,
+  "id_classe": 37,
+  "competence": "distance",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 220,
+  "id_classe": 37,
+  "competence": "esquive",
+  "permet": 400,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 221,
+  "id_classe": 37,
+  "competence": "survie_bete",
+  "permet": 250,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 222,
+  "id_classe": 38,
+  "competence": "incantation",
+  "permet": 400,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 223,
+  "id_classe": 38,
+  "competence": "sort_element",
+  "permet": 350,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 224,
+  "id_classe": 38,
+  "competence": "esquive",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 225,
+  "id_classe": 38,
+  "competence": "maitrise_dague",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 226,
+  "id_classe": 38,
+  "competence": "survie_humanoide",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 227,
+  "id_classe": 38,
+  "competence": "maitrise_critique",
+  "permet": 150,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 228,
+  "id_classe": 38,
+  "competence": "art_critique",
+  "permet": 150,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 229,
+  "id_classe": 38,
+  "competence": "melee",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 230,
+  "id_classe": 39,
+  "competence": "incantation",
+  "permet": 400,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 231,
+  "id_classe": 39,
+  "competence": "sort_mort",
+  "permet": 350,
+  "new": "no",
+  "categorie": 2
+ },
+ {
+  "id": 232,
+  "id_classe": 39,
+  "competence": "distance",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 233,
+  "id_classe": 39,
+  "competence": "maitrise_arc",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 234,
+  "id_classe": 39,
+  "competence": "esquive",
+  "permet": 400,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 235,
+  "id_classe": 39,
+  "competence": "survie_bete",
+  "permet": 200,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 236,
+  "id_classe": 20,
+  "competence": "sort_vie",
+  "permet": 550,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 237,
+  "id_classe": 38,
+  "competence": "blocage",
+  "permet": 400,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 238,
+  "id_classe": 17,
+  "competence": "maitrise_critique",
+  "permet": 200,
+  "new": "no",
+  "categorie": 1
+ },
+ {
+  "id": 239,
+  "id_classe": 17,
+  "competence": "blocage",
+  "permet": 350,
+  "new": "no",
+  "categorie": null
+ },
+ {
+  "id": 240,
+  "id_classe": 17,
+  "competence": "blocage",
+  "permet": 400,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 241,
+  "id_classe": 17,
+  "competence": "blocage",
+  "permet": 400,
+  "new": "no",
+  "categorie": 0
+ },
+ {
+  "id": 242,
+  "id_classe": 26,
+  "competence": "sort_groupe_sort_element",
+  "permet": 1,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 243,
+  "id_classe": 27,
+  "competence": "sort_groupe_sort_mort",
+  "permet": 1,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 244,
+  "id_classe": 25,
+  "competence": "sort_groupe_sort_vie",
+  "permet": 1,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 245,
+  "id_classe": 32,
+  "competence": "sort_groupe_sort_element",
+  "permet": 1,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 246,
+  "id_classe": 33,
+  "competence": "sort_groupe_sort_mort",
+  "permet": 1,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 247,
+  "id_classe": 16,
+  "competence": "sort_groupe_sort_vie",
+  "permet": 1,
+  "new": "yes",
+  "categorie": null
+ },
+ {
+  "id": 248,
+  "id_classe": 17,
+  "competence": "maitrise_critique",
+  "permet": 300,
+  "new": "no",
+  "categorie": 1
+ }
+]

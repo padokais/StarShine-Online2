@@ -1,0 +1,57 @@
+[
+ {
+  "id": 1,
+  "nom": "Festin",
+  "type": "famine",
+  "action": 0,
+  "cout": 10,
+  "type_buff": "",
+  "effet": 0,
+  "description": "Supprime la famine a tous les joueurs du royaume.",
+  "duree": 0
+ },
+ {
+  "id": 2,
+  "nom": "Moral",
+  "type": "buff",
+  "action": 0,
+  "cout": 20,
+  "type_buff": "moral",
+  "effet": 10,
+  "description": "Augmente l'honneur gagné de 10%.",
+  "duree": 2678400
+ },
+ {
+  "id": 3,
+  "nom": "Moral II",
+  "type": "buff",
+  "action": 0,
+  "cout": 40,
+  "type_buff": "moral",
+  "effet": 20,
+  "description": "Augmente l'honneur gagné de 20%.",
+  "duree": 2678400
+ },
+ {
+  "id": 4,
+  "nom": "Rune royale",
+  "type": "buff",
+  "action": 0,
+  "cout": 20,
+  "type_buff": "buff_rune",
+  "effet": 2,
+  "description": "Augmente la RM de 2",
+  "duree": 604800
+ },
+ {
+  "id": 5,
+  "nom": "Rush",
+  "type": "buff",
+  "action": 0,
+  "cout": 20,
+  "type_buff": "buff_rush",
+  "effet": 1,
+  "description": "Diminue le cout en PA des deplacements de 1",
+  "duree": 86400
+ }
+]

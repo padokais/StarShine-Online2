@@ -1,0 +1,757 @@
+[
+ {
+  "id_batiment": 2,
+  "bonus": "royaume",
+  "valeur": null
+ },
+ {
+  "id_batiment": 3,
+  "bonus": "royaume",
+  "valeur": null
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "royaume",
+  "valeur": null
+ },
+ {
+  "id_batiment": 11,
+  "bonus": "royaume",
+  "valeur": null
+ },
+ {
+  "id_batiment": 12,
+  "bonus": "royaume",
+  "valeur": null
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "teleport",
+  "valeur": null
+ },
+ {
+  "id_batiment": 10,
+  "bonus": "teleport",
+  "valeur": null
+ },
+ {
+  "id_batiment": 11,
+  "bonus": "teleport",
+  "valeur": null
+ },
+ {
+  "id_batiment": 12,
+  "bonus": "teleport",
+  "valeur": null
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "poste",
+  "valeur": null
+ },
+ {
+  "id_batiment": 11,
+  "bonus": "poste",
+  "valeur": null
+ },
+ {
+  "id_batiment": 12,
+  "bonus": "poste",
+  "valeur": null
+ },
+ {
+  "id_batiment": 1,
+  "bonus": "taverne",
+  "valeur": null
+ },
+ {
+  "id_batiment": 2,
+  "bonus": "taverne",
+  "valeur": null
+ },
+ {
+  "id_batiment": 3,
+  "bonus": "taverne",
+  "valeur": null
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "taverne",
+  "valeur": null
+ },
+ {
+  "id_batiment": 11,
+  "bonus": "taverne",
+  "valeur": null
+ },
+ {
+  "id_batiment": 12,
+  "bonus": "taverne",
+  "valeur": null
+ },
+ {
+  "id_batiment": 3,
+  "bonus": "alchimiste",
+  "valeur": null
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "alchimiste",
+  "valeur": null
+ },
+ {
+  "id_batiment": 1,
+  "bonus": "ecurie",
+  "valeur": null
+ },
+ {
+  "id_batiment": 2,
+  "bonus": "ecurie",
+  "valeur": null
+ },
+ {
+  "id_batiment": 3,
+  "bonus": "ecurie",
+  "valeur": null
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "ecurie",
+  "valeur": null
+ },
+ {
+  "id_batiment": 11,
+  "bonus": "ecurie",
+  "valeur": null
+ },
+ {
+  "id_batiment": 12,
+  "bonus": "ecurie",
+  "valeur": null
+ },
+ {
+  "id_batiment": 10,
+  "bonus": "quete",
+  "valeur": null
+ },
+ {
+  "id_batiment": 11,
+  "bonus": "quete",
+  "valeur": null
+ },
+ {
+  "id_batiment": 12,
+  "bonus": "quete",
+  "valeur": null
+ },
+ {
+  "id_batiment": 1,
+  "bonus": "batiment_esquive",
+  "valeur": 8
+ },
+ {
+  "id_batiment": 2,
+  "bonus": "batiment_esquive",
+  "valeur": 16
+ },
+ {
+  "id_batiment": 3,
+  "bonus": "batiment_esquive",
+  "valeur": 24
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "batiment_esquive",
+  "valeur": 32
+ },
+ {
+  "id_batiment": 1,
+  "bonus": "batiment_pp",
+  "valeur": 5
+ },
+ {
+  "id_batiment": 2,
+  "bonus": "batiment_pp",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 3,
+  "bonus": "batiment_pp",
+  "valeur": 45
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "batiment_pp",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 1,
+  "bonus": "batiment_pm",
+  "valeur": 0
+ },
+ {
+  "id_batiment": 2,
+  "bonus": "batiment_pm",
+  "valeur": 0
+ },
+ {
+  "id_batiment": 3,
+  "bonus": "batiment_pm",
+  "valeur": 5
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "batiment_pm",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 6,
+  "bonus": "batiment_distance",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 7,
+  "bonus": "batiment_distance",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 8,
+  "bonus": "batiment_distance",
+  "valeur": 15
+ },
+ {
+  "id_batiment": 9,
+  "bonus": "batiment_distance",
+  "valeur": 30
+ },
+ {
+  "id_batiment": 6,
+  "bonus": "batiment_incantation",
+  "valeur": 5
+ },
+ {
+  "id_batiment": 7,
+  "bonus": "batiment_incantation",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 8,
+  "bonus": "batiment_incantation",
+  "valeur": 25
+ },
+ {
+  "id_batiment": 9,
+  "bonus": "batiment_incantation",
+  "valeur": 15
+ },
+ {
+  "id_batiment": 6,
+  "bonus": "batiment_vue",
+  "valeur": 12
+ },
+ {
+  "id_batiment": 7,
+  "bonus": "batiment_vue",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 8,
+  "bonus": "batiment_vue",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 9,
+  "bonus": "batiment_vue",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 2,
+  "bonus": "rez",
+  "valeur": 5
+ },
+ {
+  "id_batiment": 3,
+  "bonus": "rez",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 4,
+  "bonus": "rez",
+  "valeur": 15
+ },
+ {
+  "id_batiment": 6,
+  "bonus": "rez",
+  "valeur": 12
+ },
+ {
+  "id_batiment": 7,
+  "bonus": "rez",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 8,
+  "bonus": "rez",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 9,
+  "bonus": "rez",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 17,
+  "bonus": "degats_bat",
+  "valeur": 200
+ },
+ {
+  "id_batiment": 18,
+  "bonus": "degats_bat",
+  "valeur": 400
+ },
+ {
+  "id_batiment": 19,
+  "bonus": "degats_bat",
+  "valeur": 1000
+ },
+ {
+  "id_batiment": 20,
+  "bonus": "degats_bat",
+  "valeur": 30
+ },
+ {
+  "id_batiment": 17,
+  "bonus": "degats_siege",
+  "valeur": 200
+ },
+ {
+  "id_batiment": 18,
+  "bonus": "degats_siege",
+  "valeur": 400
+ },
+ {
+  "id_batiment": 19,
+  "bonus": "degats_siege",
+  "valeur": 500
+ },
+ {
+  "id_batiment": 20,
+  "bonus": "degats_siege",
+  "valeur": 500
+ },
+ {
+  "id_batiment": 17,
+  "bonus": "rechargement",
+  "valeur": 14400
+ },
+ {
+  "id_batiment": 18,
+  "bonus": "rechargement",
+  "valeur": 14400
+ },
+ {
+  "id_batiment": 19,
+  "bonus": "rechargement",
+  "valeur": 21600
+ },
+ {
+  "id_batiment": 20,
+  "bonus": "rechargement",
+  "valeur": 7200
+ },
+ {
+  "id_batiment": 17,
+  "bonus": "portee",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 18,
+  "bonus": "portee",
+  "valeur": 2
+ },
+ {
+  "id_batiment": 19,
+  "bonus": "portee",
+  "valeur": 3
+ },
+ {
+  "id_batiment": 20,
+  "bonus": "portee",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 17,
+  "bonus": "precision",
+  "valeur": 15000
+ },
+ {
+  "id_batiment": 18,
+  "bonus": "precision",
+  "valeur": 8000
+ },
+ {
+  "id_batiment": 19,
+  "bonus": "precision",
+  "valeur": 5000
+ },
+ {
+  "id_batiment": 20,
+  "bonus": "precision",
+  "valeur": 2500
+ },
+ {
+  "id_batiment": 17,
+  "bonus": "rang_manip",
+  "valeur": 3
+ },
+ {
+  "id_batiment": 18,
+  "bonus": "rang_manip",
+  "valeur": 4
+ },
+ {
+  "id_batiment": 19,
+  "bonus": "rang_manip",
+  "valeur": 5
+ },
+ {
+  "id_batiment": 20,
+  "bonus": "rang_manip",
+  "valeur": 3
+ },
+ {
+  "id_batiment": 24,
+  "bonus": "production",
+  "valeur": 5
+ },
+ {
+  "id_batiment": 25,
+  "bonus": "production",
+  "valeur": 10
+ },
+ {
+  "id_batiment": 26,
+  "bonus": "production",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 27,
+  "bonus": "production",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 28,
+  "bonus": "production",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 29,
+  "bonus": "production",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 30,
+  "bonus": "production",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 31,
+  "bonus": "production",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 32,
+  "bonus": "production",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 33,
+  "bonus": "production",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 34,
+  "bonus": "production",
+  "valeur": 20
+ },
+ {
+  "id_batiment": 35,
+  "bonus": "production",
+  "valeur": 40
+ },
+ {
+  "id_batiment": 36,
+  "bonus": "production",
+  "valeur": 40
+ },
+ {
+  "id_batiment": 37,
+  "bonus": "production",
+  "valeur": 40
+ },
+ {
+  "id_batiment": 38,
+  "bonus": "production",
+  "valeur": 40
+ },
+ {
+  "id_batiment": 39,
+  "bonus": "production",
+  "valeur": 40
+ },
+ {
+  "id_batiment": 40,
+  "bonus": "production",
+  "valeur": 40
+ },
+ {
+  "id_batiment": 41,
+  "bonus": "production",
+  "valeur": 40
+ },
+ {
+  "id_batiment": 42,
+  "bonus": "production",
+  "valeur": 40
+ },
+ {
+  "id_batiment": 43,
+  "bonus": "production",
+  "valeur": 80
+ },
+ {
+  "id_batiment": 44,
+  "bonus": "production",
+  "valeur": 80
+ },
+ {
+  "id_batiment": 45,
+  "bonus": "production",
+  "valeur": 80
+ },
+ {
+  "id_batiment": 46,
+  "bonus": "production",
+  "valeur": 80
+ },
+ {
+  "id_batiment": 47,
+  "bonus": "production",
+  "valeur": 80
+ },
+ {
+  "id_batiment": 48,
+  "bonus": "production",
+  "valeur": 80
+ },
+ {
+  "id_batiment": 49,
+  "bonus": "production",
+  "valeur": 80
+ },
+ {
+  "id_batiment": 50,
+  "bonus": "production",
+  "valeur": 80
+ },
+ {
+  "id_batiment": 24,
+  "bonus": "specialite",
+  "valeur": 0
+ },
+ {
+  "id_batiment": 25,
+  "bonus": "specialite",
+  "valeur": 0
+ },
+ {
+  "id_batiment": 26,
+  "bonus": "specialite",
+  "valeur": 0
+ },
+ {
+  "id_batiment": 27,
+  "bonus": "specialite",
+  "valeur": 5
+ },
+ {
+  "id_batiment": 28,
+  "bonus": "specialite",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 29,
+  "bonus": "specialite",
+  "valeur": 2
+ },
+ {
+  "id_batiment": 30,
+  "bonus": "specialite",
+  "valeur": 3
+ },
+ {
+  "id_batiment": 31,
+  "bonus": "specialite",
+  "valeur": 4
+ },
+ {
+  "id_batiment": 32,
+  "bonus": "specialite",
+  "valeur": 6
+ },
+ {
+  "id_batiment": 33,
+  "bonus": "specialite",
+  "valeur": 7
+ },
+ {
+  "id_batiment": 34,
+  "bonus": "specialite",
+  "valeur": 8
+ },
+ {
+  "id_batiment": 35,
+  "bonus": "specialite",
+  "valeur": 5
+ },
+ {
+  "id_batiment": 36,
+  "bonus": "specialite",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 37,
+  "bonus": "specialite",
+  "valeur": 2
+ },
+ {
+  "id_batiment": 38,
+  "bonus": "specialite",
+  "valeur": 3
+ },
+ {
+  "id_batiment": 39,
+  "bonus": "specialite",
+  "valeur": 4
+ },
+ {
+  "id_batiment": 40,
+  "bonus": "specialite",
+  "valeur": 6
+ },
+ {
+  "id_batiment": 41,
+  "bonus": "specialite",
+  "valeur": 7
+ },
+ {
+  "id_batiment": 42,
+  "bonus": "specialite",
+  "valeur": 8
+ },
+ {
+  "id_batiment": 43,
+  "bonus": "specialite",
+  "valeur": 8
+ },
+ {
+  "id_batiment": 44,
+  "bonus": "specialite",
+  "valeur": 7
+ },
+ {
+  "id_batiment": 45,
+  "bonus": "specialite",
+  "valeur": 6
+ },
+ {
+  "id_batiment": 46,
+  "bonus": "specialite",
+  "valeur": 4
+ },
+ {
+  "id_batiment": 47,
+  "bonus": "specialite",
+  "valeur": 3
+ },
+ {
+  "id_batiment": 48,
+  "bonus": "specialite",
+  "valeur": 2
+ },
+ {
+  "id_batiment": 49,
+  "bonus": "specialite",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 50,
+  "bonus": "specialite",
+  "valeur": 5
+ },
+ {
+  "id_batiment": 1,
+  "bonus": "royaume",
+  "valeur": null
+ },
+ {
+  "id_batiment": 9,
+  "bonus": "distance_arc",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 8,
+  "bonus": "distance_baton",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 52,
+  "bonus": "degats_bat",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 52,
+  "bonus": "degats_siege",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 52,
+  "bonus": "rechargement",
+  "valeur": 300
+ },
+ {
+  "id_batiment": 52,
+  "bonus": "portee",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 52,
+  "bonus": "precision",
+  "valeur": 0
+ },
+ {
+  "id_batiment": 52,
+  "bonus": "rang_manip",
+  "valeur": 0
+ },
+ {
+  "id_batiment": 52,
+  "bonus": "lim_montee",
+  "valeur": 2
+ },
+ {
+  "id_batiment": 10,
+  "bonus": "mines",
+  "valeur": 1
+ },
+ {
+  "id_batiment": 11,
+  "bonus": "mines",
+  "valeur": 2
+ },
+ {
+  "id_batiment": 12,
+  "bonus": "mines",
+  "valeur": 4
+ }
+]

@@ -1,0 +1,344 @@
+[
+ {
+  "id": 1,
+  "nom": "Ecole de magie",
+  "cout": 500,
+  "entretien": 0,
+  "type": "ecole_magie",
+  "level": 1,
+  "hp": 1000
+ },
+ {
+  "id": 2,
+  "nom": "Ecole de combat",
+  "cout": 300,
+  "entretien": 0,
+  "type": "ecole_combat",
+  "level": 1,
+  "hp": 1000
+ },
+ {
+  "id": 3,
+  "nom": "Armurerie",
+  "cout": 700,
+  "entretien": 0,
+  "type": "armurerie",
+  "level": 1,
+  "hp": 1000
+ },
+ {
+  "id": 4,
+  "nom": "Forgeron",
+  "cout": 1000,
+  "entretien": 0,
+  "type": "forgeron",
+  "level": 1,
+  "hp": 1000
+ },
+ {
+  "id": 5,
+  "nom": "Ecole de magie Cuivre",
+  "cout": 750,
+  "entretien": 15,
+  "type": "ecole_magie",
+  "level": 2,
+  "hp": 2000
+ },
+ {
+  "id": 6,
+  "nom": "Ecole de magie Bronze",
+  "cout": 1500,
+  "entretien": 45,
+  "type": "ecole_magie",
+  "level": 3,
+  "hp": 2000
+ },
+ {
+  "id": 7,
+  "nom": "Ecole de combat Cuivre",
+  "cout": 500,
+  "entretien": 10,
+  "type": "ecole_combat",
+  "level": 2,
+  "hp": 2000
+ },
+ {
+  "id": 8,
+  "nom": "Ecole de combat Bronze",
+  "cout": 1000,
+  "entretien": 30,
+  "type": "ecole_combat",
+  "level": 3,
+  "hp": 4000
+ },
+ {
+  "id": 9,
+  "nom": "Armurerie cuivre",
+  "cout": 1000,
+  "entretien": 20,
+  "type": "armurerie",
+  "level": 2,
+  "hp": 2000
+ },
+ {
+  "id": 10,
+  "nom": "Armurerie bronze",
+  "cout": 2000,
+  "entretien": 60,
+  "type": "armurerie",
+  "level": 3,
+  "hp": 4000
+ },
+ {
+  "id": 11,
+  "nom": "Forgeron cuivre",
+  "cout": 1500,
+  "entretien": 30,
+  "type": "forgeron",
+  "level": 2,
+  "hp": 2000
+ },
+ {
+  "id": 12,
+  "nom": "Forgeron bronze",
+  "cout": 3000,
+  "entretien": 90,
+  "type": "forgeron",
+  "level": 3,
+  "hp": 4000
+ },
+ {
+  "id": 13,
+  "nom": "Ecole de combat Argent",
+  "cout": 2000,
+  "entretien": 90,
+  "type": "ecole_combat",
+  "level": 4,
+  "hp": 8000
+ },
+ {
+  "id": 14,
+  "nom": "Ecole de combat Or",
+  "cout": 4000,
+  "entretien": 200,
+  "type": "ecole_combat",
+  "level": 5,
+  "hp": 16000
+ },
+ {
+  "id": 15,
+  "nom": "Ecole de combat Platine",
+  "cout": 8000,
+  "entretien": 480,
+  "type": "ecole_combat",
+  "level": 6,
+  "hp": 32000
+ },
+ {
+  "id": 16,
+  "nom": "Ecole de magie Argent",
+  "cout": 3000,
+  "entretien": 120,
+  "type": "ecole_magie",
+  "level": 4,
+  "hp": 8000
+ },
+ {
+  "id": 17,
+  "nom": "Ecole de magie Or",
+  "cout": 6000,
+  "entretien": 300,
+  "type": "ecole_magie",
+  "level": 5,
+  "hp": 16000
+ },
+ {
+  "id": 18,
+  "nom": "Ecole de magie Platine",
+  "cout": 12000,
+  "entretien": 720,
+  "type": "ecole_magie",
+  "level": 6,
+  "hp": 32000
+ },
+ {
+  "id": 19,
+  "nom": "Armurerie argent",
+  "cout": 4000,
+  "entretien": 180,
+  "type": "armurerie",
+  "level": 4,
+  "hp": 8000
+ },
+ {
+  "id": 20,
+  "nom": "Armurerie or",
+  "cout": 8000,
+  "entretien": 400,
+  "type": "armurerie",
+  "level": 5,
+  "hp": 16000
+ },
+ {
+  "id": 21,
+  "nom": "Armurerie platine",
+  "cout": 16000,
+  "entretien": 960,
+  "type": "armurerie",
+  "level": 6,
+  "hp": 32000
+ },
+ {
+  "id": 22,
+  "nom": "Forgeron argent",
+  "cout": 6000,
+  "entretien": 240,
+  "type": "forgeron",
+  "level": 4,
+  "hp": 8000
+ },
+ {
+  "id": 23,
+  "nom": "Forgeron or",
+  "cout": 12000,
+  "entretien": 600,
+  "type": "forgeron",
+  "level": 5,
+  "hp": 16000
+ },
+ {
+  "id": 24,
+  "nom": "Forgeron platine",
+  "cout": 24000,
+  "entretien": 1440,
+  "type": "forgeron",
+  "level": 6,
+  "hp": 32000
+ },
+ {
+  "id": 25,
+  "nom": "Pas de défense",
+  "cout": 0,
+  "entretien": 0,
+  "type": "mur",
+  "level": 0,
+  "hp": 0
+ },
+ {
+  "id": 26,
+  "nom": "Palissade",
+  "cout": 1000,
+  "entretien": 10,
+  "type": "mur",
+  "level": 1,
+  "hp": 1000
+ },
+ {
+  "id": 27,
+  "nom": "Mur",
+  "cout": 2000,
+  "entretien": 20,
+  "type": "mur",
+  "level": 2,
+  "hp": 2000
+ },
+ {
+  "id": 28,
+  "nom": "Mur fortifié",
+  "cout": 4000,
+  "entretien": 40,
+  "type": "mur",
+  "level": 3,
+  "hp": 4000
+ },
+ {
+  "id": 29,
+  "nom": "Muraille",
+  "cout": 8000,
+  "entretien": 80,
+  "type": "mur",
+  "level": 4,
+  "hp": 8000
+ },
+ {
+  "id": 30,
+  "nom": "Dresseur",
+  "cout": 0,
+  "entretien": 0,
+  "type": "dresseur",
+  "level": 1,
+  "hp": 1000
+ },
+ {
+  "id": 31,
+  "nom": "Dresseur cuivre",
+  "cout": 500,
+  "entretien": 5,
+  "type": "dresseur",
+  "level": 2,
+  "hp": 2000
+ },
+ {
+  "id": 32,
+  "nom": "Dresseur bronze",
+  "cout": 1000,
+  "entretien": 10,
+  "type": "dresseur",
+  "level": 3,
+  "hp": 4000
+ },
+ {
+  "id": 33,
+  "nom": "Dresseur argent",
+  "cout": 2000,
+  "entretien": 15,
+  "type": "dresseur",
+  "level": 4,
+  "hp": 6000
+ },
+ {
+  "id": 34,
+  "nom": "Dresseur or",
+  "cout": 4000,
+  "entretien": 20,
+  "type": "dresseur",
+  "level": 5,
+  "hp": 8000
+ },
+ {
+  "id": 35,
+  "nom": "Enchanteur",
+  "cout": 0,
+  "entretien": 0,
+  "type": "enchanteur",
+  "level": 1,
+  "hp": 1000
+ },
+ {
+  "id": 36,
+  "nom": "Enchanteur bronze",
+  "cout": 500,
+  "entretien": 5,
+  "type": "enchanteur",
+  "level": 2,
+  "hp": 2000
+ },
+ {
+  "id": 37,
+  "nom": "Enchanteur argent",
+  "cout": 1000,
+  "entretien": 10,
+  "type": "enchanteur",
+  "level": 3,
+  "hp": 4000
+ },
+ {
+  "id": 38,
+  "nom": "Enchanteur or",
+  "cout": 2000,
+  "entretien": 20,
+  "type": "enchanteur",
+  "level": 4,
+  "hp": 6000
+ }
+]

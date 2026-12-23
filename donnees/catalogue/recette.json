@@ -1,0 +1,154 @@
+[
+ {
+  "id": 1,
+  "nom": "Préparation de potion de vie mineure",
+  "ingredient": "3-3;5-1",
+  "resultat": "o4-1",
+  "difficulte": 3,
+  "pa": 4
+ },
+ {
+  "id": 2,
+  "nom": "Préparation de potion de vie",
+  "ingredient": "10-3;5-2",
+  "resultat": "o7-1",
+  "difficulte": 27,
+  "pa": 4
+ },
+ {
+  "id": 3,
+  "nom": "Préparation de potion de vie majeure",
+  "ingredient": "12-3;16-1;6-1",
+  "resultat": "o8-1",
+  "difficulte": 110,
+  "pa": 4
+ },
+ {
+  "id": 4,
+  "nom": "Préparation de parchemin coup de fouet mineur",
+  "ingredient": "16-5;14-1",
+  "resultat": "o17-1",
+  "difficulte": 10,
+  "pa": 4
+ },
+ {
+  "id": 5,
+  "nom": "Préparation de parchemin de coup de fouet",
+  "ingredient": "16-7;21-3;14-2",
+  "resultat": "o18-1",
+  "difficulte": 40,
+  "pa": 4
+ },
+ {
+  "id": 6,
+  "nom": "Préparation de parchemin de coup de fouet majeur",
+  "ingredient": "16-9;21-5;15-3",
+  "resultat": "o19-1",
+  "difficulte": 140,
+  "pa": 4
+ },
+ {
+  "id": 7,
+  "nom": "Préparation de parchemin téléportation mineur",
+  "ingredient": "16-3;22-2;14-1",
+  "resultat": "o24-1",
+  "difficulte": 6,
+  "pa": 4
+ },
+ {
+  "id": 8,
+  "nom": "Préparation de parchemin téléportation",
+  "ingredient": "16-6;22-5;14-2",
+  "resultat": "o25-1",
+  "difficulte": 32,
+  "pa": 4
+ },
+ {
+  "id": 9,
+  "nom": "Préparation de parchemin téléportation majeur",
+  "ingredient": "16-9;22-7;15-3",
+  "resultat": "o26-1",
+  "difficulte": 115,
+  "pa": 4
+ },
+ {
+  "id": 10,
+  "nom": "Préparation de potion de vie mineure",
+  "ingredient": "3-3;5-1",
+  "resultat": "o4-1",
+  "difficulte": 1,
+  "pa": 4
+ },
+ {
+  "id": 11,
+  "nom": "Préparation de potion de vie",
+  "ingredient": "10-3;5-2",
+  "resultat": "o7-1",
+  "difficulte": 13,
+  "pa": 4
+ },
+ {
+  "id": 12,
+  "nom": "Préparation de potion de vie majeure",
+  "ingredient": "12-3;16-1;6-1",
+  "resultat": "o8-1",
+  "difficulte": 55,
+  "pa": 4
+ },
+ {
+  "id": 13,
+  "nom": "Préparation de parchemin coup de fouet mineur",
+  "ingredient": "16-5;14-1",
+  "resultat": "o17-1",
+  "difficulte": 5,
+  "pa": 4
+ },
+ {
+  "id": 14,
+  "nom": "Préparation de parchemin de coup de fouet",
+  "ingredient": "16-7;21-3;14-2",
+  "resultat": "o18-1",
+  "difficulte": 20,
+  "pa": 4
+ },
+ {
+  "id": 15,
+  "nom": "Préparation de parchemin de coup de fouet majeur",
+  "ingredient": "16-9;21-5;15-3",
+  "resultat": "o19-1",
+  "difficulte": 70,
+  "pa": 4
+ },
+ {
+  "id": 16,
+  "nom": "Préparation de parchemin téléportation mineur",
+  "ingredient": "16-3;22-2;14-1",
+  "resultat": "o24-1",
+  "difficulte": 3,
+  "pa": 4
+ },
+ {
+  "id": 17,
+  "nom": "Préparation de parchemin téléportation",
+  "ingredient": "16-6;22-5;14-2",
+  "resultat": "o25-1",
+  "difficulte": 16,
+  "pa": 4
+ },
+ {
+  "id": 18,
+  "nom": "Préparation de parchemin téléportation majeur",
+  "ingredient": "16-9;22-7;15-3",
+  "resultat": "o26-1",
+  "difficulte": 57,
+  "pa": 4
+ },
+ {
+  "id": 19,
+  "nom": "Préparation de potion de protection magique",
+  "ingredient": "54-2;56-1",
+  "resultat": "o55-1",
+  "difficulte": 999,
+  "pa": 4
+ }
+]

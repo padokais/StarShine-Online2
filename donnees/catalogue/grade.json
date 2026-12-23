@@ -1,0 +1,65 @@
+[
+ {
+  "id": 1,
+  "nom": "Général",
+  "facteur": 0,
+  "honneur": 0,
+  "rang": 7
+ },
+ {
+  "id": 2,
+  "nom": "Commandant",
+  "facteur": 4,
+  "honneur": 38400,
+  "rang": 5
+ },
+ {
+  "id": 3,
+  "nom": "Capitaine",
+  "facteur": 5,
+  "honneur": 9600,
+  "rang": 4
+ },
+ {
+  "id": 5,
+  "nom": "Soldat",
+  "facteur": 7,
+  "honneur": 600,
+  "rang": 2
+ },
+ {
+  "id": 6,
+  "nom": "Roi",
+  "facteur": 0,
+  "honneur": 0,
+  "rang": 8
+ },
+ {
+  "id": 7,
+  "nom": "Citoyen",
+  "facteur": 127,
+  "honneur": 0,
+  "rang": 0
+ },
+ {
+  "id": 8,
+  "nom": "Recrue",
+  "facteur": 8,
+  "honneur": 150,
+  "rang": 1
+ },
+ {
+  "id": 9,
+  "nom": "Lieutenant",
+  "facteur": 6,
+  "honneur": 2400,
+  "rang": 3
+ },
+ {
+  "id": 10,
+  "nom": "Colonnel",
+  "facteur": 3,
+  "honneur": 90000,
+  "rang": 6
+ }
+]

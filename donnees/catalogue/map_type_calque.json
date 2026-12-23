@@ -1,0 +1,2424 @@
+[
+ {
+  "type": 4,
+  "calque": "donjon_aquatique/calque_eau_nord_donjon_aqua_120x120.png",
+  "nom": "Eau Nord",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 5,
+  "calque": "donjon_aquatique/calque_eau_centre_donjon_aqua_120x120.png",
+  "nom": "Eau Centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 30,
+  "calque": "donjon_aquatique/calque_eau_sud_2_donjon_aqua_60x60.png",
+  "nom": "Eau Sud 2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 7,
+  "calque": "donjon_aquatique/calque_eau_couloir_nord_donjon_aqua_60x120.png",
+  "nom": "Eau couloir verti nord",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 8,
+  "calque": "donjon_aquatique/calque_eau_centre_donjon_aqua_120x60.png",
+  "nom": "Eau centre 2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 9,
+  "calque": "donjon_aquatique/calque_eau_nord_donjon_aqua_120x60.png",
+  "nom": "Eau nord 2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 10,
+  "calque": "donjon_aquatique/calque_eau_couloir_nord_donjon_aqua_60x60.png",
+  "nom": "Eau couloir verti nord 2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 11,
+  "calque": "donjon_aquatique/calque_eau_nord_ouest_donjon_aqua_60x60.png",
+  "nom": "Eau nord ouest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 12,
+  "calque": "donjon_aquatique/calque_eau_ouest_donjon_aqua_60x60.png",
+  "nom": "Eau ouest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 15,
+  "calque": "donjon_aquatique/calque_eau_nord_est_donjon_aqua_60x60.png",
+  "nom": "Eau nord est",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 14,
+  "calque": "donjon_aquatique/calque_eau_est_donjon_aqua_60x60.png",
+  "nom": "Eau est",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 16,
+  "calque": "donjon_aquatique/calque_eau_couloir_verti_donjon_aqua_60x60.png",
+  "nom": "Eau couloir verti",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 17,
+  "calque": "donjon_aquatique/calque_eau_sud_donjon_aqua_60x60.png",
+  "nom": "Eau sud",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 37,
+  "calque": "donjon_aquatique/calque_eau_couloir_horiz_jonction_ouestb_donjon_aqua_60x60.png",
+  "nom": "Eau couloir horiz ouestb jonc",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 38,
+  "calque": "donjon_aquatique/calque_eau_couloir_horiz_jonction_solh_donjon_aqua_60x60.png",
+  "nom": "Eau transition sol H",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 39,
+  "calque": "donjon_aquatique/calque_eau_couloir_horiz_jonction_solb_donjon_aqua_60x60.png",
+  "nom": "Eau transition sol B",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 25,
+  "calque": "donjon_aquatique/calque_eau_ouestb_donjon_aqua_60x60.png",
+  "nom": "Eau ouest bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 26,
+  "calque": "donjon_aquatique/calque_eau_estb_donjon_aqua_60x60.png",
+  "nom": "Eau est bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 27,
+  "calque": "donjon_aquatique/calque_eau_couloir_horiz_jonction_ouest_donjon_aqua_60x60.png",
+  "nom": "Eau couloir horiz ouest jonc",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 28,
+  "calque": "donjon_aquatique/calque_eau_couloir_horiz_jonction_est2_donjon_aqua_60x60.png",
+  "nom": "Eau couloir horiz est2 jonc",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 29,
+  "calque": "donjon_aquatique/calque_eau_couloir_verti_jonction_sud_donjon_aqua_60x60.png",
+  "nom": "Eau couloir verti jonc sud",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 31,
+  "calque": "donjon_aquatique/calque_eau_sud_ouest_donjon_aqua_60x60.png",
+  "nom": "Eau sud ouest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 32,
+  "calque": "donjon_aquatique/calque_eau_sud_est_donjon_aqua_60x60.png",
+  "nom": "Eau sud est",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 33,
+  "calque": "donjon_aquatique/calque_eau_couloir_verti_imp_nord_donjon_aqua_60x60.png",
+  "nom": "Eau impasse nord",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 34,
+  "calque": "donjon_aquatique/calque_eau_couloir_horiz_jonction_est_donjon_aqua_60x60.png",
+  "nom": "Eau couloir horiz est jonc",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 35,
+  "calque": "donjon_aquatique/calque_eau_sud_4_donjon_aqua_60x60.png",
+  "nom": "Eau sud 4",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 36,
+  "calque": "donjon_aquatique/calque_eau_sud_3_donjon_aqua_60x60.png",
+  "nom": "Eau sud 3",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 63,
+  "calque": "donjon_aquatique/calque_entre_eau_sableh.png",
+  "nom": "eau entree sableh",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 44,
+  "calque": "donjon_aquatique/calque_chute_anim_60x240_contact.png",
+  "nom": "chute contact",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 43,
+  "calque": "donjon_aquatique/calque_chute_anim_60x360_75ms.png",
+  "nom": "chute d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 47,
+  "calque": "donjon_aquatique/calque_chute_anim_60x300_c.png",
+  "nom": "chute c",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 48,
+  "calque": "donjon_aquatique/calque_chute_anim_60x60_c_pass_b.png",
+  "nom": "chute pass b",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 49,
+  "calque": "donjon_aquatique/calque_chute_anim_60x180_c_pass_b.png",
+  "nom": "chute pass b 2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 50,
+  "calque": "donjon_aquatique/calque_entre_eau.png",
+  "nom": "eau entree",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 51,
+  "calque": "donjon_aquatique/calque_chute_anim_60x120_contact.png",
+  "nom": "chute contact 120",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 54,
+  "calque": "donjon_aquatique/calque_chute_anim_60x240_contactb.png",
+  "nom": "chute contactb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 53,
+  "calque": "donjon_aquatique/calque_chute_anim_60x60_contact.png",
+  "nom": "chute contact 60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 55,
+  "calque": "donjon_aquatique/calque_entre_donjon_aqua.png",
+  "nom": "entree",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 56,
+  "calque": "donjon_aquatique/calque_entre_donjon_aqua_mur.png",
+  "nom": "entree mur",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 57,
+  "calque": "donjon_aquatique/calque_entre_eauh.png",
+  "nom": "eau entree h",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 58,
+  "calque": "hautesherbes/calquehautherbecentreanimb.png",
+  "nom": "haute herbes centre ",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 59,
+  "calque": "textureforet/calque-foret-centre-anim.png",
+  "nom": "foret centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 60,
+  "calque": "textureforet/calque-foret-hm-anim.png",
+  "nom": "foret hm",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 61,
+  "calque": "textureforet/calque-foret-hg-anim.png",
+  "nom": "foret hg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 62,
+  "calque": "textureforet/calque-foret-hd-anim.png",
+  "nom": "foret hd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 64,
+  "calque": "hautesherbes/calquehautherbebganim.png",
+  "nom": "hautes herbes bg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 65,
+  "calque": "hautesherbes/calquehautherbeganim.png",
+  "nom": "hautes herbes g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 66,
+  "calque": "hautesherbes/calquehautherbedanim.png",
+  "nom": "hautes herbes d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 67,
+  "calque": "hautesherbes/calquehautherbebdanim.png",
+  "nom": "hautes herbes bd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 68,
+  "calque": "hautesherbes/calquehhfleur.png",
+  "nom": "calquehhfleur",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 69,
+  "calque": "textmontagne/calque_montagne-centreg2.png",
+  "nom": "calque montcentreg2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 70,
+  "calque": "textmontagne/claque_montagne-centred2.png",
+  "nom": "calque montcentred2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 71,
+  "calque": "textmontagne/claque_montagne-centred2.png",
+  "nom": "calque montcentre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 72,
+  "calque": "textureherbe/calque_tex_herbe.png",
+  "nom": "calque text herbe",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 73,
+  "calque": "texthterre/calque_text_hterrecentre.png",
+  "nom": "calque_text_hterrecentre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 74,
+  "calque": "texthterre/calque_text_hterrecentreroute.png",
+  "nom": "calque_text_hterrecentreroute",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 75,
+  "calque": "textureforet/calque-foret-g-anim.png",
+  "nom": "foret g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 76,
+  "calque": "textureforet/calque-foret-d-anim.png",
+  "nom": "foret d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 77,
+  "calque": "textureforet/calque-foretsup-centre.png",
+  "nom": "foret sup centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 78,
+  "calque": "textureforet/calque-foretsup-g.png",
+  "nom": "foret sup g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 79,
+  "calque": "textureforet/calque-foretsup-d.png",
+  "nom": "foret sup d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 80,
+  "calque": "textureforet/calque-foretsup-bm.png",
+  "nom": "foret sup bm",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 81,
+  "calque": "textureforet/calque-foretsup-bg.png",
+  "nom": "foret sup bg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 82,
+  "calque": "textureforet/calque-foretsup-bd.png",
+  "nom": "foret sup bd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 83,
+  "calque": "textdesert/calque_desert_centre.png",
+  "nom": "desert centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 84,
+  "calque": "marais/calque_marais_centre.png",
+  "nom": "marais centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 85,
+  "calque": "marais/calque_marais_centreb.png",
+  "nom": "marais centreb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 86,
+  "calque": "terremaudite/calque_terremaudite.png",
+  "nom": "terremaudite centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 87,
+  "calque": "terremaudite/calque_terremauditeb.png",
+  "nom": "terremaudite centreb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 88,
+  "calque": "terremaudite/calque_terremauditeb2.png",
+  "nom": "terremaudite centreb2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 89,
+  "calque": "terremaudite/calque_terremauditedeep.png",
+  "nom": "terremaudite centredeep",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 90,
+  "calque": "terremaudite/calque_terremauditedeepbg2.png",
+  "nom": "\tterremaudite centredeepbg2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 91,
+  "calque": "terremaudite/calque_terremauditedeepbd2.png",
+  "nom": "\tterremaudite centredeepbd2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 92,
+  "calque": "terremaudite/calque_terremauditedeepb.png",
+  "nom": "terremaudite centredeepb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 93,
+  "calque": "terremaudite/calque_terremauditedeephg2.png",
+  "nom": "\tterremaudite centredeephg2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 94,
+  "calque": "terremaudite/calque_terremauditedeephd2.png",
+  "nom": "terremaudite centredeephd2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 95,
+  "calque": "terremaudite/calque_terremauditeb3.png",
+  "nom": "terremaudite centreb3",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 96,
+  "calque": "terremaudite/calque_terremauditeb3hm.png",
+  "nom": "terremaudite centreb3hm",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 100,
+  "calque": "textbanquise/calque_tex_neige.png",
+  "nom": "neige centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 98,
+  "calque": "textbanquise/calque_tex_neigedeep.png",
+  "nom": "neige centre deep",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 99,
+  "calque": "textbanquise/calque_tex_neigeb.png",
+  "nom": "neige centreb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 101,
+  "calque": "textureforet/calque-foret-route_horiz.png",
+  "nom": "foret route horiz",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 102,
+  "calque": "hautesherbes/calquehautherbecentre.png",
+  "nom": "hautes herbes centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 103,
+  "calque": "hautesherbes/calquehautherbehg.png",
+  "nom": "hautes herbes hg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 104,
+  "calque": "hautesherbes/calquehautherbehd.png",
+  "nom": "hautes herbes hd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 105,
+  "calque": "hautesherbes/calquehautherbebm.png",
+  "nom": "hautes herbes bm",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 106,
+  "calque": "donjon_aquatique/calque_lumiere_entre.png",
+  "nom": "lumiere entre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 107,
+  "calque": "repere_aquatique/calque_repere_voile.png",
+  "nom": "voile entre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 108,
+  "calque": "repere_aquatique/calque_repere_biblio_bg.png",
+  "nom": "biblio g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 109,
+  "calque": "repere_aquatique/calque_repere_biblio_bd.png",
+  "nom": "biblio d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 110,
+  "calque": "repere_aquatique/calque_repere_rideau_bordel_g.png",
+  "nom": "rideau bordel g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 111,
+  "calque": "repere_aquatique/calque_repere_bougie-180x180.png",
+  "nom": "bougie",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 112,
+  "calque": "repere_aquatique/calque_repere_bougie-60x60.png",
+  "nom": "bougie 60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 113,
+  "calque": "repere_aquatique/calque_repere_rideau_bordel_g2.png",
+  "nom": "rideau bordel gh",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 114,
+  "calque": "repere_aquatique/calque_repere_noir_6_cases.png",
+  "nom": "noir",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 115,
+  "calque": "repere_aquatique/calque_repere_vide_6_cases.png",
+  "nom": "vide",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 116,
+  "calque": "textureherbe/calquesup_herbebuisson.png",
+  "nom": "herbe_buisson",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 122,
+  "calque": "donjon_aquatique/calque_sup_2gouttes_60x120.png",
+  "nom": "2gouttes",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 127,
+  "calque": "donjon_aquatique/calque_sup_2gouttesb_60x120.png",
+  "nom": "2gouttesb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 125,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_stalactite.png",
+  "nom": "stalactite",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 123,
+  "calque": "donjon_aquatique/calque_sup_goutte_60x120.png",
+  "nom": "goutte",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 124,
+  "calque": "donjon_aquatique/calque_sup_goutteb_60x120.png",
+  "nom": "goutteb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 126,
+  "calque": "\tdonjon_aquatique/calque_sup_ambiance_tente.png",
+  "nom": "ambiance tente",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 128,
+  "calque": "donjon_aquatique/calque_sup_porte_donjon_aqua.png",
+  "nom": "hautportedonjon",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 129,
+  "calque": "donjon_aquagob/calque_sup_corde.png",
+  "nom": "corde",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 130,
+  "calque": "donjon_aquatique/calque_sup_etandarchacal.png",
+  "nom": "etendartchacal",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 131,
+  "calque": "donjon_aquatique/calque_sup_haut_feu_de_camp.png",
+  "nom": "feudecamp",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 132,
+  "calque": "donjon_aquatique/calque_eau_basse.png",
+  "nom": "eau basse",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 133,
+  "calque": "donjon_aquatique/calque_eau_basse_couloir_horiz.png",
+  "nom": "eau basse couloir horiz",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 134,
+  "calque": "donjon_aquatique/calque_eau_basse_couloir_verti.png",
+  "nom": "eau basse couloir verti",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 135,
+  "calque": "donjon_aquatique/calque_eau_basse_verti_comun.png",
+  "nom": "eau basse verti com",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 136,
+  "calque": "donjon_aquatique/calque_eau_basse_jonc_couloir_horiz_ouest.png",
+  "nom": "eau basse jonc ouest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 137,
+  "calque": "donjon_aquatique/calque_eau_basse_ouest.png",
+  "nom": "eau basse ouest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 138,
+  "calque": "donjon_aquatique/calque_eau_basse_est.png",
+  "nom": "eau basse est",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 139,
+  "calque": "donjon_aquatique/calque_eau_basse_jonc_couloir_horiz_est.png",
+  "nom": "eau basse jonc est",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 140,
+  "calque": "donjon_aquatique/calque_eau_basse_jonction_couloir_verti.png",
+  "nom": "eau basse jonc verti bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 141,
+  "calque": "donjon_aquatique/calque_eau_basse_sudouest.png",
+  "nom": "eau basse sudouest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 142,
+  "calque": "donjon_aquatique/calque_eau_basse_sudest.png",
+  "nom": "eau basse sudest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 143,
+  "calque": "donjon_aquatique/calque_sup_canal_coudnordouest.png",
+  "nom": "canal coude nordouest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 144,
+  "calque": "donjon_aquatique/calque_sup_canal_casseh.png",
+  "nom": "canal casseh",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 145,
+  "calque": "donjon_aquatique/calque_sup_canal_vertibas.png",
+  "nom": "canal verti bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 146,
+  "calque": "donjon_aquatique/calque_sup_canal_verti.png",
+  "nom": "canal verti",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 147,
+  "calque": "donjon_aquatique/calque_sup_canal_vertioff.png",
+  "nom": "canal verti off",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 148,
+  "calque": "donjon_aquatique/calque_sup_canal_vertibasoff.png",
+  "nom": "canal verti bas off",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 158,
+  "calque": "donjon_aquatique/calque_sup_mur_nord_canal_eau.png",
+  "nom": "canal mur nord eau",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 150,
+  "calque": "donjon_aquatique/calque_sup_mur_nordouesthoriz_canalisation.png",
+  "nom": "canal mur nehoriz",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 151,
+  "calque": "donjon_aquatique/calque_sup_mur_nordouesthoriz_canal_eau.png",
+  "nom": "canal mur nehoriz eau",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 152,
+  "calque": "donjon_aquatique/calque_sup_mur_nordest_canal.png",
+  "nom": "canal mur nest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 153,
+  "calque": "donjon_aquatique/calque_sup_mur_nordest_canal_eau.png",
+  "nom": "canal mur nest eau",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 154,
+  "calque": "donjon_aquatique/calque_sup_mur_nordouestcoude_canal.png",
+  "nom": "canal mur nouestcoude",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 155,
+  "calque": "donjon_aquatique/calque_sup_canal_cassehoff.png",
+  "nom": "canal cassehoff",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 156,
+  "calque": "donjon_aquatique/calque_sup_mur_nordouest_canal.png",
+  "nom": "canal nordouest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 157,
+  "calque": "donjon_aquatique/calque_sup_mur_nord_canalisation.png",
+  "nom": "canal_mur_nord",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 159,
+  "calque": "donjon_aquatique/calque_sup_canal_vertiouest.png",
+  "nom": "canal verti ouest",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 160,
+  "calque": "donjon_aquatique/calque_sup_detail_alguefossile.png",
+  "nom": "alguefossile",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 161,
+  "calque": "donjon_aquatique/calque_sup_tente_chacal_hgg.png",
+  "nom": "tente chacal hgg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 162,
+  "calque": "donjon_aquatique/calque_sup_tente_chacal_hdg.png",
+  "nom": "tente chacal hgd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 163,
+  "calque": "donjon_aquatique/calque_sup_tente_chacal_hg.png",
+  "nom": "tente chacal hg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 164,
+  "calque": "donjon_aquatique/calque_sup_tente_chacal_hd.png",
+  "nom": "tente chacal hd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 165,
+  "calque": "donjon_aquatique/calque_sup_etandarchacalhg.png",
+  "nom": "etandard gauche",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 166,
+  "calque": "donjon_aquatique/calque_sup_lit_chef_bas.png",
+  "nom": "lit chef chacal bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 167,
+  "calque": "donjon_aquatique/calque_sup_lit_chef_haut.png",
+  "nom": "lit chef chacal haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 168,
+  "calque": "donjon_aquatique/calque_sup_eau_nord_est_hammam.png",
+  "nom": "eau nord est hammam",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 169,
+  "calque": "donjon_aquatique/calque_sup_eau_nord_ouest_hammam.png",
+  "nom": "eau nord ouest hammam",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 170,
+  "calque": "donjon_aquatique/calque_sup_eau_nord_hammam.png",
+  "nom": "eau nord hammam",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 171,
+  "calque": "donjon_aquatique/calque_sup_eau_sud_hammam.png",
+  "nom": "eau sud hammam",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 172,
+  "calque": "repere_aquatique/calque_repere_wc_bg.png",
+  "nom": "repere wc bg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 173,
+  "calque": "repere_aquatique/calque_repere_wc_bm.png",
+  "nom": "repere wc bm",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 174,
+  "calque": "repere_aquatique/calque_repere_wc_bd.png",
+  "nom": "repere wc bd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 175,
+  "calque": "repere_aquatique/calque_repere_wc_handicap.png",
+  "nom": "repere wc handicap",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 176,
+  "calque": "repere_aquatique/calque_repere_wc_femme.png",
+  "nom": "repere wc femme",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 177,
+  "calque": "repere_aquatique/calque_repere_wc_homme.png",
+  "nom": "repere wc homme",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 178,
+  "calque": "donjon_aquatique/calque_sup_case_noir.png",
+  "nom": "sup case noir",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 179,
+  "calque": "repere_aquatique/calque_sup_tuyaux_haut_60x180.png",
+  "nom": "tuyaux haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 180,
+  "calque": "repere_aquatique/calque_sup_tuyaux_haut_milieu_60x180.png",
+  "nom": "tuyaux haut milieu",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 181,
+  "calque": "repere_aquatique/calque_sup_tuyaux_milieu_60x180.png",
+  "nom": "tuyaux milieu",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 182,
+  "calque": "repere_aquatique/calque_sup_tuyaux_bas_60x180.png",
+  "nom": "tuyaux bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 183,
+  "calque": "ville_aquatique/calque_sup_ruine_aquatique_g.png",
+  "nom": "ruine gauche",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 184,
+  "calque": "donjon_aquatique/calque_sup_canal_ouverture_ville_droite.png",
+  "nom": "canal ouverture d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 185,
+  "calque": "donjon_aquatique/calque_sup_canal_ouverture_ville_gauche.png",
+  "nom": "canal ouverture g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 186,
+  "calque": "donjon_aquatique/calque_sup_canal_ouverture_ville_haut.png",
+  "nom": "canal ouverture h",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 187,
+  "calque": "donjon_aquatique/calque_sup_canal_ouverture_ville_droiteoff.png",
+  "nom": "canal ouverture d off",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 188,
+  "calque": "donjon_aquatique/calque_sup_canal_ouverture_ville_gaucheoff.png",
+  "nom": "canal ouverture g off",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 189,
+  "calque": "donjon_aquatique/calque_sup_canal_ouverture_ville_hautoff.png",
+  "nom": "canal ouverture h off",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 190,
+  "calque": "donjon_aquatique/calque_sup_mur_nordest_canal_eausup.png",
+  "nom": "canal mur ne eau sup",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 191,
+  "calque": "donjon_aquatique/calque_sup_canal_verti_casse.png",
+  "nom": "canal verti casse",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 192,
+  "calque": "donjon_aquatique/calque_sup_canal_vertibasvh.png",
+  "nom": "canal vertibasvh",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 193,
+  "calque": "donjon_aquatique/calque_sup_canal_vertivh.png",
+  "nom": "canal vertivh",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 194,
+  "calque": "donjon_aquatique/calque_sup_canal_vertihautoff.png",
+  "nom": "canal vertihautoff",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 195,
+  "calque": "donjon_aquatique/calque_sup_mur_sud_ouest2.png",
+  "nom": "mur sud ouest2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 196,
+  "calque": "donjon_aquatique/calque_sup_sol_mur_sud_est2.png",
+  "nom": "sol mur sud est2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 197,
+  "calque": "donjon_aquatique/calque_sup_sol_mur_nordc.png",
+  "nom": "sol mur nordc",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 198,
+  "calque": "donjon_aquatique/calque_sup_mur_nordc.png",
+  "nom": "mur nordc",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 199,
+  "calque": "donjon_aquatique/calque_sup_sol_mur_nordd.png",
+  "nom": "sol mur nordd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 200,
+  "calque": "donjon_aquatique/calque_sup_sol_mur_coin_bas_est.png",
+  "nom": "sol mur coin bas est",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 201,
+  "calque": "donjon_aquatique/calque_sup_mur_sud_est_donjon_aqua.png",
+  "nom": "mur sud est",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 202,
+  "calque": "donjon_aquatique/calque_sup_eau_sol_stalactitehd.png",
+  "nom": "eau sol stalactitehd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 203,
+  "calque": "donjon_aquatique/calque_sup_eau_sol_mur_est2.png",
+  "nom": "eau sol mur est2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 204,
+  "calque": "donjon_aquatique/calque_sup_eau_couloir_verti_imp_bas60x60.png",
+  "nom": "eau cou verti imp bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 206,
+  "calque": "donjon_aquatique/calque_sup_canal_ouverture_verti_bas.png",
+  "nom": "canal ouvert verti bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 205,
+  "calque": "donjon_aquatique/calque_sup_sol_donjon_aqua_stalactitebd.png",
+  "nom": "eau sol stalactitebd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 207,
+  "calque": "donjon_aquatique/calque_sup_canal_ouverture_verti_eau_bas.png",
+  "nom": "canal ouvert verti eau bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 208,
+  "calque": "donjon_aquatique/calque_eau_couloir_horiz_jonction_solb_droit.png",
+  "nom": "jonc maree_solb droit",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 209,
+  "calque": "donjon_aquatique/calque_eau_couloir_horiz_jonction_solh_droit.png",
+  "nom": "jonc maree_solh droit",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 210,
+  "calque": "donjon_aquatique/calque_sup_eau_centre_poisson_120x120.png",
+  "nom": "eau centre poisson 120x120",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 211,
+  "calque": "donjon_aquatique/calque_sup_eau_centre_poisson_60x60.png",
+  "nom": "eau centre poisson 60x60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 212,
+  "calque": "donjon_aquatique/calque_sup_eau_centre_poisson_60x60b.png",
+  "nom": "eau centre poisson 60x60b",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 213,
+  "calque": "donjon_aquatique/calque_sup_eau_centre_poisson_60x60c.png",
+  "nom": "eau centre poisson 60x60c",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 214,
+  "calque": "donjon_aquatique/calque_sup_eau_lueur60x60.png",
+  "nom": "eau centre lueur",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 215,
+  "calque": "donjon_aquatique/calque_sup_eau_centre_poissonmove_120x120.png",
+  "nom": "\teau poissonmove 120x120",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 216,
+  "calque": "donjon_aquatique/calque_eau_nord_est_poisson_60x60.png",
+  "nom": "eau nest poisson 60x60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 217,
+  "calque": "donjon_aquatique/calque_sup_eau_1poisson_180x60.png",
+  "nom": "eau 1poissonmovre 180x60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 218,
+  "calque": "donjon_aquatique/calque_sup_eau_est_poisson_60x60.png",
+  "nom": "eau est poisson 60x60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 219,
+  "calque": "donjon_aquatique/calque_eau_est_poisson_120x60.png",
+  "nom": "eau est poisson 120x60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 220,
+  "calque": "donjon_aquatique/calque_eau_sup_centre_goutte60x60.png",
+  "nom": "eau sup goutte 60x60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 221,
+  "calque": "donjon_aquatique/calque_eau_sup_centre_goutte60x60b.png",
+  "nom": "eau sup goutte 60x60b",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 222,
+  "calque": "donjon_aquatique/calque_eau_basse_3gouttes60x60.png",
+  "nom": "\teau basse 3gouttes60x60\t",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 223,
+  "calque": "donjon_aquatique/calque_eau_basse_2gouttes60x60.png",
+  "nom": "eau basse 2gouttes60x60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 224,
+  "calque": "donjon_aquatique/calque_eau_basse_1gouttes60x60.png",
+  "nom": "eau basse 1goutte60x60",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 225,
+  "calque": "donjon_aquatique/calque_eau_basse_1gouttes60x60g.png",
+  "nom": "\teau basse 1goutte60x60g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 226,
+  "calque": "donjon_aquatique/calque_sup_eau_basse_stalactitehaut.png",
+  "nom": "eau basse stalactiteh",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 227,
+  "calque": "donjon_aquatique/calque_sup_escrement.png",
+  "nom": "escrement 60 x 120",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 228,
+  "calque": "donjon_aquatique/calque_sup_escrementx240.png",
+  "nom": "escrement 60 x 240",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 229,
+  "calque": "donjon_aquatique/calque_sup_bouse.png",
+  "nom": "bouse",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 230,
+  "calque": "donjon_aquatique/calque_sup_fumerolle1000.png",
+  "nom": "fumerolle1000",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 231,
+  "calque": "donjon_aquatique/calque_sup_fumerolle5000.png",
+  "nom": "fumerolle5000",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 232,
+  "calque": "repere_aquatique/calque_sup_petitetable_riky.png",
+  "nom": "petite table riky",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 233,
+  "calque": "repere_aquatique/calque_sup_lit_riky.png",
+  "nom": "lit riky",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 234,
+  "calque": "repere_aquatique/calque_sup_grdetable_riky.png",
+  "nom": "grdtable riky",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 235,
+  "calque": "repere_aquatique/calque_sup_sol_repere_tente_hd.png",
+  "nom": "tente riky",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 236,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_murd2.png",
+  "nom": "donjon_aqua_murd2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 237,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_murd1.png",
+  "nom": "donjon_aqua_murd1",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 257,
+  "calque": "donjon_aquatique/calque_lumiere_entreg.png",
+  "nom": "entre lumiere gauche",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 239,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_plus3centre_sud.png",
+  "nom": "donjon_aqua_plus3centre_sud",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 240,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_plus3centre.png",
+  "nom": "donjon_aqua_plus3centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 241,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_plus2d.png",
+  "nom": "donjon_aqua_plus2d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 242,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_plus2g.png",
+  "nom": "donjon_aqua_plus2g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 243,
+  "calque": "donjon_aquatique/calque_sup_precipice_mdb.png",
+  "nom": "precipice_mdb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 244,
+  "calque": "donjon_aquatique/calque_sup_precipice_centre_h.png",
+  "nom": "precipice_centre_h",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 245,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_plus_sud.png",
+  "nom": "aqua_plus_sud",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 246,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chute_interieur.png",
+  "nom": "chute interieur",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 247,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_plus_sudbas.png",
+  "nom": "aqua_plus_sudbas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 248,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chute_interieurb.png",
+  "nom": "chute interieurb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 249,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chute_interieurd.png",
+  "nom": "chute interieurd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 250,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chute_interieurE.png",
+  "nom": "chute interieurE",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 251,
+  "calque": "donjon_aquatique/calque_sup_couloir_verti_donjon_aquag.png",
+  "nom": "couloir_verti_donjon_aquag",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 252,
+  "calque": "ville_aquatique/calque_sup_chaise_roulante.png",
+  "nom": "chaise roulante",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 253,
+  "calque": "ville_aquatique/calque_sup_armoire.png",
+  "nom": "armoire",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 254,
+  "calque": "ville_aquatique/calque_sup_armoire2.png",
+  "nom": "armoire2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 256,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chute_interieurfh.png",
+  "nom": "chute int Fh",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 255,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chute_interieurf.png",
+  "nom": "chute int F",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 258,
+  "calque": "ville_aquatique/calque_sup_chaise_roulanteb.png",
+  "nom": "chaise roulanteb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 259,
+  "calque": "ville_aquatique/calque_sup_portail.png",
+  "nom": "portail ville aqua",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 260,
+  "calque": "ville_aquatique/calque_sup_sol_armoire_droite.png",
+  "nom": "armoire droite",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 261,
+  "calque": "ville_aquatique/calque_sup_canalisation_connexg.png",
+  "nom": "canalisation connexg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 262,
+  "calque": "donjon_aquatique/calque_sup_murnord_rail.png",
+  "nom": "murnord rail",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 263,
+  "calque": "donjon_aquatique/calque_sup_rail.png",
+  "nom": "rail",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 264,
+  "calque": "donjon_aquatique/calque_sup_mursud_rail.png",
+  "nom": "mursud rail",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 265,
+  "calque": "donjon_aquatique/calque_sup_murnord_rail_slow.png",
+  "nom": "murnord rail slow",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 268,
+  "calque": "donjon_aquatique/calque_sup_murnord_railstatic.png",
+  "nom": "murnord rail static",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 267,
+  "calque": "donjon_aquatique/calque_sup_mursud_railslow.png",
+  "nom": "mursud rail slow\t",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 269,
+  "calque": "ville_aquatique/calque_sup_mur_cristal-60x180.png",
+  "nom": "mur cristal",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 270,
+  "calque": "ville_aquatique/calque_sup_handicapeA.png",
+  "nom": "handicapeA",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 271,
+  "calque": "ville_aquatique/calque_sup_handicapeB.png",
+  "nom": "handicapeB",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 272,
+  "calque": "ville_aquatique/calque_sup_handicapeC.png",
+  "nom": "handicapeC",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 273,
+  "calque": "donjon_aquatique/calque_sup_rail_slow.png",
+  "nom": "rail slow",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 274,
+  "calque": "donjon_aquatique/calque_sup_mursud_railstatic.png",
+  "nom": "rail static",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 275,
+  "calque": "donjon_aquatique/calque_sup_murnord_rail_direction_g.png",
+  "nom": "rail g ",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 276,
+  "calque": "donjon_aquatique/calque_sup_murnord_rail_direction_g_slow.png",
+  "nom": "rail g slow",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 277,
+  "calque": "donjon_aquatique/calque_sup_mursud_rail_direction_g.png",
+  "nom": "rail sud g ",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 278,
+  "calque": "donjon_aquatique/calque_sup_mursud_rail_direction_g_slow.png",
+  "nom": "rail sud g slow",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 291,
+  "calque": "donjon_aquatique/calque_sup_rail_direction_g_slow.png",
+  "nom": "rail chaise slow g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 290,
+  "calque": "donjon_aquatique/calque_sup_rail_direction_g.png",
+  "nom": "rail chaise speed g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 281,
+  "calque": "donjon_aquatique/calque_sup_labo_haut.png",
+  "nom": "labo haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 282,
+  "calque": "donjon_aquatique/calque_sup_labo_bas.png",
+  "nom": "labo bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 283,
+  "calque": "donjon_aquatique/calque_sup_labo_haut_haut.png",
+  "nom": "labo haut haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 284,
+  "calque": "donjon_aquatique/calque_sup_labo_basb.png",
+  "nom": "labo bas b",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 285,
+  "calque": "donjon_aquatique/calque_sup_rail_sanschaise_slow_d.png",
+  "nom": "rail sans chaise slow d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 286,
+  "calque": "donjon_aquatique/calque_sup_rail_sanschaise_slow_g.png",
+  "nom": "rail sans chaise slow g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 287,
+  "calque": "donjon_aquatique/calque_sup_rail_sanschaise_speed_d.png",
+  "nom": "rail sans chaise speed d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 288,
+  "calque": "donjon_aquatique/calque_sup_rail_sanschaise_speed_g.png",
+  "nom": "rail sans chaise speed g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 289,
+  "calque": "ville_aquatique/calque_sup_chaise_roulante_gauche.png",
+  "nom": "chaise roulante direction g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 292,
+  "calque": "donjon_aquatique/calque_sup_couloir_vertical_plafondhaut.png",
+  "nom": "couloir verti plafond haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 293,
+  "calque": "donjon_aquatique/calque_sup_couloir_vertical_plafond.png",
+  "nom": "couloir verti plafond",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 294,
+  "calque": "ville_aquatique/calque_sup_noir_escalier_bas.png",
+  "nom": "noir escalier bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 295,
+  "calque": "ville_aquatique/calque_sup_noir_escalier_haut.png",
+  "nom": "noir escalier haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 296,
+  "calque": "donjon_aquatique/calque_sup_noir.png",
+  "nom": "sup noir",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 297,
+  "calque": "ville_aquatique/calque_sup_noir_degrade_sud.png",
+  "nom": "noir degrade sud",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 298,
+  "calque": "ville_aquatique/calque_sup_noir_degrade_haut.png",
+  "nom": "noir degrade haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 299,
+  "calque": "ville_aquatique/calque_sup_couloir_vertical_impbas.png",
+  "nom": "c sup couloir verti imp bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 300,
+  "calque": "ville_aquatique/calque_sup_sol_porte_village.png",
+  "nom": "c sup haut porte village",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 301,
+  "calque": "ville_aquatique/calque_sup_couloir_vertical_bas.png",
+  "nom": "c sup bas porte village",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 302,
+  "calque": "ville_aquatique/calque_sup_effet_aura_cesar.png",
+  "nom": "aura cesar 180x180",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 303,
+  "calque": "donjon_aquatique/ombre_riviere.png",
+  "nom": "ombre riviere",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 304,
+  "calque": "ville_aquatique/calque_sup_comptoir.png",
+  "nom": "sup comptoir",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 305,
+  "calque": "ville_aquatique/calque_sup_comptoir_g.png",
+  "nom": "sup comptoir g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 306,
+  "calque": "ville_aquatique/calque_sup_comptoir_d.png",
+  "nom": "sup comptoir d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 307,
+  "calque": "repere_aquatique/calque_repere_fumee.png",
+  "nom": "fumee cuisine",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 308,
+  "calque": "repere_aquatique/calque_repere_viande_ombre_g.png",
+  "nom": "viande ombre g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 309,
+  "calque": "repere_aquatique/calque_repere_viande_ombre_m.png",
+  "nom": "viande ombre m",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 310,
+  "calque": "repere_aquatique/calque_repere_viande_ombre_d.png",
+  "nom": "viande ombre d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 312,
+  "calque": "repere_aquatique/calque_repere_viande_m.png",
+  "nom": "viande m",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 311,
+  "calque": "repere_aquatique/calque_repere_viande_g.png",
+  "nom": "viande g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 313,
+  "calque": "repere_aquatique/calque_repere_viande_d.png",
+  "nom": "viande d",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 314,
+  "calque": "donjon_aquatique/calque_sup_sol_tente_chacal_porte_nord.png",
+  "nom": "porte chacal nord",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 315,
+  "calque": "donjon_aquatique/calque_sup_sol_tente_chacal_porte_nord2.png",
+  "nom": "porte chacal nord2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 316,
+  "calque": "donjon_aquatique/calque_sup_sol_piege_sac.png",
+  "nom": "sol piege",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 317,
+  "calque": "donjon_aquatique/calque_sup_fontaine_kesalys.png",
+  "nom": "fontaine kesalys",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 318,
+  "calque": "donjon_aquatique/calque_sup_tabouret.png",
+  "nom": "tabouret",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 319,
+  "calque": "donjon_aquatique/calque_sup_tabouret2.png",
+  "nom": "tabouret2",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 320,
+  "calque": "donjon_aquatique/calque_sup_mareaudeur_verti.png",
+  "nom": "mareaudeur vertical",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 321,
+  "calque": "donjon_aquatique/calque_sup_mareaudeur_horiz.png",
+  "nom": "mareaudeur horiz",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 322,
+  "calque": "donjon_aquatique/calque_sup_tabouret2mareaudeur.png",
+  "nom": "tabouret2mareaudeur",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 323,
+  "calque": "donjon_aquatique/calque_sup_tabouret2mareaudeurb.png",
+  "nom": "tabouret2mareaudeurb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 324,
+  "calque": "repere_aquatique/calque_sup_renegat_horiz.png",
+  "nom": "renegat horiz",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 325,
+  "calque": "repere_aquatique/calque_sup_serveuse_vampire_horiz.png",
+  "nom": "vampire horiz",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 326,
+  "calque": "repere_aquatique/calque_sup_serveuse_vampire_horizeclat.png",
+  "nom": "vampire horiz eclat",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 327,
+  "calque": "repere_aquatique/calque_sup_renegat.png",
+  "nom": "renegat",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 328,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chauve_souris_static.png",
+  "nom": "chauve souris static",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 329,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chauve_souris.png",
+  "nom": "chauve souris",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 330,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chauve_sourisb.png",
+  "nom": "chauve sourisb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 331,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_chauve_souris_staticb.png",
+  "nom": "chauve souris staticb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 332,
+  "calque": "donjon_aquatique/calque_entre_donjon_aqua_g.png",
+  "nom": "entre g",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 333,
+  "calque": "textureforet/calque_sup_sapin_centre.png",
+  "nom": "sapin centre",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 334,
+  "calque": "textdesert/calque_sup_cactus.png",
+  "nom": "cactus",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 335,
+  "calque": "donjon_aquatique/calque_sup_eau_basse_planche.png",
+  "nom": "eau basse planche",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 336,
+  "calque": "donjon_aquatique/calque_sup_eau_bass_bouteille.png",
+  "nom": "eau basse bouteille",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 337,
+  "calque": "donjon_aquatique/calque_sup_eau_basse_chute_interieurf.png",
+  "nom": "eau basse chute inferieur",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 338,
+  "calque": "donjon_aquatique/calque_sup_eau_basse_chute_interieurfinv.png",
+  "nom": "eau basse chute inv",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 339,
+  "calque": "donjon_aquatique/calque_sup_nid.png",
+  "nom": "calque sup nid",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 340,
+  "calque": "donjon_aquatique/calque_sup_donjon_aqua_stalactitebg.png",
+  "nom": "stalactite bg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 341,
+  "calque": "donjon_aquatique/calque_donjon_aqua_stalactitenhg.png",
+  "nom": "stalactite hg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 342,
+  "calque": "donjon_aquatique/calque_sup_mur_ruisselement.png",
+  "nom": "ruisselement",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 343,
+  "calque": "donjon_aquatique/calque_eau_nord_est_poisson_60x60b.png",
+  "nom": "mur nord est poisson",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 344,
+  "calque": "donjon_aquatique/calque_eau_nord_ouest_poisson_60x60b.png",
+  "nom": "mur nord ouest poisson",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 345,
+  "calque": "donjon_aquatique/calque_eau_nord_donjon_aqua_60x60.png",
+  "nom": "mur eau nord",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 346,
+  "calque": "donjon_aquatique/calque_eau_nord_donjon_aqua_60x60poisson.png",
+  "nom": "mur eau nord poisson",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 347,
+  "calque": "donjon_aquatique/calque_eau_sud_donjon_aqua_60x60poisson.png",
+  "nom": "mur eau sud poisson",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 348,
+  "calque": "donjon_aquatique/calque_sup_mur_tente_chacal_armurerie_hg.png",
+  "nom": "calque sup mur armurerie hg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 349,
+  "calque": "donjon_aquatique/calque_sup_mur_tente_chacal_armurerie_hm.png",
+  "nom": "\tcalque sup mur armurerie hm",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 350,
+  "calque": "donjon_aquatique/calque_sup_mur_tente_chacal_armurerie_hmd.png",
+  "nom": "calque sup mur armurerie hmd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 351,
+  "calque": "donjon_aquatique/calque_sup_mur_tente_chacal_armurerie_hd.png",
+  "nom": "calque sup mur armurerie hd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 352,
+  "calque": "donjon_aquatique/calque_sup_lit_azdak_anim_direction_bas.png",
+  "nom": "lit azdak direction bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 353,
+  "calque": "donjon_aquatique/calque_sup_lit_azdak_anim_direction_haut.png",
+  "nom": "lit azdak direction haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 354,
+  "calque": "donjon_aquatique/calque_sup_lit_azdak_anim_atterissage.png",
+  "nom": "lit azdak atterissage",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 355,
+  "calque": "donjon_riviere_verte/calque_sup_eau_bass_montagne.png",
+  "nom": "eau bass mont",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 356,
+  "calque": "donjon_riviere_verte/calque_sup_eau_brume4cases.png",
+  "nom": "eau bass brume4cases",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 357,
+  "calque": "donjon_riviere_verte/calque_sup_eau_brume2cases.png",
+  "nom": "\teau bass brume2cases",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 358,
+  "calque": "donjon_riviere_verte/calque_sup_eau_brume6cases.png",
+  "nom": "eau bass brume6cases",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 359,
+  "calque": "donjon_riviere_verte/calque_sup_eau_bass_falaise_hd.png",
+  "nom": "eau bass falaise hd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 360,
+  "calque": "donjon_aquatique/calque_sup_torche.png",
+  "nom": "torche",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 361,
+  "calque": "donjon_aquatique/calque_sup_torcheb.png",
+  "nom": "torcheb",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 362,
+  "calque": "donjon_aquatique/calque_sup_sol_tente_chacal_bg.png",
+  "nom": "sol_tente_chacal_bg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 363,
+  "calque": "donjon_aquatique/calque_sup_sol_tente_chacal_bd.png",
+  "nom": "sol_tente_chacal_bd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 365,
+  "calque": "plan_nysin/calque_sup_couloir_horiz_plafond_haut.png",
+  "nom": "sup_couloir_horiz_plafond_haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 364,
+  "calque": "donjon_aquatique/calque_sup_tente_chacal_bm_table.png",
+  "nom": "sup_ tente_ bm_table",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 366,
+  "calque": "plan_nysin/calque_sup_couloir_horiz_plafond_bas.png",
+  "nom": "sup_couloir_horiz_plafond_bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 367,
+  "calque": "plan_nysin/calque_sup_couloir_horiz_plafond_bd.png",
+  "nom": "sup_couloir_horiz_plafond_bd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 368,
+  "calque": "plan_nysin/calque_sup_couloir_horiz_plafond_bg.png",
+  "nom": "sup_couloir_horiz_plafond_bg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 369,
+  "calque": "plan_nysin/calque_sup_couloir_horiz_plafond_hg.png",
+  "nom": "sup_couloir_horiz_plafond_hg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 370,
+  "calque": "plan_nysin/calque_sup_couloir_horiz_plafond_hd.png",
+  "nom": "sup_couloir_horiz_plafond_hd",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 371,
+  "calque": "plan_nysin/calque_sup_couloir_horiz_plafond_md.png",
+  "nom": "sup_couloir_horiz_plafond_md",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 372,
+  "calque": "plan_nysin/calque_sup_couloir_horiz_plafond_mg.png",
+  "nom": "sup_couloir_horiz_plafond_mg",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 373,
+  "calque": "plan_nysin/calque_sup_fossile.png",
+  "nom": "calque_sup_fossile",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 386,
+  "calque": "tutorial/humains/calquesup_chat_croisement_haut.png",
+  "nom": "chat_croisement_haut",
+  "decalage_x": 0,
+  "decalage_y": 0
+ },
+ {
+  "type": 387,
+  "calque": "tutorial/humains/calquesup_chateau_horiz_pass_bas.png",
+  "nom": "chateau_horiz_pass_bas",
+  "decalage_x": 0,
+  "decalage_y": 0
+ }
+]

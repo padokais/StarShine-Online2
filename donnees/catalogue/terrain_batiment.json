@@ -1,0 +1,112 @@
+[
+ {
+  "id": 1,
+  "nom": "Coffre",
+  "description": "",
+  "type": "coffre",
+  "effet": "100",
+  "nb_case": 1,
+  "prix": 10000,
+  "requis": 0,
+  "point_structure": 5000
+ },
+ {
+  "id": 2,
+  "nom": "Agrandissement 3 cases",
+  "description": "Permet le terrain d'avoir 3 cases",
+  "type": "agrandissement",
+  "effet": "3",
+  "nb_case": 0,
+  "prix": 0,
+  "requis": 2,
+  "point_structure": 10000
+ },
+ {
+  "id": 3,
+  "nom": "Coffre II",
+  "description": "",
+  "type": "coffre",
+  "effet": "200",
+  "nb_case": 2,
+  "prix": 0,
+  "requis": 1,
+  "point_structure": 15000
+ },
+ {
+  "id": 4,
+  "nom": "Agrandissement 4 cases",
+  "description": "",
+  "type": "agrandissement",
+  "effet": "4",
+  "nb_case": 0,
+  "prix": 0,
+  "requis": 3,
+  "point_structure": 30000
+ },
+ {
+  "id": 5,
+  "nom": "Agrandissement 5 cases",
+  "description": "",
+  "type": "agrandissement",
+  "effet": "5",
+  "nb_case": 0,
+  "prix": 0,
+  "requis": 4,
+  "point_structure": 90000
+ },
+ {
+  "id": 6,
+  "nom": "Laboratoire",
+  "description": "",
+  "type": "laboratoire",
+  "effet": "",
+  "nb_case": 2,
+  "prix": 0,
+  "requis": 0,
+  "point_structure": 5000
+ },
+ {
+  "id": 7,
+  "nom": "Ecurie",
+  "description": "Permet de garder 10 monstres sans avoir besoin de payer le dépôt.",
+  "type": "ecurie",
+  "effet": "10",
+  "nb_case": 1,
+  "prix": 0,
+  "requis": 0,
+  "point_structure": 5000
+ },
+ {
+  "id": 8,
+  "nom": "Ecurie 2",
+  "description": "Permet de garder 25 monstres sans avoir besoin de payer le dépôt.",
+  "type": "ecurie",
+  "effet": "25",
+  "nb_case": 2,
+  "prix": 0,
+  "requis": 7,
+  "point_structure": 15000
+ },
+ {
+  "id": 9,
+  "nom": "Coffre III",
+  "description": "",
+  "type": "coffre",
+  "effet": "300",
+  "nb_case": 3,
+  "prix": 0,
+  "requis": 3,
+  "point_structure": 45000
+ },
+ {
+  "id": 10,
+  "nom": "Coffre III",
+  "description": "",
+  "type": "coffre",
+  "effet": "30",
+  "nb_case": 3,
+  "prix": 0,
+  "requis": 3,
+  "point_structure": 45000
+ }
+]

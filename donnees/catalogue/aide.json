@@ -1,0 +1,102 @@
+[
+ {
+  "id": "barre_menu",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "bottom",
+  "index_tuto": 1,
+  "total_tuto": 2,
+  "precedant_tuto": "",
+  "suivant_tuto": "depl_disque"
+ },
+ {
+  "id": "carte",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "bottom",
+  "index_tuto": 0,
+  "total_tuto": 0,
+  "precedant_tuto": "",
+  "suivant_tuto": ""
+ },
+ {
+  "id": "depl_disque",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "right",
+  "index_tuto": 2,
+  "total_tuto": 2,
+  "precedant_tuto": "barre_menu",
+  "suivant_tuto": ""
+ },
+ {
+  "id": "infos_perso",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "bottom",
+  "index_tuto": 0,
+  "total_tuto": 0,
+  "precedant_tuto": "",
+  "suivant_tuto": ""
+ },
+ {
+  "id": "infos_vie",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "bottom",
+  "index_tuto": 0,
+  "total_tuto": 0,
+  "precedant_tuto": "",
+  "suivant_tuto": ""
+ },
+ {
+  "id": "menu_carte",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "bottom",
+  "index_tuto": 0,
+  "total_tuto": 0,
+  "precedant_tuto": "",
+  "suivant_tuto": ""
+ },
+ {
+  "id": "menu_panneaux",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "bottom",
+  "index_tuto": 0,
+  "total_tuto": 0,
+  "precedant_tuto": "",
+  "suivant_tuto": ""
+ },
+ {
+  "id": "perso_groupe",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "bottom",
+  "index_tuto": 0,
+  "total_tuto": 0,
+  "precedant_tuto": "",
+  "suivant_tuto": ""
+ },
+ {
+  "id": "perso_heure",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "bottom",
+  "index_tuto": 0,
+  "total_tuto": 0,
+  "precedant_tuto": "",
+  "suivant_tuto": ""
+ },
+ {
+  "id": "perso_position",
+  "titre": "Titre à trouver",
+  "texte": "Aide à rédiger",
+  "position": "bottom",
+  "index_tuto": 0,
+  "total_tuto": 0,
+  "precedant_tuto": "",
+  "suivant_tuto": ""
+ }
+]

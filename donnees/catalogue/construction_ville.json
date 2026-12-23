@@ -1,0 +1,740 @@
+[
+ {
+  "id": 521,
+  "id_royaume": 0,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 522,
+  "id_royaume": 1,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 523,
+  "id_royaume": 2,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 524,
+  "id_royaume": 3,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 525,
+  "id_royaume": 4,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 526,
+  "id_royaume": 6,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 527,
+  "id_royaume": 7,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 528,
+  "id_royaume": 8,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 529,
+  "id_royaume": 9,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 530,
+  "id_royaume": 10,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 531,
+  "id_royaume": 11,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 532,
+  "id_royaume": 12,
+  "id_batiment": 3,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 533,
+  "id_royaume": 0,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 534,
+  "id_royaume": 1,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 535,
+  "id_royaume": 2,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 536,
+  "id_royaume": 3,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 537,
+  "id_royaume": 4,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 538,
+  "id_royaume": 6,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 539,
+  "id_royaume": 7,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 540,
+  "id_royaume": 8,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 541,
+  "id_royaume": 9,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 542,
+  "id_royaume": 10,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 543,
+  "id_royaume": 11,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 544,
+  "id_royaume": 12,
+  "id_batiment": 2,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 545,
+  "id_royaume": 0,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 546,
+  "id_royaume": 1,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 547,
+  "id_royaume": 2,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 548,
+  "id_royaume": 3,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 549,
+  "id_royaume": 4,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 550,
+  "id_royaume": 6,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 551,
+  "id_royaume": 7,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 552,
+  "id_royaume": 8,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 553,
+  "id_royaume": 9,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 554,
+  "id_royaume": 10,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 555,
+  "id_royaume": 11,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 556,
+  "id_royaume": 12,
+  "id_batiment": 1,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 557,
+  "id_royaume": 0,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 558,
+  "id_royaume": 1,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 559,
+  "id_royaume": 2,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 560,
+  "id_royaume": 3,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 561,
+  "id_royaume": 4,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 562,
+  "id_royaume": 6,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 563,
+  "id_royaume": 7,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 564,
+  "id_royaume": 8,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 565,
+  "id_royaume": 9,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 566,
+  "id_royaume": 10,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 567,
+  "id_royaume": 11,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 568,
+  "id_royaume": 12,
+  "id_batiment": 4,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 569,
+  "id_royaume": 0,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 570,
+  "id_royaume": 1,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 571,
+  "id_royaume": 2,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 572,
+  "id_royaume": 3,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 573,
+  "id_royaume": 4,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 574,
+  "id_royaume": 6,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 575,
+  "id_royaume": 7,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 576,
+  "id_royaume": 8,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 577,
+  "id_royaume": 9,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 578,
+  "id_royaume": 10,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 579,
+  "id_royaume": 11,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 580,
+  "id_royaume": 12,
+  "id_batiment": 25,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 0,
+  "date": 0
+ },
+ {
+  "id": 581,
+  "id_royaume": 1,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 582,
+  "id_royaume": 2,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 583,
+  "id_royaume": 3,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 584,
+  "id_royaume": 4,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 585,
+  "id_royaume": 6,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 586,
+  "id_royaume": 7,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 587,
+  "id_royaume": 8,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 588,
+  "id_royaume": 9,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 589,
+  "id_royaume": 10,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 590,
+  "id_royaume": 11,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 591,
+  "id_royaume": 12,
+  "id_batiment": 30,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 592,
+  "id_royaume": 1,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 593,
+  "id_royaume": 2,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 594,
+  "id_royaume": 3,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 595,
+  "id_royaume": 4,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 596,
+  "id_royaume": 6,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 597,
+  "id_royaume": 7,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 598,
+  "id_royaume": 8,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 599,
+  "id_royaume": 9,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 600,
+  "id_royaume": 10,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 601,
+  "id_royaume": 11,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ },
+ {
+  "id": 602,
+  "id_royaume": 12,
+  "id_batiment": 35,
+  "statut": "actif",
+  "dette": 0,
+  "hp": 1000,
+  "date": 0
+ }
+]

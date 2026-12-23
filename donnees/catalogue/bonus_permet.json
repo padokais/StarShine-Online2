@@ -1,0 +1,87 @@
+[
+ {
+  "id_permet": 1,
+  "id_bonus": 1,
+  "id_bonus_permet": 2
+ },
+ {
+  "id_permet": 2,
+  "id_bonus": 2,
+  "id_bonus_permet": 3
+ },
+ {
+  "id_permet": 3,
+  "id_bonus": 2,
+  "id_bonus_permet": 4
+ },
+ {
+  "id_permet": 4,
+  "id_bonus": 3,
+  "id_bonus_permet": 5
+ },
+ {
+  "id_permet": 5,
+  "id_bonus": 4,
+  "id_bonus_permet": 5
+ },
+ {
+  "id_permet": 6,
+  "id_bonus": 6,
+  "id_bonus_permet": 7
+ },
+ {
+  "id_permet": 7,
+  "id_bonus": 6,
+  "id_bonus_permet": 8
+ },
+ {
+  "id_permet": 17,
+  "id_bonus": 19,
+  "id_bonus_permet": 20
+ },
+ {
+  "id_permet": 16,
+  "id_bonus": 16,
+  "id_bonus_permet": 19
+ },
+ {
+  "id_permet": 10,
+  "id_bonus": 7,
+  "id_bonus_permet": 11
+ },
+ {
+  "id_permet": 11,
+  "id_bonus": 8,
+  "id_bonus_permet": 11
+ },
+ {
+  "id_permet": 15,
+  "id_bonus": 15,
+  "id_bonus_permet": 16
+ },
+ {
+  "id_permet": 14,
+  "id_bonus": 12,
+  "id_bonus_permet": 16
+ },
+ {
+  "id_permet": 18,
+  "id_bonus": 19,
+  "id_bonus_permet": 23
+ },
+ {
+  "id_permet": 19,
+  "id_bonus": 23,
+  "id_bonus_permet": 24
+ },
+ {
+  "id_permet": 20,
+  "id_bonus": 24,
+  "id_bonus_permet": 27
+ },
+ {
+  "id_permet": 21,
+  "id_bonus": 20,
+  "id_bonus_permet": 24
+ }
+]

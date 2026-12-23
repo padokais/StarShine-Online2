@@ -1,0 +1,275 @@
+[
+ {
+  "id": 1,
+  "nom": "Combattant",
+  "description": "",
+  "rang": 1,
+  "type": "guerrier"
+ },
+ {
+  "id": 2,
+  "nom": "Magicien",
+  "description": "",
+  "rang": 1,
+  "type": "mage"
+ },
+ {
+  "id": 3,
+  "nom": "Voleur",
+  "description": "",
+  "rang": 2,
+  "type": "guerrier"
+ },
+ {
+  "id": 4,
+  "nom": "Guerrier",
+  "description": "",
+  "rang": 2,
+  "type": "guerrier"
+ },
+ {
+  "id": 5,
+  "nom": "Sorcier",
+  "description": "",
+  "rang": 2,
+  "type": "mage"
+ },
+ {
+  "id": 6,
+  "nom": "Clerc",
+  "description": "",
+  "rang": 2,
+  "type": "mage"
+ },
+ {
+  "id": 7,
+  "nom": "Nouveau Joueur",
+  "description": "",
+  "rang": 0,
+  "type": "guerrier"
+ },
+ {
+  "id": 8,
+  "nom": "Archer",
+  "description": "",
+  "rang": 2,
+  "type": "guerrier"
+ },
+ {
+  "id": 9,
+  "nom": "Assassin",
+  "description": "",
+  "rang": 3,
+  "type": "guerrier"
+ },
+ {
+  "id": 10,
+  "nom": "Champion",
+  "description": "",
+  "rang": 3,
+  "type": "guerrier"
+ },
+ {
+  "id": 11,
+  "nom": "Archer d'élite",
+  "description": "",
+  "rang": 3,
+  "type": "guerrier"
+ },
+ {
+  "id": 12,
+  "nom": "Prêtre",
+  "description": "",
+  "rang": 3,
+  "type": "mage"
+ },
+ {
+  "id": 13,
+  "nom": "Grand Nécromancien",
+  "description": "",
+  "rang": 3,
+  "type": "mage"
+ },
+ {
+  "id": 14,
+  "nom": "Grand sorcier",
+  "description": "",
+  "rang": 3,
+  "type": "mage"
+ },
+ {
+  "id": 15,
+  "nom": "Nécromancien",
+  "description": "",
+  "rang": 2,
+  "type": "mage"
+ },
+ {
+  "id": 16,
+  "nom": "Paladin",
+  "description": "",
+  "rang": 3,
+  "type": "guerrier"
+ },
+ {
+  "id": 17,
+  "nom": "Ombre",
+  "description": "",
+  "rang": 4,
+  "type": "guerrier"
+ },
+ {
+  "id": 18,
+  "nom": "Titan",
+  "description": "",
+  "rang": 4,
+  "type": "guerrier"
+ },
+ {
+  "id": 19,
+  "nom": "Sniper",
+  "description": "",
+  "rang": 4,
+  "type": "guerrier"
+ },
+ {
+  "id": 20,
+  "nom": "Sage",
+  "description": "",
+  "rang": 4,
+  "type": "mage"
+ },
+ {
+  "id": 21,
+  "nom": "Pestimancien",
+  "description": "",
+  "rang": 4,
+  "type": "mage"
+ },
+ {
+  "id": 22,
+  "nom": "Elémentaliste",
+  "description": "",
+  "rang": 4,
+  "type": "mage"
+ },
+ {
+  "id": 23,
+  "nom": "Templier",
+  "description": "",
+  "rang": 4,
+  "type": "guerrier"
+ },
+ {
+  "id": 24,
+  "nom": "Rodeur",
+  "description": "",
+  "rang": 2,
+  "type": "guerrier"
+ },
+ {
+  "id": 25,
+  "nom": "Druide oblaire",
+  "description": "",
+  "rang": 2,
+  "type": "mage"
+ },
+ {
+  "id": 26,
+  "nom": "Invocateur",
+  "description": "",
+  "rang": 2,
+  "type": "mage"
+ },
+ {
+  "id": 27,
+  "nom": "Dresseur de l'ombre",
+  "description": "",
+  "rang": 2,
+  "type": "mage"
+ },
+ {
+  "id": 28,
+  "nom": "Grand invocateur",
+  "description": "",
+  "rang": 3,
+  "type": "mage"
+ },
+ {
+  "id": 29,
+  "nom": "Druide anruth",
+  "description": "",
+  "rang": 3,
+  "type": "mage"
+ },
+ {
+  "id": 30,
+  "nom": "Arcaniste",
+  "description": "",
+  "rang": 3,
+  "type": "mage"
+ },
+ {
+  "id": 31,
+  "nom": "Pisteur",
+  "description": "",
+  "rang": 3,
+  "type": "guerrier"
+ },
+ {
+  "id": 32,
+  "nom": "Danseur Élémentaire",
+  "description": "",
+  "rang": 3,
+  "type": "guerrier"
+ },
+ {
+  "id": 33,
+  "nom": "Archer noir",
+  "description": "",
+  "rang": 3,
+  "type": "guerrier"
+ },
+ {
+  "id": 34,
+  "nom": "Conjurateur",
+  "description": "",
+  "rang": 4,
+  "type": "mage"
+ },
+ {
+  "id": 35,
+  "nom": "Druide Ollamh",
+  "description": "",
+  "rang": 4,
+  "type": "mage"
+ },
+ {
+  "id": 36,
+  "nom": "Démoniste",
+  "description": "",
+  "rang": 4,
+  "type": "mage"
+ },
+ {
+  "id": 37,
+  "nom": "Dresseur",
+  "description": "",
+  "rang": 4,
+  "type": "guerrier"
+ },
+ {
+  "id": 38,
+  "nom": "Derviche",
+  "description": "",
+  "rang": 4,
+  "type": "guerrier"
+ },
+ {
+  "id": 39,
+  "nom": "Prédateur",
+  "description": "",
+  "rang": 4,
+  "type": "guerrier"
+ }
+]
