@@ -1,3 +1,4 @@
+{% load static l10n %}{% localize off %}
 <section id="jeu" class="carte">
   <div class="barre-perso">
     <strong>{{ perso.nom }}</strong>
@@ -6,27 +7,47 @@
     <span class="pa">PA {{ perso.pa }}</span>
   </div>
   {% if erreur %}<p class="message erreur" role="alert">{{ erreur }}</p>{% endif %}
+  <div class="vues">
   <svg class="globe" viewBox="{{ boite }}" role="img" aria-label="Carte autour de {{ perso.nom }}">
+    <defs>
+      {% for t in terrains_textures %}
+      <pattern id="tex-{{ t }}" patternUnits="userSpaceOnUse" width="{{ pas }}" height="{{ pas }}">
+        <image href="{% static 'img/terrain/'|add:t|add:'.png' %}" width="{{ pas }}" height="{{ pas }}" preserveAspectRatio="none"/>
+      </pattern>
+      {% endfor %}
+    </defs>
     {% for c in cases %}
-      {% if c.voisine and c.cout is not None %}
-      <g class="case terrain-{{ c.terrain }} voisine{% if not c.accessible %} trop-cher{% endif %}"
-         hx-post="{% url 'carte:aller' c.indice %}" hx-target="#jeu" hx-swap="outerHTML"
-         tabindex="0" role="button" aria-label="{{ c.nom_terrain }}, {{ c.cout }} PA">
-        <title>{{ c.nom_terrain }} — {{ c.cout }} PA</title>
-        <polygon points="{{ c.points }}"/>
-        <text x="{{ c.cx }}" y="{{ c.cy }}" font-size="{{ taille_texte }}">{{ c.cout }}</text>
+      <g class="case terrain-{{ c.terrain }}{% if c.ici %} ici{% endif %}{% if c.voisine and c.cout is not None %} voisine{% if not c.accessible %} trop-cher{% endif %}{% endif %}"
+         {% if c.voisine and c.cout is not None %}hx-post="{% url 'carte:aller' c.indice %}" hx-target="#jeu" hx-swap="outerHTML"
+         tabindex="0" role="button" aria-label="{{ c.nom_terrain }}, {{ c.cout }} PA"{% endif %}>
+        <title>{{ c.nom_terrain }}{% if c.capitale %} — capitale {{ c.capitale }}{% endif %}{% if c.cout is not None and c.voisine %} — {{ c.cout }} PA{% endif %}{% for o in c.occupants %} · {{ o }}{% endfor %}</title>
+        <polygon points="{{ c.points }}" fill="url(#tex-{{ c.texture }})"/>
+        {% for x, y in c.troncons %}
+          <line class="route" x1="{{ c.cx }}" y1="{{ c.cy }}" x2="{{ x }}" y2="{{ y }}" stroke-width="{{ largeur_route }}"/>
+          <line class="route-paves" x1="{{ c.cx }}" y1="{{ c.cy }}" x2="{{ x }}" y2="{{ y }}" stroke-width="{{ largeur_route }}"/>
+        {% endfor %}
+        {% if c.race_capitale %}
+          <clipPath id="clip-{{ c.indice }}"><polygon points="{{ c.points }}"/></clipPath>
+          <image href="{% static 'img/capitale/capitale_'|add:c.race_capitale|add:'.png' %}" clip-path="url(#clip-{{ c.indice }})"
+                 x="{{ c.cap_x }}" y="{{ c.cap_y }}" width="{{ c.cap_l }}" height="{{ c.cap_h }}" preserveAspectRatio="xMidYMid slice"/>
+        {% endif %}
+        <polygon class="bord" points="{{ c.points }}"/>
+        {% if c.occupants and not c.ici %}<circle cx="{{ c.cx }}" cy="{{ c.marque_y }}" r="{{ rayon_marque }}" class="autre"/>{% endif %}
+        {% if c.ici %}<circle cx="{{ c.cx }}" cy="{{ c.marque_y }}" r="{{ rayon_marque }}" class="moi"/>{% endif %}
+        {% if c.voisine and c.cout is not None %}<text x="{{ c.cx }}" y="{{ c.cy }}" font-size="{{ taille_texte }}">{{ c.cout }}</text>{% endif %}
       </g>
-      {% else %}
-      <g class="case terrain-{{ c.terrain }}{% if c.ici %} ici{% endif %}">
-        <title>{{ c.nom_terrain }}{% if c.capitale %} — capitale {{ c.capitale }}{% endif %}{% for o in c.occupants %} · {{ o }}{% endfor %}</title>
-        <polygon points="{{ c.points }}"/>
-        {% if c.ici %}<circle cx="{{ c.cx }}" cy="{{ c.cy }}" r="{{ taille_texte }}" class="moi"/>{% endif %}
-      </g>
-      {% endif %}
-      {% if c.capitale %}<text class="capitale" x="{{ c.cx }}" y="{{ c.cy }}" font-size="{{ taille_texte }}">♜</text>{% endif %}
-      {% if c.occupants and not c.ici %}<circle cx="{{ c.cx }}" cy="{{ c.cy }}" r="{{ taille_texte|floatformat:1 }}" class="autre"/>{% endif %}
     {% endfor %}
   </svg>
+  <figure class="minicarte">
+    <img src="{% url 'carte:minicarte' %}?c={{ case.indice }}" alt="Mini-carte de la région" width="360" height="360">
+    <figcaption>Région · <span class="carre"></span> capitale · <span class="rond"></span> toi</figcaption>
+    <details class="monde">
+      <summary>Voir le monde</summary>
+      <img src="{% url 'carte:minicarte' %}?c={{ case.indice }}&amp;monde=1" alt="Le monde vu depuis ta position" width="600" height="600" loading="lazy">
+    </details>
+  </figure>
+  </div>
   <p class="lieu">{% for c in cases %}{% if c.ici %}{{ c.nom_terrain }}{% if c.capitale %} — capitale {{ c.capitale }}{% endif %}{% endif %}{% endfor %}</p>
   <p class="aide">Touche une case voisine pour t'y rendre. Le nombre indique son coût en PA.</p>
 </section>
+{% endlocalize %}

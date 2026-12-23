@@ -110,7 +110,7 @@ Un déplacement continu obligerait à tout réécrire, et toucherait aux synchro
    - Pas de coin, pas de bord, pas de pôle : toutes les positions se valent.
    - 6 voisins à égale distance : **plus de diagonale**, donc la règle « +1 PA en diagonale » disparaît. C'est plus lisse (P4).
    - Taille : `10 × n² + 2` cases. Avec n = 60, on obtient **36 002 cases**, comme la carte de l'époque.
-   - Les 12 pentagones sont placés en mer ou sur les **îles des donjons**, où ils ne gênent personne.
+   - Les 12 pentagones sont au fond de **lacs**, où ils ne gênent personne (décision du 2026-12-23, voir 9.7).
 2. **Pas de coordonnées affichées** : on peut les cacher sur n'importe quelle grille. Le joueur se repère avec :
    - des **pancartes** et des **décors** remarquables ;
    - des **lieux nommés** (bourgs, forts, ruines, cols…) ;
@@ -124,11 +124,25 @@ Le serveur garde ses cases en interne : toutes les règles des chapitres précé
 
 - **Carte générée à chaque partie**, avec contrôle d'équilibre (9.5).
 - **C4** : on garde tel quel ; humains, corrompus, orcs et trolls n'ont pas de terrain favori.
-- **Globe en hexagones** (grille géodésique, n = 60, 36 002 cases ; 12 pentagones en mer ou sur les îles des donjons).
+- **Globe en hexagones** (grille géodésique, n = 60, 36 002 cases ; 12 pentagones au fond de lacs, voir 9.7).
   - Distance = nombre de pas entre hexagones. Les portées (sorts, armes de siège) et les rayons se comptent ainsi.
   - Plus de diagonale ni de « +1 PA en diagonale ».
 - **Coordonnées cachées au joueur** (le serveur les garde). Repérage par pancartes, décors remarquables, lieux nommés et **repères** posés sur sa carte, partageables avec son groupe ou son royaume.
 - La zone du tutoriel (C3) est un lieu nommé de la carte générée, plus des coordonnées codées en dur.
+
+## 9.7 Carte réalisée (2026-12-23) 🟢
+
+Décisions prises en voyant la première version :
+
+- **Pas d'océan.** Un océan faisait perdre beaucoup de cases. L'eau couvre **6,5 %** de la carte, comme l'ancienne :
+  - un **lac** de 8 à 60 cases autour de chacun des 12 pentagones ;
+  - d'autres lacs dans les terres, de préférence dans les creux du relief.
+  
+  Les terres forment un seul grand continent.
+- **Les donjons sont sur une carte à part**, comme à l'époque : on y entre par une case d'entrée du monde (ch. 11). Les sections 9.4 (îles) et 11.7 B sont modifiées en conséquence.
+- **Champ de vision** : un hexagone de **13 cases de large** (rayon 6) autour du personnage.
+- **Mini-carte** : la région (rayon 30) avec le champ de vision, les capitales et le personnage, sans aucune coordonnée. « Voir le monde » montre tout l'hémisphère visible.
+- **Graphismes** : les tuiles d'origine (dépôt `Starshine-images`) remplissent les hexagones. Les routes sont dessinées comme des chemins qui relient les cases voisines, dans les 6 directions. Les capitales reprennent l'image 3 × 2 de l'époque, recomposée et découpée à la forme de la case. Les transitions entre terrains (jointures) viendront plus tard.
 
 ## Questions ouvertes
 

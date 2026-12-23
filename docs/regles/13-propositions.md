@@ -7,7 +7,7 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 Les quêtes à plusieurs niveaux sont déjà traitées au ch. 8.7.
 
-Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœur d'une capitale. Les donjons à explorer du ch. 11 sont appelés ici **donjons-îles**.
+Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœur d'une capitale. Les donjons à explorer du ch. 11 sont appelés ici **donjons d'exploration**.
 
 ---
 

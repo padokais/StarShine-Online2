@@ -25,7 +25,9 @@ def nouvelle_partie(graine=None, races=None, n=60) -> Partie:
     graine = random.randrange(10**9) if graine is None else graine
     races = races or random.Random(graine).sample(sorted(RACES), NOMBRE_RACES_AU_DEPART)
     carte = generer(globe(n), races, graine)
-    Partie.objects.update(active=False)
+    # Une nouvelle partie remplace l'ancienne (ch. 10 : nouvelle carte, personnages remis à zéro).
+    # L'archivage du classement final viendra avec la fin de partie.
+    Partie.objects.all().delete()
     partie = Partie.objects.create(graine=carte.graine, n=n, races=races, capitales=carte.capitales)
     Case.objects.bulk_create(
         (Case(partie=partie, indice=i, terrain=t) for i, t in enumerate(carte.terrains)),
@@ -77,7 +79,20 @@ def deplacer(personnage, indice_cible):
     return perso
 
 
-def vue_locale(personnage, rayon=4, echelle=1000):
+RAYON_VUE = 6  # 13 cases de large
+RAYON_MINICARTE = 30
+
+
+def _projection(g, centre, echelle):
+    est, nord = repere_local(g.positions[centre])
+
+    def plan(p):
+        return (round(produit(p, est) * echelle, 2), round(-produit(p, nord) * echelle, 2))
+
+    return plan
+
+
+def vue_locale(personnage, rayon=RAYON_VUE, echelle=1000):
     """Cases autour du personnage, projetées sur un plan pour le dessin (coordonnées cachées)."""
     from comptes.models import Personnage
 
@@ -90,35 +105,101 @@ def vue_locale(personnage, rayon=4, echelle=1000):
     for nom, indice in (Personnage.objects.filter(case__partie=partie, case__indice__in=proches)
                         .exclude(pk=personnage.pk).values_list("nom", "case__indice")):
         occupants.setdefault(indice, []).append(nom)
-
-    centre = g.positions[case.indice]
-    est, nord = repere_local(centre)
+    capitales = {c: r for r, c in partie.capitales.items()}
+    plan = _projection(g, case.indice, echelle)
     voisins = set(g.voisins[case.indice])
+    centre = plan(g.positions[case.indice])
+    pas = math.dist(centre, plan(g.positions[g.voisins[case.indice][0]]))
 
-    def plan(p):
-        return (round(produit(p, est) * echelle, 2), round(-produit(p, nord) * echelle, 2))
+    def relie_route(i):
+        return terrains.get(i) == "route" or i in capitales
 
     cases = []
-    for indice, distance in proches.items():
+    for indice, distance in sorted(proches.items(), key=lambda x: x[1], reverse=True):
         terrain = terrains[indice]
-        coins = [plan(p) for p in contour(g, indice)]
         cx, cy = plan(g.positions[indice])
         cout = cout_deplacement(terrain, personnage.race) if indice in voisins else None
+        race_capitale = capitales.get(indice)
+        troncons = []
+        if relie_route(indice):
+            for v in g.voisins[indice]:
+                if v in terrains and relie_route(v):
+                    vx, vy = plan(g.positions[v])
+                    troncons.append((round((cx + vx) / 2, 2), round((cy + vy) / 2, 2)))
         cases.append({
             "indice": indice,
             "terrain": terrain,
+            "texture": "plaine" if terrain == "route" else terrain,
             "nom_terrain": TERRAINS[terrain][0],
-            "points": " ".join(f"{x},{y}" for x, y in coins),
+            "points": " ".join(f"{x},{y}" for x, y in map(plan, contour(g, indice))),
             "cx": cx, "cy": cy,
             "ici": indice == case.indice,
             "voisine": indice in voisins,
             "cout": cout,
             "accessible": cout is not None and cout <= personnage.pa,
             "occupants": occupants.get(indice, []),
-            "capitale": next((RACES[r].nom for r, c in partie.capitales.items() if c == indice), None),
+            "capitale": RACES[race_capitale].nom if race_capitale else None,
+            "race_capitale": race_capitale,
+            "troncons": troncons,
+            # Image 3 × 2 de la capitale, centrée et découpée à la forme de la case.
+            "cap_x": round(cx - 0.75 * pas, 2), "cap_y": round(cy - 0.5 * pas, 2),
+            "cap_l": round(1.5 * pas, 2), "cap_h": round(pas, 2),
+            # Les marqueurs de personnage sont en bas de la case, pour laisser voir le terrain.
+            "marque_y": round(cy + 0.25 * pas, 2),
         })
     xs = [float(v.split(",")[0]) for c in cases for v in c["points"].split()]
     ys = [float(v.split(",")[1]) for c in cases for v in c["points"].split()]
-    marge = 2
+    marge = 1
     boite = f"{min(xs) - marge} {min(ys) - marge} {max(xs) - min(xs) + 2 * marge} {max(ys) - min(ys) + 2 * marge}"
-    return {"cases": cases, "boite": boite, "case": case, "taille_texte": round(echelle * 0.009, 1)}
+    return {
+        "cases": cases, "boite": boite, "case": case, "pas": round(pas, 2),
+        "taille_texte": round(pas * 0.42, 2), "rayon_marque": round(pas * 0.15, 2), "largeur_route": round(pas * 0.3, 2),
+        "terrains_textures": [t for t in TERRAINS if t != "route"],
+    }
+
+
+COULEURS_MINICARTE = {
+    "plaine": (138, 178, 74), "foret": (52, 104, 40), "desert": (226, 206, 134),
+    "glace": (232, 240, 245), "marais": (104, 112, 70), "montagne": (130, 124, 118),
+    "terre_maudite": (96, 66, 80), "route": (176, 150, 112), "eau": (54, 118, 180),
+}
+
+
+def minicarte_png(personnage, rayon=RAYON_MINICARTE, taille=360):
+    """Image de la région autour du personnage (sans coordonnées)."""
+    import io
+
+    from PIL import Image, ImageDraw
+
+    case = personnage.case
+    partie = case.partie
+    g = globe(partie.n)
+    proches = g.distances(case.indice, limite=rayon)
+    terrains = dict(partie.cases.filter(indice__in=proches).values_list("indice", "terrain"))
+    plan = _projection(g, case.indice, 1.0)
+    points = {i: plan(g.positions[i]) for i in proches}
+    etendue = max(max(abs(x), abs(y)) for x, y in points.values()) * 1.04
+    sur = 2  # sur-échantillonnage pour lisser les bords
+    image = Image.new("RGB", (taille * sur, taille * sur), (24, 20, 16))
+    dessin = ImageDraw.Draw(image)
+
+    def pixel(x, y):
+        return ((x / etendue + 1) * taille * sur / 2, (y / etendue + 1) * taille * sur / 2)
+
+    for indice in proches:
+        coins = [pixel(*plan(p)) for p in contour(g, indice)]
+        dessin.polygon(coins, fill=COULEURS_MINICARTE[terrains[indice]])
+    for indice, d in proches.items():  # contour du champ de vision
+        if d == RAYON_VUE:
+            dessin.polygon([pixel(*plan(p)) for p in contour(g, indice)], outline=(255, 255, 255), width=sur)
+    r = 5 * sur
+    for race, indice in partie.capitales.items():
+        if indice in points:
+            x, y = pixel(*points[indice])
+            dessin.rectangle((x - r, y - r, x + r, y + r), fill=(250, 220, 90), outline=(40, 30, 10), width=sur)
+    x, y = pixel(0, 0)
+    dessin.ellipse((x - r, y - r, x + r, y + r), fill=(200, 60, 20), outline=(255, 255, 255), width=sur)
+    image = image.resize((taille, taille), Image.LANCZOS)
+    tampon = io.BytesIO()
+    image.save(tampon, "PNG", optimize=True)
+    return tampon.getvalue()

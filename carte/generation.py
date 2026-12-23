@@ -3,9 +3,11 @@
 Tout dépend d'une graine : la même graine redonne la même carte.
 
 1. Relief, humidité, température et « malédiction » : sommes d'ondes aléatoires
-   sur la sphère. Les 12 pentagones et leurs abords sont enfoncés sous la mer.
-2. Océan : les cases les plus basses (OCEAN de la surface).
-3. Terrains des terres émergées, dans les proportions de l'ancienne carte (9.1).
+   sur la sphère.
+2. Eau : pas d'océan. Chacun des 12 pentagones est au fond d'un lac de taille
+   variable, et d'autres lacs sont semés dans les terres : 6,5 % d'eau en tout,
+   comme l'ancienne carte. Les donjons sont sur une carte à part.
+3. Terrains, dans les proportions de l'ancienne carte (9.1).
 4. Capitales des races tirées : sur le plus grand continent, le plus loin
    possible les unes des autres, avec le terrain favori de la race à proximité.
 5. Routes : chemins les moins coûteux entre capitales.
@@ -25,10 +27,9 @@ from regles.deplacement import (
 
 from .globe import Globe, normaliser, produit
 
-OCEAN = 0.25
-# Parts des terres émergées, d'après l'ancienne carte (9.1), routes mises à part.
+# Parts de la carte, d'après l'ancienne carte (9.1), routes mises à part.
 PARTS = {EAU: 6.5, MONTAGNE: 16, GLACE: 6, DESERT: 5.5, MARAIS: 5, FORET: 12.5, TERRE_MAUDITE: 7.6}
-RAYON_PENTAGONE = 2
+LAC_PENTAGONE = (8, 60)  # nombre de cases d'un lac autour d'un pentagone (min, max)
 RAYON_FAVORI = 6
 CASES_FAVORIES_MIN = 15
 RAYON_EQUILIBRE = 12
@@ -68,39 +69,47 @@ def _rangs(cases, cle):
 
 
 def _terrains(globe: Globe, rng: random.Random) -> list[str]:
-    relief = _champ(rng, 1.6, 5)
-    humidite = _champ(rng, 2.0, 4)
-    malediction = _champ(rng, 2.5, 3)
-    lacs = _champ(rng, 3.0, 3)
+    # Fréquences : 1 = taille du globe. Plus elles sont hautes, plus le paysage est morcelé.
+    relief = _champ(rng, 5.0, 5)
+    humidite = _champ(rng, 6.0, 4)
+    malediction = _champ(rng, 7.0, 3)
+    lacs = _champ(rng, 9.0, 3)
+    climat = _champ(rng, 4.0, 3)
     pos = globe.positions
 
     altitude = [relief(p) for p in pos]
-    # Les pentagones et leurs abords sont toujours en mer (ch. 9.6).
-    abords_pentagones = set()
-    for pentagone in (c for c in range(globe.taille) if globe.est_pentagone(c)):
-        abords_pentagones |= set(globe.distances(pentagone, limite=RAYON_PENTAGONE))
-    for c in abords_pentagones:
-        altitude[c] = -math.inf
-
+    lac = [lacs(p) for p in pos]
     terrains = [PLAINE] * globe.taille
-    ordre = sorted(range(globe.taille), key=lambda c: altitude[c])
-    nb_ocean = int(OCEAN * globe.taille)
-    for c in ordre[:nb_ocean]:
-        terrains[c] = EAU
-    terres = set(ordre[nb_ocean:])
-    total_terres = len(terres)
+
+    # Un lac autour de chaque pentagone : on fait croître une tache depuis le
+    # pentagone, en privilégiant les cases où le champ « lacs » est fort.
+    for pentagone in (c for c in range(globe.taille) if globe.est_pentagone(c)):
+        taille = rng.randint(*LAC_PENTAGONE)
+        tache, bord = {pentagone}, {v: lac[v] for v in globe.voisins[pentagone]}
+        while len(tache) < taille:
+            c = max(bord, key=lambda v: bord[v] + rng.random())
+            del bord[c]
+            tache.add(c)
+            bord.update({v: lac[v] for v in globe.voisins[c] if v not in tache})
+        for c in tache:
+            terrains[c] = EAU
+    terres = {c for c in range(globe.taille) if terrains[c] != EAU}
+    total = globe.taille
+    deja = {EAU: total - len(terres)}
 
     def prendre(terrain, cle):
-        nombre = round(PARTS[terrain] / 100 * total_terres)
+        nombre = max(0, round(PARTS[terrain] / 100 * total) - deja.get(terrain, 0))
         for c in _rangs(terres, cle)[:nombre]:
             terrains[c] = terrain
             terres.discard(c)
 
     hum = [humidite(p) for p in pos]
+    prendre(EAU, lambda c: lac[c] - 0.5 * altitude[c])
     prendre(MONTAGNE, lambda c: altitude[c])
-    prendre(EAU, lambda c: lacs(pos[c]))
-    prendre(GLACE, lambda c: abs(pos[c][2]) + 0.15 * hum[c])
-    prendre(DESERT, lambda c: (1 - abs(pos[c][2])) - 0.5 * hum[c])
+    # Le froid et la chaleur suivent la latitude, perturbée pour éviter des bandes droites.
+    clim = [climat(p) for p in pos]
+    prendre(GLACE, lambda c: abs(pos[c][2]) + 0.35 * clim[c])
+    prendre(DESERT, lambda c: (1 - abs(pos[c][2])) - 0.35 * clim[c] - 0.3 * hum[c])
     prendre(MARAIS, lambda c: hum[c] - altitude[c])
     prendre(FORET, lambda c: hum[c])
     prendre(TERRE_MAUDITE, lambda c: malediction(pos[c]))

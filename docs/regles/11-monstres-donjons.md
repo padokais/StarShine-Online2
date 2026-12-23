@@ -139,12 +139,12 @@ Exemples de poids :
 
 Le reste de la formule ne change pas.
 
-**B. Donjons sur les îles (ch. 9).**
-- Les donjons sont des îles du globe. Aucun drapeau ni aucune construction n'y est possible.
-- **Accès** : on garde le principe de l'époque. Une **case d'entrée** est un lieu nommé sur la côte d'un continent (un embarcadère) et mène à l'île ; une case de sortie ramène au continent.
+**B. Donjons sur une carte à part (ch. 9.7, modifié le 2026-12-23).**
+- Les donjons ne sont pas sur le globe : chacun a sa propre carte, comme à l'époque. Aucun drapeau ni aucune construction n'y est possible.
+- **Accès** : on garde le principe de l'époque. Une **case d'entrée** est un lieu nommé du globe, qui mène au donjon ; une case de sortie ramène sur le globe.
 - Les verrous sont gardés : quête finie, boss tués.
 - Les règles internes restent : embuscade, combats doublés, obscurité.
-- Chaque donjon est **décrit par des données** (salles, boss, enchaînements, portes), pas dans le code (corrige M6, M9, M10). Les îles sont placées par le générateur de carte. Un donjon est un plan fixe, posé à chaque partie sur une île de taille suffisante.
+- Chaque donjon est **décrit par des données** (salles, boss, enchaînements, portes), pas dans le code (corrige M6, M9, M10). Un donjon est un plan fixe ; seule sa case d'entrée est placée par le générateur de carte à chaque partie.
 
 **C. Marées (corrige M4, M5).** On active les marées du donjon aquatique : deux marées hautes par jour. La noyade fait `10 % des PV max par heure` sur une case inondée, sans jamais soigner. Courbe continue, et l'on peut s'en sortir.
 
@@ -159,7 +159,7 @@ Le reste de la formule ne change pas.
 - **Bugs M1 à M10, D1 et D2 corrigés.**
 - **Propositions A à E retenues** :
   - apparition pondérée par l'écart de niveau ;
-  - donjons sur les îles, accessibles par des embarcadères et décrits par des données ;
+  - donjons sur une carte à part, accessibles par une case d'entrée du globe et décrits par des données ;
   - marées actives, noyade à 10 % des PV max par heure ;
   - perte d'honneur plafonnée à 50 % ;
   - catalogue des monstres repris du dump de 2013.

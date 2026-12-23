@@ -1,9 +1,10 @@
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
+from django.http import Http404, HttpResponse
 from django.shortcuts import redirect, render
 from django.views.decorators.http import require_POST
 
-from .services import DeplacementImpossible, deplacer, mettre_a_jour_pa, vue_locale
+from .services import DeplacementImpossible, deplacer, mettre_a_jour_pa, minicarte_png, vue_locale
 
 
 def _personnage(request):
@@ -35,3 +36,18 @@ def aller(request, indice):
     if erreur and not request.headers.get("HX-Request"):
         messages.error(request, erreur)
     return render(request, gabarit, {"perso": perso, "erreur": erreur, **vue_locale(perso)})
+
+
+@login_required
+def minicarte(request):
+    perso = _personnage(request)
+    if perso is None or perso.case is None:
+        raise Http404
+    if request.GET.get("monde"):
+        image = minicarte_png(perso, rayon=90, taille=600)  # tout l'hémisphère visible
+    else:
+        image = minicarte_png(perso)
+    reponse = HttpResponse(image, content_type="image/png")
+    # Le paramètre ?c= change à chaque déplacement : l'image peut rester en cache.
+    reponse["Cache-Control"] = "private, max-age=3600"
+    return reponse

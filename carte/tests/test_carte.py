@@ -42,6 +42,10 @@ class GenerationTests(SimpleTestCase):
         self.assertEqual(autre.terrains, self.carte.terrains)
         self.assertEqual(autre.capitales, self.carte.capitales)
 
+    def test_eau_comme_l_ancienne_carte(self):
+        part = self.carte.terrains.count(EAU) / len(self.carte.terrains)
+        self.assertAlmostEqual(part, 0.065, delta=0.003)
+
     def test_pentagones_en_mer(self):
         for c in range(self.globe.taille):
             if self.globe.est_pentagone(c):
@@ -125,3 +129,12 @@ class JeuTests(TestCase):
         r = self.client.post(reverse("carte:aller", args=[indice]), HTTP_HX_REQUEST="true", REMOTE_ADDR="10.0.0.9")
         self.assertContains(r, 'id="jeu"')
         self.assertNotContains(r, "<html")
+        # Les nombres du dessin ne doivent jamais être écrits à la française (virgule).
+        self.assertNotRegex(r.content.decode(), r'(width|height|cx|cy|x|y)="-?\d+,\d')
+
+    def test_minicarte(self):
+        self.client.force_login(self.compte)
+        for parametres in ("", "&monde=1"):
+            r = self.client.get(reverse("carte:minicarte") + "?c=1" + parametres, REMOTE_ADDR="10.0.0.9")
+            self.assertEqual(r["Content-Type"], "image/png")
+            self.assertTrue(r.content.startswith(b"\x89PNG"))
