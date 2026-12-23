@@ -169,8 +169,8 @@ Source : table `batiment` du dump du 2013-10-02 ([donnees/starshine-2013-10-02.s
 | Trébuchet | 1 000 | 500 | 6 h | **3** | 5 000 | 5 |
 | Baliste | 30 | 500 | 2 h | **1** | 2 500 | 3 |
 
-**Écart avec les souvenirs** : l'utilisateur se souvenait d'un trébuchet de portée 4. Le dump donne 3, et une baliste de portée 1 (la proposition du livre était 3). Voir la question ouverte.
+**Écart avec les souvenirs** : l'utilisateur se souvenait d'un trébuchet de portée 4, et le livre proposait 3 pour la baliste. **Décision (2026-12-23)** : on garde les valeurs du dump, soit trébuchet 3 et baliste 1.
 
 ## Questions ouvertes
 
-1. Portées : on garde les valeurs du dump (trébuchet 3, baliste 1), ou tes souvenirs (trébuchet 4) et la proposition baliste 3 ?
+Aucune.

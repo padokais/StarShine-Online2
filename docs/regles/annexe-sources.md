@@ -34,7 +34,7 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 ## Écarts trouvés
 
-### S1. Le niveau ne vient plus de l'expérience depuis 2016 🟡
+### S1. Le niveau ne vient plus de l'expérience depuis 2016 🟢 (décision : on garde l'XP)
 
 Le **28 février 2016** (commit `9c912e48`, « nouvelle méthode pour calculer le niveau et disparition de l'expérience »), le système de progression a changé :
 
@@ -45,9 +45,17 @@ Le **28 février 2016** (commit `9c912e48`, « nouvelle méthode pour calculer l
   - **XP** : encore calculée dans le code, mais **elle ne sert plus à rien**. Le message « vous gagnez X XP » a été retiré.
   - **Niveau de référence du serveur** : `⌈avancement de référence / 5⌉`, déjà utilisé au ch. 8.3.
 
-Le livre (ch. 1.6, 3, 8, 11) est écrit sur la version **avant 2016**, sans doute celle que l'utilisateur a connue. Il faut choisir (voir les questions ouvertes).
+Le livre (ch. 1.6, 3, 8, 11) est écrit sur la version **avant 2016**, sans doute celle que l'utilisateur a connue.
 
-### S2. Auto-équilibrage de la montée des compétences (2016) 🟡
+**À quoi sert le niveau** (version avant 2016) :
+- chaque niveau gagné donne **1 point SSO**, à dépenser en bonus de confort (échanges, cacher sa classe, avatar…) ;
+- les gains d'XP et d'honneur dépendent de l'**écart de niveau** avec l'adversaire (ch. 3) ;
+- il sert de **prérequis** : quêtes, niveau de la quête de royaume (ch. 8), activité minimale pour compter comme joueur actif (ch. 4) ;
+- il ne donne **ni PV, ni caractéristiques** : la force du personnage vient de ses compétences et de son équipement.
+
+**Décision (2026-12-23)** : on garde l'**XP pour le niveau**, comme avant 2016. Le rattrapage des retardataires passe par le boost de S2, pas par le coefficient continu de 2016.
+
+### S2. Rattrapage des retardataires 🟢 (le système de 2016 est remplacé)
 
 Depuis 2016, la chance de monter une compétence (ch. 7.1) est multipliée par un coefficient de rattrapage :
 
@@ -61,6 +69,21 @@ Depuis 2016, la chance de monter une compétence (ch. 7.1) est multipliée par u
 - Au-delà de 90 jours, le calcul de l'avancement théorique lit une variable globale (`$G_tps_avanc`) non déclarée dans la fonction. Il passe donc directement à 100 %.
 - Effet : au 91e jour, le coefficient d'apprentissage **double brutalement** (45 % → 100 % visés).
 - Source : `perso.class.php:927-930`.
+
+**Défaut du système de 2016** relevé par l'utilisateur : le coefficient joue pour tout le monde et en continu. Quelqu'un qui arrive deux mois après les autres n'a qu'un très faible avantage, pendant peu de temps. Il faut un **seuil**.
+
+**Règle retenue : le boost « Élan du retardataire »**
+- **Qui** : un personnage créé **plus de 60 jours** après le début de la partie (ch. 10). Contre les abus, le boost ne vaut que pour le **premier personnage du compte** dans la partie.
+- **Cible** : le niveau du **20e centile** des joueurs actifs (définition du ch. 4), c'est-à-dire la queue de la distribution. On vise de rattraper les joueurs les moins avancés, pas la moyenne.
+- **Effet** : un multiplicateur sur l'XP gagnée et sur la chance de monter une compétence (ch. 7.1) :
+  `boost = min(1 + 0,5 × max(0, niveau cible − niveau du joueur), 4)`
+- La cible et le boost sont recalculés **chaque nuit**. Le boost diminue au fur et à mesure du rattrapage et disparaît de lui-même une fois la cible atteinte. Sécurité : il dure au plus 120 jours.
+
+| Retard sur la cible (niveaux) | 0 | 1 | 2 | 4 | 6 et plus |
+|---|---|---|---|---|---|
+| Boost | ×1 | ×1,5 | ×2 | ×3 | ×4 |
+
+Le seuil de 60 jours est voulu par l'utilisateur. Au-delà, la force du boost suit le retard de façon continue (P4).
 
 ### S3. Dépenses de points de victoire 🟢
 
@@ -92,13 +115,29 @@ Catalogue retrouvé (table `grade`), qui complète le ch. 4.5. Places = `2^facte
 
 ### S5. Constructions et armes de siège 🟢
 
-Catalogue complet retrouvé : voir l'annexe du ch. 5, qui remplace la reconstitution partielle. Il reste une question sur les portées (voir ch. 5).
+Catalogue complet retrouvé : voir l'annexe du ch. 5, qui remplace la reconstitution partielle. **Portées : on garde celles du dump** (trébuchet 3, baliste 1).
 
-### S6. Discussion intégrée 🟡
+### S6. Forum et discussion intégrés 🟢
 
 Les dépôts `jappix` et `jabberd2` montrent que le jeu avait une **discussion en direct** (XMPP), avec un salon par royaume, dont le roi était administrateur. Ses comptes étaient liés à ceux du jeu (`Starshine-tools/jabber`). Le livre n'en parle pas encore.
 
-Proposition : une discussion intégrée simple, sans XMPP : salons de royaume, de groupe, d'alliance (utile pour l'armistice, ch. 13.6) et salon général. Elle passe par le serveur du jeu (WebSocket) et la modération reste possible. Les synchros hors jeu (P3) ne changent pas : on garde la messagerie et le forum.
+**Organisation d'avant**, retrouvée dans le code :
+- **Forum punBB** séparé (`forum.starshine-online.com`), mais lié au jeu :
+  - à la création du personnage, le compte du forum est placé dans le **groupe de sa race**, avec accès au **forum de son royaume** ;
+  - chaque lundi, au calcul des grades, les joueurs de rang 3 ou plus (Lieutenant et au-dessus) **sans amende** passent dans le groupe des **officiers**, qui ont leur propre forum. Les autres perdent cet accès (`grade.php`) ;
+  - le roi et les ministres ont un groupe à part, mis à jour aux élections (`journalier2-elections.php`).
+- **Discussion (chat) affichée dans le forum** (`p2chat.php`) : un salon **général** (« sso »), un salon par **royaume** et un salon des **rois**. Le roi était administrateur du salon de son royaume.
+
+**Règle retenue** : on reprend cette organisation, intégrée au jeu (même compte, aucune synchronisation à faire).
+- **Forum** :
+  - forum général, public ;
+  - un forum par royaume (habitants) ;
+  - un forum des officiers par royaume (Lieutenant et plus, sans amende) ;
+  - un forum du conseil par royaume (roi et ministres) ;
+  - un forum des rois (utile pour le Conseil des royaumes, ch. 13.6).
+- **Discussion** : un salon général, un salon par royaume et un salon des rois. Elle s'affiche en panneau à côté du forum (comme à l'époque) et dans le jeu. Elle passe par le serveur du jeu, en temps réel.
+- **Accès** : tenus à jour automatiquement à partir de la race, du grade, de l'amende et de la fonction (roi, ministre).
+- **Modération** : les admins, et le roi pour le salon de son royaume.
 
 ### S7. Corrections faites dans les chapitres 🟢
 
@@ -114,10 +153,4 @@ Les chapitres 2, 3, 4, 6, 8, 10, 11 et 13 sont cohérents avec les dépôts. Seu
 
 ## Questions ouvertes
 
-1. **S1 : quel système de niveau ?**
-   - a) **XP**, comme jusqu'en 2015 : celui du livre, et sans doute celui que tu as connu.
-   - b) **Avancement**, comme en 2016-2019 : le niveau suit les compétences et l'XP disparaît.
-   - c) **XP** pour le niveau, **plus le rattrapage de 2016** (S2, bug corrigé et courbe lissée) pour la montée des compétences.
-
-   Je recommande **c** : on garde la boucle de jeu « chasser pour progresser » que tu connais, et les nouveaux joueurs rattrapent les anciens, ce qui compte avec des parties qui recommencent (ch. 10).
-2. **S6 : discussion intégrée** : en veux-tu une ?
+Aucune.

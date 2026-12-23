@@ -98,7 +98,7 @@ Question de l'utilisateur : faut-il garder des cases ? Il imagine un déplacemen
 - territoire et drapeaux (ch. 4) ;
 - production par paquets de 10 cases (ch. 6) ;
 - coût en PA d'un déplacement (9.2) ;
-- portées des sorts et des armes de siège (1, 2, 4) ;
+- portées des sorts et des armes de siège (bélier 1, catapulte 2, trébuchet 3, baliste 1) ;
 - combats et synchros sur une même case ;
 - limite de bourgs, achievements « cases parcourues ».
 
@@ -125,7 +125,7 @@ Le serveur garde ses cases en interne : toutes les règles des chapitres précé
 - **Carte générée à chaque partie**, avec contrôle d'équilibre (9.5).
 - **C4** : on garde tel quel ; humains, corrompus, orcs et trolls n'ont pas de terrain favori.
 - **Globe en hexagones** (grille géodésique, n = 60, 36 002 cases ; 12 pentagones en mer ou sur les îles des donjons).
-  - Distance = nombre de pas entre hexagones. Les portées (sorts, armes de siège 1 / 2 / 4) et les rayons se comptent ainsi.
+  - Distance = nombre de pas entre hexagones. Les portées (sorts, armes de siège) et les rayons se comptent ainsi.
   - Plus de diagonale ni de « +1 PA en diagonale ».
 - **Coordonnées cachées au joueur** (le serveur les garde). Repérage par pancartes, décors remarquables, lieux nommés et **repères** posés sur sa carte, partageables avec son groupe ou son royaume.
 - La zone du tutoriel (C3) est un lieu nommé de la carte générée, plus des coordonnées codées en dur.
