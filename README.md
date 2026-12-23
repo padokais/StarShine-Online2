@@ -8,6 +8,26 @@ L'objectif est une réécriture complète qui garde l'esprit du jeu et ses formu
 
 Phase 1 : le **livre des règles** ([docs/regles/](docs/regles/)). Chaque chapitre décrit les règles de l'ancien jeu, les bugs trouvés, et les décisions prises pour la nouvelle version.
 
+Phase 2 (en cours) : le **socle** du jeu.
+- Comptes : un seul personnage par compte, suivi des IP, accord des admins pour une connexion partagée, alertes de multicompte dans l'administration.
+- Création du personnage selon les règles (races, Combattant ou Magicien).
+
+## Lancer le jeu sur son ordinateur
+
+Il faut Python 3.12 ou plus récent. Aucun droit d'administrateur n'est nécessaire.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python manage.py migrate
+.venv/bin/python manage.py createsuperuser   # compte admin
+.venv/bin/python manage.py runserver
+```
+
+Puis ouvrir http://127.0.0.1:8000/ (le jeu) et http://127.0.0.1:8000/admin/ (l'administration).
+
+Tests : `.venv/bin/python manage.py test`
+
 ## Sources
 
 - Code et données d'origine : dépôts de l'organisation [StarshineOnline](https://github.com/StarshineOnline) (licence AGPL v3).

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block titre %}Inscription — StarShine Online 2{% endblock %}
+{% block contenu %}
+<section class="carte">
+  <h1>Créer mon personnage</h1>
+  <p class="aide">Un compte, un seul personnage.</p>
+  <form method="post">{% csrf_token %}{{ form.as_div }}<button>Commencer l'aventure</button></form>
+</section>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% load static %}<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titre %}StarShine Online 2{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/sso.css' %}">
+  <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
+</head>
+<body hx-headers='{"X-CSRFToken": "{{ csrf_token }}"}'>
+  <header class="bandeau">
+    <a href="{% url 'comptes:accueil' %}" class="logo">StarShine Online 2</a>
+    <nav>
+      {% if user.is_authenticated %}
+        <form method="post" action="{% url 'comptes:deconnexion' %}">{% csrf_token %}<button class="lien">Déconnexion</button></form>
+      {% else %}
+        <a href="{% url 'comptes:connexion' %}">Connexion</a>
+      {% endif %}
+    </nav>
+  </header>
+  <main>
+    {% for message in messages %}<p class="message">{{ message }}</p>{% endfor %}
+    {% block contenu %}{% endblock %}
+  </main>
+</body>
+</html>

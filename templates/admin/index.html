@@ -1,0 +1,10 @@
+{% extends "admin/index.html" %}
+{% block content %}
+{% if alertes_ouvertes %}
+<ul class="messagelist"><li class="warning">
+  {{ alertes_ouvertes }} alerte{{ alertes_ouvertes|pluralize }} de multicompte à examiner —
+  <a href="{% url 'admin:comptes_alerte_changelist' %}?traitee__exact=0">voir</a>
+</li></ul>
+{% endif %}
+{{ block.super }}
+{% endblock %}

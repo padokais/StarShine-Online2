@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block titre %}Connexion partagée — StarShine Online 2{% endblock %}
+{% block contenu %}
+<section class="carte">
+  <h1>Connexion partagée</h1>
+  <p>Un autre compte joue déjà depuis cette connexion internet. Sur SSO, chaque joueur n'a qu'un compte :
+     pour jouer à plusieurs depuis la même connexion, il faut l'accord des admins.</p>
+  <form method="post">{% csrf_token %}{{ form.as_div }}<button>Demander l'accord</button></form>
+</section>
+{% endblock %}

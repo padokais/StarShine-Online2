@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block contenu %}
+{% if personnage %}
+  <section class="carte">
+    <h1>{{ personnage.nom }}</h1>
+    <p>{{ personnage.get_race_display }} · {{ personnage.get_classe_display }}</p>
+    <dl class="stats">
+      <div><dt>PV</dt><dd>{{ personnage.hp }} / {{ personnage.hp_max }}</dd></div>
+      <div><dt>PM</dt><dd>{{ personnage.mp }} / {{ personnage.mp_max }}</dd></div>
+      <div><dt>PA</dt><dd>{{ personnage.pa }}</dd></div>
+      <div><dt>Vie</dt><dd>{{ personnage.vie }}</dd></div>
+      <div><dt>Force</dt><dd>{{ personnage.force }}</dd></div>
+      <div><dt>Dextérité</dt><dd>{{ personnage.dexterite }}</dd></div>
+      <div><dt>Puissance</dt><dd>{{ personnage.puissance }}</dd></div>
+      <div><dt>Volonté</dt><dd>{{ personnage.volonte }}</dd></div>
+      <div><dt>Énergie</dt><dd>{{ personnage.energie }}</dd></div>
+    </dl>
+  </section>
+  <p class="aide">La carte et les combats arrivent bientôt.</p>
+{% else %}
+  <section class="carte">
+    <h1>Bienvenue</h1>
+    <p>Starshine Online revient. Jeu de rôle en ligne, gratuit, par navigateur.</p>
+    <a class="bouton" href="{% url 'comptes:inscription' %}">Créer mon personnage</a>
+  </section>
+{% endif %}
+{% endblock %}
