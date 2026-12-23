@@ -177,7 +177,12 @@ Pistes retenues : **1 et 2 combinées**. La fusion (3) est écartée.
 - Un joueur compte comme **actif** s'il a un compte de plus de **14 jours**, un niveau minimal (ex. 3) et au moins une connexion sur **4 jours différents** dans les 14 derniers jours.
 - L'ouverture d'une race se décide sur la **moyenne des 4 dernières semaines**, pas sur un pic.
 - **Changement de race** : impossible pendant 30 jours après la création, puis coûteux **en stars du jeu** (jamais en argent réel, voir P6). Recréer un personnage efface tout (pas de retour gratuit).
-- **Un compte par personne** : détection de multicomptes (même adresse, même navigateur), sanction à définir. Contournable (VPN), c'est un frein, pas une barrière : la modération reste nécessaire.
+- **Un seul personnage par compte, un seul compte par personne** (règle de SSO, rappelée par l'utilisateur le 2026-12-23) :
+  - l'**adresse IP** de chaque connexion est enregistrée ;
+  - deux comptes qui jouent depuis la **même adresse IP** (famille, colocation, internat…) doivent en **demander l'accord** aux admins. Tant que l'accord n'est pas donné, le second compte ne peut pas jouer depuis cette adresse ;
+  - les admins voient des **alertes** quand un multicompte est suspecté : même IP sans accord, même navigateur, connexions qui alternent entre deux comptes, comptes qui ne se croisent jamais mais se donnent des objets ou des stars ;
+  - la sanction reste une décision humaine. C'est un frein, pas une barrière (VPN) : la modération reste nécessaire.
+  - Les IP sont des données personnelles : conservées pour la seule lutte contre le multicompte, effacées au bout d'un délai fixé (ex. 6 mois), et mentionnées dans les conditions d'utilisation.
 
 **Ouverture et fermeture** :
 - Une nouvelle race ouvre quand la moyenne (sur 4 semaines) dépasse **15 actifs par race ouverte**. Une race ouverte ne ferme jamais.

@@ -73,7 +73,7 @@ Depuis 2016, la chance de monter une compétence (ch. 7.1) est multipliée par u
 **Défaut du système de 2016** relevé par l'utilisateur : le coefficient joue pour tout le monde et en continu. Quelqu'un qui arrive deux mois après les autres n'a qu'un très faible avantage, pendant peu de temps. Il faut un **seuil**.
 
 **Règle retenue : le boost « Élan du retardataire »**
-- **Qui** : un personnage créé **plus de 60 jours** après le début de la partie (ch. 10). Contre les abus, le boost ne vaut que pour le **premier personnage du compte** dans la partie.
+- **Qui** : un personnage créé **plus de 60 jours** après le début de la partie (ch. 10). Un compte n'a qu'un personnage (ch. 4) ; recréer son personnage pendant la partie ne redonne pas droit au boost.
 - **Cible** : le niveau du **20e centile** des joueurs actifs (définition du ch. 4), c'est-à-dire la queue de la distribution. On vise de rattraper les joueurs les moins avancés, pas la moyenne.
 - **Effet** : un multiplicateur sur l'XP gagnée et sur la chance de monter une compétence (ch. 7.1) :
   `boost = min(1 + 0,5 × max(0, niveau cible − niveau du joueur), 4)`
