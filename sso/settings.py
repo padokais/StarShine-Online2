@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'regles',
     'comptes',
     'catalogue',
+    'carte',
 ]
 
 MIDDLEWARE = [

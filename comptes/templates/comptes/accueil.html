@@ -16,7 +16,11 @@
       <div><dt>Énergie</dt><dd>{{ personnage.energie }}</dd></div>
     </dl>
   </section>
-  <p class="aide">La carte et les combats arrivent bientôt.</p>
+  {% if personnage.case %}
+    <a class="bouton" href="{% url 'carte:jeu' %}">Entrer sur la carte</a>
+  {% else %}
+    <p class="aide">Ton personnage n'est pas encore sur la carte : la partie n'a pas commencé, ou ta race n'est pas ouverte.</p>
+  {% endif %}
 {% else %}
   <section class="carte">
     <h1>Bienvenue</h1>

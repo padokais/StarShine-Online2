@@ -2,6 +2,7 @@
 
 from django.conf import settings
 from django.db import models
+from django.utils import timezone
 
 from regles.creation import CHOIX_CLASSES
 from regles.races import CHOIX_RACES
@@ -30,6 +31,9 @@ class Personnage(models.Model):
     mp = models.PositiveIntegerField()
     mp_max = models.PositiveIntegerField()
     pa = models.PositiveSmallIntegerField()
+    pa_maj = models.DateTimeField(default=timezone.now, help_text="Dernier calcul des PA")
+    case = models.ForeignKey("carte.Case", null=True, blank=True, on_delete=models.SET_NULL,
+                             related_name="+")
 
     sort_vie = models.PositiveSmallIntegerField()
     sort_mort = models.PositiveSmallIntegerField()

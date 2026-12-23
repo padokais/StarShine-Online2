@@ -1,0 +1,32 @@
+<section id="jeu" class="carte">
+  <div class="barre-perso">
+    <strong>{{ perso.nom }}</strong>
+    <span>PV {{ perso.hp }}/{{ perso.hp_max }}</span>
+    <span>PM {{ perso.mp }}/{{ perso.mp_max }}</span>
+    <span class="pa">PA {{ perso.pa }}</span>
+  </div>
+  {% if erreur %}<p class="message erreur" role="alert">{{ erreur }}</p>{% endif %}
+  <svg class="globe" viewBox="{{ boite }}" role="img" aria-label="Carte autour de {{ perso.nom }}">
+    {% for c in cases %}
+      {% if c.voisine and c.cout is not None %}
+      <g class="case terrain-{{ c.terrain }} voisine{% if not c.accessible %} trop-cher{% endif %}"
+         hx-post="{% url 'carte:aller' c.indice %}" hx-target="#jeu" hx-swap="outerHTML"
+         tabindex="0" role="button" aria-label="{{ c.nom_terrain }}, {{ c.cout }} PA">
+        <title>{{ c.nom_terrain }} — {{ c.cout }} PA</title>
+        <polygon points="{{ c.points }}"/>
+        <text x="{{ c.cx }}" y="{{ c.cy }}" font-size="{{ taille_texte }}">{{ c.cout }}</text>
+      </g>
+      {% else %}
+      <g class="case terrain-{{ c.terrain }}{% if c.ici %} ici{% endif %}">
+        <title>{{ c.nom_terrain }}{% if c.capitale %} — capitale {{ c.capitale }}{% endif %}{% for o in c.occupants %} · {{ o }}{% endfor %}</title>
+        <polygon points="{{ c.points }}"/>
+        {% if c.ici %}<circle cx="{{ c.cx }}" cy="{{ c.cy }}" r="{{ taille_texte }}" class="moi"/>{% endif %}
+      </g>
+      {% endif %}
+      {% if c.capitale %}<text class="capitale" x="{{ c.cx }}" y="{{ c.cy }}" font-size="{{ taille_texte }}">♜</text>{% endif %}
+      {% if c.occupants and not c.ici %}<circle cx="{{ c.cx }}" cy="{{ c.cy }}" r="{{ taille_texte|floatformat:1 }}" class="autre"/>{% endif %}
+    {% endfor %}
+  </svg>
+  <p class="lieu">{% for c in cases %}{% if c.ici %}{{ c.nom_terrain }}{% if c.capitale %} — capitale {{ c.capitale }}{% endif %}{% endif %}{% endfor %}</p>
+  <p class="aide">Touche une case voisine pour t'y rendre. Le nombre indique son coût en PA.</p>
+</section>

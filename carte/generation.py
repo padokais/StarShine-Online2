@@ -1,0 +1,239 @@
+"""Génération d'une carte à chaque partie (ch. 9.5 et 9.6).
+
+Tout dépend d'une graine : la même graine redonne la même carte.
+
+1. Relief, humidité, température et « malédiction » : sommes d'ondes aléatoires
+   sur la sphère. Les 12 pentagones et leurs abords sont enfoncés sous la mer.
+2. Océan : les cases les plus basses (OCEAN de la surface).
+3. Terrains des terres émergées, dans les proportions de l'ancienne carte (9.1).
+4. Capitales des races tirées : sur le plus grand continent, le plus loin
+   possible les unes des autres, avec le terrain favori de la race à proximité.
+5. Routes : chemins les moins coûteux entre capitales.
+6. Contrôle d'équilibre : les terres utiles autour de chaque capitale ne doivent
+   pas s'écarter de plus de ±10 % ; sinon on recommence avec la graine suivante.
+"""
+
+import heapq
+import math
+import random
+from dataclasses import dataclass, field
+
+from regles.deplacement import (
+    DESERT, EAU, FORET, GLACE, MARAIS, MONTAGNE, PLAINE, ROUTE, TERRAIN_FAVORI, TERRE_MAUDITE,
+    TERRAINS,
+)
+
+from .globe import Globe, normaliser, produit
+
+OCEAN = 0.25
+# Parts des terres émergées, d'après l'ancienne carte (9.1), routes mises à part.
+PARTS = {EAU: 6.5, MONTAGNE: 16, GLACE: 6, DESERT: 5.5, MARAIS: 5, FORET: 12.5, TERRE_MAUDITE: 7.6}
+RAYON_PENTAGONE = 2
+RAYON_FAVORI = 6
+CASES_FAVORIES_MIN = 15
+RAYON_EQUILIBRE = 12
+ECART_EQUILIBRE = 0.10
+ESSAIS_MAX = 20
+PLACEMENTS_PAR_CARTE = 30
+
+
+@dataclass
+class Carte:
+    graine: int
+    terrains: list[str]
+    capitales: dict[str, int]
+    essais: int = 1
+    equilibre: dict[str, int] = field(default_factory=dict)
+
+
+def _champ(rng: random.Random, frequence: float, octaves: int):
+    ondes = []
+    amplitude = 1.0
+    for _ in range(octaves):
+        for _ in range(6):
+            direction = normaliser((rng.gauss(0, 1), rng.gauss(0, 1), rng.gauss(0, 1)))
+            ondes.append((direction, frequence, rng.uniform(0, 2 * math.pi), amplitude))
+        frequence *= 2
+        amplitude /= 2
+
+    def valeur(p):
+        return sum(a * math.sin(f * produit(d, p) + phi) for d, f, phi, a in ondes)
+
+    return valeur
+
+
+def _rangs(cases, cle):
+    """Cases triées de la plus haute à la plus basse valeur."""
+    return sorted(cases, key=cle, reverse=True)
+
+
+def _terrains(globe: Globe, rng: random.Random) -> list[str]:
+    relief = _champ(rng, 1.6, 5)
+    humidite = _champ(rng, 2.0, 4)
+    malediction = _champ(rng, 2.5, 3)
+    lacs = _champ(rng, 3.0, 3)
+    pos = globe.positions
+
+    altitude = [relief(p) for p in pos]
+    # Les pentagones et leurs abords sont toujours en mer (ch. 9.6).
+    abords_pentagones = set()
+    for pentagone in (c for c in range(globe.taille) if globe.est_pentagone(c)):
+        abords_pentagones |= set(globe.distances(pentagone, limite=RAYON_PENTAGONE))
+    for c in abords_pentagones:
+        altitude[c] = -math.inf
+
+    terrains = [PLAINE] * globe.taille
+    ordre = sorted(range(globe.taille), key=lambda c: altitude[c])
+    nb_ocean = int(OCEAN * globe.taille)
+    for c in ordre[:nb_ocean]:
+        terrains[c] = EAU
+    terres = set(ordre[nb_ocean:])
+    total_terres = len(terres)
+
+    def prendre(terrain, cle):
+        nombre = round(PARTS[terrain] / 100 * total_terres)
+        for c in _rangs(terres, cle)[:nombre]:
+            terrains[c] = terrain
+            terres.discard(c)
+
+    hum = [humidite(p) for p in pos]
+    prendre(MONTAGNE, lambda c: altitude[c])
+    prendre(EAU, lambda c: lacs(pos[c]))
+    prendre(GLACE, lambda c: abs(pos[c][2]) + 0.15 * hum[c])
+    prendre(DESERT, lambda c: (1 - abs(pos[c][2])) - 0.5 * hum[c])
+    prendre(MARAIS, lambda c: hum[c] - altitude[c])
+    prendre(FORET, lambda c: hum[c])
+    prendre(TERRE_MAUDITE, lambda c: malediction(pos[c]))
+    return terrains
+
+
+def _plus_grand_continent(globe: Globe, terrains: list[str]) -> set[int]:
+    vus, meilleur = set(), set()
+    for depart in range(globe.taille):
+        if depart in vus or terrains[depart] == EAU:
+            continue
+        zone, pile = {depart}, [depart]
+        while pile:
+            c = pile.pop()
+            for v in globe.voisins[c]:
+                if v not in zone and terrains[v] != EAU:
+                    zone.add(v)
+                    pile.append(v)
+        vus |= zone
+        if len(zone) > len(meilleur):
+            meilleur = zone
+    return meilleur
+
+
+def _distances_terrestres(globe, terrains, depart):
+    dist, file = {depart: 0}, [depart]
+    for c in file:
+        for v in globe.voisins[c]:
+            if v not in dist and terrains[v] != EAU:
+                dist[v] = dist[c] + 1
+                file.append(v)
+    return dist
+
+
+def _sites(globe, terrains, rng, echantillon=600):
+    """Emplacements possibles pour une capitale : sur le plus grand continent, pas au
+    bord de l'eau, et parmi les plus riches en terres utiles alentour (moitié haute)."""
+    continent = _plus_grand_continent(globe, terrains)
+    candidates = [c for c in continent if terrains[c] in (PLAINE, FORET, DESERT, GLACE, MARAIS, TERRE_MAUDITE)
+                  and all(terrains[v] != EAU for v in globe.voisins[c])]
+    candidates = rng.sample(candidates, min(echantillon, len(candidates)))
+    richesse = {c: _utiles_autour(globe, terrains, c) for c in candidates}
+    seuil = sorted(richesse.values())[len(richesse) // 2]
+    return [c for c in candidates if richesse[c] >= seuil]
+
+
+def _capitales(globe, terrains, races, rng, sites):
+    choisies = [rng.choice(sites)]
+    eloignement = _distances_terrestres(globe, terrains, choisies[0])
+    while len(choisies) < len(races):
+        suivante = max(sites, key=lambda c: eloignement.get(c, 0))
+        choisies.append(suivante)
+        nouvelles = _distances_terrestres(globe, terrains, suivante)
+        eloignement = {c: min(d, nouvelles.get(c, d)) for c, d in eloignement.items()}
+    rng.shuffle(choisies)
+    return dict(zip(races, choisies))
+
+
+def _terrain_favori_proche(globe, terrains, capitales):
+    for race, capitale in capitales.items():
+        favori = TERRAIN_FAVORI.get(race)
+        if not favori:
+            continue
+        proches = globe.distances(capitale, limite=RAYON_FAVORI)
+        manque = CASES_FAVORIES_MIN - sum(terrains[c] == favori for c in proches)
+        for c in sorted(proches, key=proches.get):
+            if manque <= 0:
+                break
+            if proches[c] >= 2 and terrains[c] == PLAINE:
+                terrains[c] = favori
+                manque -= 1
+
+
+def _routes(globe, terrains, capitales):
+    villes = list(capitales.values())
+    for i, a in enumerate(villes):
+        for b in villes[i + 1:]:
+            precedent, cout, file = {a: None}, {a: 0}, [(0, a)]
+            while file:
+                d, c = heapq.heappop(file)
+                if c == b:
+                    break
+                if d > cout[c]:
+                    continue
+                for v in globe.voisins[c]:
+                    pas = TERRAINS[terrains[v]][1]
+                    if pas is None:
+                        continue
+                    nd = d + (1 if terrains[v] == ROUTE else pas)
+                    if nd < cout.get(v, math.inf):
+                        cout[v], precedent[v] = nd, c
+                        heapq.heappush(file, (nd, v))
+            c = precedent.get(b) if b in precedent else None
+            while c is not None and c != a:
+                terrains[c] = ROUTE
+                c = precedent[c]
+
+
+def _utiles_autour(globe, terrains, case):
+    proches = globe.distances(case, limite=RAYON_EQUILIBRE)
+    return sum(terrains[c] not in (EAU, MONTAGNE) for c in proches)
+
+
+def _equilibre(globe, terrains, capitales):
+    return {race: _utiles_autour(globe, terrains, c) for race, c in capitales.items()}
+
+
+def _ecart(utiles):
+    moyenne = sum(utiles.values()) / len(utiles)
+    return max(abs(u - moyenne) for u in utiles.values()) / moyenne
+
+
+def generer(globe: Globe, races: list[str], graine: int) -> Carte:
+    """Une carte équilibrée. Pour chaque relief, on essaie plusieurs placements de
+    capitales ; si aucun n'est équilibré, on passe à la graine suivante."""
+    for essai in range(ESSAIS_MAX):
+        rng = random.Random(graine + essai)
+        relief = _terrains(globe, rng)
+        sites = _sites(globe, relief, rng)
+        meilleure = None
+        for _ in range(PLACEMENTS_PAR_CARTE):
+            terrains = list(relief)
+            capitales = _capitales(globe, terrains, races, rng, sites)
+            _terrain_favori_proche(globe, terrains, capitales)
+            utiles = _equilibre(globe, terrains, capitales)
+            if meilleure is None or _ecart(utiles) < _ecart(meilleure[2]):
+                meilleure = (terrains, capitales, utiles)
+            if _ecart(utiles) <= ECART_EQUILIBRE:
+                break
+        terrains, capitales, utiles = meilleure
+        if _ecart(utiles) <= ECART_EQUILIBRE:
+            _routes(globe, terrains, capitales)
+            # Une route peut avoir remplacé une case du terrain favori : on complète.
+            _terrain_favori_proche(globe, terrains, capitales)
+            return Carte(graine + essai, terrains, capitales, essai + 1, utiles)
+    raise RuntimeError(f"Aucune carte équilibrée en {ESSAIS_MAX} essais depuis la graine {graine}")

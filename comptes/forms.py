@@ -14,6 +14,14 @@ class InscriptionForm(UserCreationForm):
     race = forms.ChoiceField(choices=CHOIX_RACES)
     classe = forms.ChoiceField(choices=CHOIX_CLASSES)
 
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        from carte.models import Partie
+
+        partie = Partie.en_cours()
+        if partie:  # seules les races ouvertes de la partie en cours (ch. 4)
+            self.fields["race"].choices = [(c, n) for c, n in CHOIX_RACES if c in partie.races]
+
     def clean_nom(self):
         nom = self.cleaned_data["nom"].strip()
         if Personnage.objects.filter(nom__iexact=nom).exists():

@@ -12,6 +12,7 @@ Phase 2 (en cours) : le **socle** du jeu.
 - Comptes : un seul personnage par compte, suivi des IP, accord des admins pour une connexion partagée, alertes de multicompte dans l'administration.
 - Création du personnage selon les règles (races, Combattant ou Magicien).
 - Catalogues d'origine importés : 194 monstres, 39 classes (prérequis, plafonds, dons), 252 constructions.
+- Carte : globe de 36 002 cases hexagonales (12 pentagones en mer), générée à chaque partie à partir d'une graine. 4 races tirées au hasard, capitales éloignées et équilibrées, terrain favori à proximité, routes entre capitales. Déplacement case par case, coût en PA selon le terrain, +1 PA toutes les 10 minutes.
 
 ## Données d'origine
 
@@ -34,6 +35,7 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python manage.py migrate
 .venv/bin/python manage.py importer_catalogue
+.venv/bin/python manage.py generer_carte           # nouvelle partie (--graine N pour refaire une carte)
 .venv/bin/python manage.py createsuperuser   # compte admin
 .venv/bin/python manage.py runserver
 ```

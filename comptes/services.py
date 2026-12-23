@@ -8,7 +8,7 @@ from .models import Personnage
 @transaction.atomic
 def creer_personnage(compte, nom, race, classe) -> Personnage:
     d = caracteristiques_de_depart(race, classe)
-    return Personnage.objects.create(
+    perso = Personnage(
         compte=compte,
         nom=nom,
         race=race,
@@ -29,3 +29,11 @@ def creer_personnage(compte, nom, race, classe) -> Personnage:
         sort_element=d.ecoles_magie,
         facteur_magie=d.facteur_magie,
     )
+    from carte.models import Partie
+    from carte.services import placer_a_la_capitale
+
+    partie = Partie.en_cours()
+    if partie:
+        placer_a_la_capitale(perso, partie)
+    perso.save()
+    return perso

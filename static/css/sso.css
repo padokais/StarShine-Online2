@@ -26,3 +26,29 @@ button.lien { background: none; color: var(--accent); margin: 0; padding: 0; min
 dl.stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: .5rem; margin: 0; }
 dl.stats div { background: var(--fond); border-radius: .4rem; padding: .5rem; }
 dl.stats dt { font-size: .8rem; opacity: .75; } dl.stats dd { margin: 0; font-weight: 700; }
+
+/* Carte (ch. 9) */
+.barre-perso { display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: baseline; margin-bottom: .5rem; }
+.barre-perso .pa { margin-left: auto; font-weight: 700; color: var(--accent); }
+svg.globe { width: 100%; height: auto; max-height: 70vh; display: block; touch-action: manipulation; }
+.case polygon { stroke: rgba(0,0,0,.25); stroke-width: .6; }
+.case text { text-anchor: middle; dominant-baseline: central; fill: #1a1a1a; font-weight: 700; pointer-events: none; }
+.voisine { cursor: pointer; }
+.voisine polygon { stroke: var(--texte); stroke-width: 1.4; }
+.voisine:hover polygon, .voisine:focus polygon { filter: brightness(1.15); stroke-width: 2.2; }
+.trop-cher { opacity: .55; cursor: not-allowed; }
+.ici polygon { stroke: var(--accent); stroke-width: 2.4; }
+circle.moi { fill: var(--accent); stroke: #fff; stroke-width: 1; }
+circle.autre { fill: #2c6fbb; stroke: #fff; stroke-width: .8; }
+text.capitale { text-anchor: middle; dominant-baseline: central; fill: #1a1a1a; pointer-events: none; }
+.terrain-plaine polygon { fill: #a8c66c; }
+.terrain-foret polygon { fill: #4f7f3a; }
+.terrain-desert polygon { fill: #e3cf8c; }
+.terrain-glace polygon { fill: #e6f0f5; }
+.terrain-marais polygon { fill: #6f7d52; }
+.terrain-montagne polygon { fill: #9a8f84; }
+.terrain-terre_maudite polygon { fill: #6b4a5e; }
+.terrain-route polygon { fill: #c9a46c; }
+.terrain-eau polygon { fill: #4f8fc0; }
+.message.erreur { border-left-color: #c0392b; }
+.lieu { margin: .5rem 0 0; font-weight: 600; }

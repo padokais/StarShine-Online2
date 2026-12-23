@@ -1,0 +1,33 @@
+from django.db import models
+
+from regles.deplacement import CHOIX_TERRAINS
+
+
+class Partie(models.Model):
+    """Une partie : une carte générée et un tirage de races (ch. 4 et 10)."""
+
+    graine = models.BigIntegerField()
+    n = models.PositiveSmallIntegerField(help_text="Finesse du globe : 10 n² + 2 cases")
+    races = models.JSONField(help_text="Races ouvertes")
+    capitales = models.JSONField(help_text="Case de la capitale de chaque race")
+    active = models.BooleanField(default=True)
+    creee_le = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return f"Partie {self.pk} (graine {self.graine})"
+
+    @classmethod
+    def en_cours(cls):
+        return cls.objects.filter(active=True).order_by("-creee_le").first()
+
+
+class Case(models.Model):
+    partie = models.ForeignKey(Partie, on_delete=models.CASCADE, related_name="cases")
+    indice = models.PositiveIntegerField()
+    terrain = models.CharField(max_length=20, choices=CHOIX_TERRAINS)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=["partie", "indice"], name="case_unique")]
+
+    def __str__(self):
+        return f"{self.get_terrain_display()} ({self.indice})"
