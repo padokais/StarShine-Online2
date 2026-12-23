@@ -5,99 +5,147 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 Les quêtes à plusieurs niveaux sont déjà traitées au ch. 8.7.
 
+Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœur d'une capitale. Les donjons à explorer du ch. 11 sont appelés ici **donjons-îles**.
+
 ---
 
-## 13.1 Une ville où l'on se promène 🟡
+## 13.1 Une ville où l'on se promène 🟢
 
-**Idée** : rendre l'interface de ville plus conviviale. Dans Royaume d'Andoras, on se promenait dans la ville pour aller voir les bâtiments et les PNJ. La page d'archive (web.archive.org) n'a pas pu être lue par l'outil : l'organisation exacte d'Andoras reste à décrire par l'utilisateur.
+**Idée** : rendre l'interface de ville plus conviviale, comme dans Royaume d'Andoras.
+- Andoras avait une **mini-carte** de la ville, avec ses bâtiments et des **PNJ qui se déplaçaient** de temps en temps.
+- Pour acheter du matériel, se faire soigner ou apprendre une compétence, **il fallait s'y rendre**. C'était parfois fastidieux, mais bien plus convivial que la simple liste de SSO.
 
 **À l'époque dans SSO** : la ville est un **menu**. On clique sur l'université, l'école de combat, la taverne… Il y a les bâtiments à niveaux (mur, forgeron, armurerie, écoles de combat et de magie, du cuivre au platine) et les services (université, taverne, hôtel des ventes, bureau des quêtes, écurie, alchimiste, poste, QG). Le dump contient 69 PNJ.
 
-**Proposition** :
-- La ville est une **petite carte** à part, faite de cases comme le monde (ex. 7 × 7 hexagones) : rues, places, bâtiments.
-- Chaque bâtiment occupe une case et a un **aspect selon son niveau** (forgeron de cuivre, d'or…). Entrer dans un bâtiment ouvre son interface actuelle. Les PNJ (quêtes, marchands, archiviste) se trouvent à des endroits fixes.
-- **Se déplacer en ville est gratuit** (0 PA) en temps de paix. La ville reste rapide à utiliser : un menu de raccourcis donne aussi accès à chaque bâtiment, pour qui ne veut pas marcher.
-- Le plan de la ville est le même pour toutes les capitales, avec un style selon la race (tuiles). Les bourgs ont une version réduite.
-- **Zone sûre** : le temple (lieu de résurrection) est une case où l'on ne peut jamais être attaqué.
+**Règle** :
+- La ville est une **mini-carte** à part (ex. 7 × 7 cases) : rues, places, bâtiments. On garde les hexagones, comme le monde, même si la forme importe peu ici.
+- Chaque bâtiment occupe une case et a un **aspect selon son niveau**. Pour utiliser un bâtiment, il faut **se rendre sur sa case**.
+- Les PNJ se déplacent de temps en temps entre quelques endroits prévus. On les trouve en se promenant.
+- **Secteurs** :
+  - **habitants** (joueurs du royaume) : accès partout, déplacements gratuits ;
+  - **alliés** : accès à certains secteurs, par exemple le marché, la taverne et le temple ; déplacements gratuits ;
+  - **autres** : pas d'accès, sauf en incursion (13.4).
+- La ville reste petite, pour qu'aucun trajet ne demande plus de quelques clics.
+- Le plan est le même pour toutes les capitales, avec un style selon la race (tuiles). Les bourgs ont une version réduite.
+- **Zone sûre** : le temple, lieu de résurrection, ne peut jamais être attaqué.
 
-## 13.2 Lutter contre les bots 🟡
+## 13.2 Lutter contre les bots 🟢
 
-**Constat** : sur la fin, on soupçonnait des bots pour les actions PvP et RvR. Ils agissaient dès que les PA revenaient, ou dès qu'un ennemi apparaissait. **Idée** : un captcha rapide.
+**Constat** : sur la fin, on soupçonnait des bots pour les actions PvP et RvR. Ils agissaient dès que les PA revenaient, ou dès qu'un ennemi apparaissait.
 
-**Proposition**, en couches, presque invisibles pour un vrai joueur :
-
+**Règle** : des mesures en couches, presque invisibles pour un vrai joueur.
 1. **Jeton par action** : chaque bouton d'action porte un jeton à usage unique, valable quelques minutes. Un script qui rejoue des requêtes sans charger les pages ne fonctionne plus.
 2. **Limites de rythme** : un nombre maximal d'actions par minute, au-dessus de ce qu'un humain fait.
 3. **Score de suspicion**, calculé sur le serveur à partir de :
    - la **régularité** des délais entre actions (un humain est irrégulier) ;
    - le jeu **sans pause**, 24 h sur 24 ;
-   - des **temps de réaction** trop courts (attaquer un ennemi moins d'une seconde après son arrivée).
+   - des **temps de réaction** trop courts.
 4. **Défi seulement en cas de doute** : au-delà d'un seuil, la prochaine action PvP ou RvR demande un petit défi.
-   - Soit une preuve de travail calculée par le navigateur, quelques secondes sans clic : bibliothèque libre comme ALTCHA. **Pas de reCAPTCHA de Google** : pas de pistage, et le jeu reste 100 % gratuit (P6).
-   - Soit une question dans l'univers du jeu (« clique sur le loup »).
+   - Soit une preuve de travail calculée par le navigateur, quelques secondes sans clic : bibliothèque libre comme ALTCHA. **Pas de reCAPTCHA** : pas de pistage, et le jeu reste 100 % gratuit (P6).
+   - Soit une question dans l'univers du jeu.
 5. **Journal pour les admins** : les scores élevés sont signalés, et la sanction reste une décision humaine.
 
-Un joueur normal ne voit jamais de défi, ou très rarement.
-
-## 13.3 Destruction d'une capitale : débuff pour les deux royaumes 🟡
-
-**Idée** : quand une capitale est rasée, les deux royaumes subissent un débuff.
+## 13.3 Capitale rasée : débuffs et protection contre l'acharnement 🟢
 
 **Rappel** (ch. 5.5 et 5.8) : la capitale rasée se reconstruit pendant 31 jours. La résurrection y est à 5 % au départ, puis remonte. Les fonctions du royaume reviennent par paliers.
 
-**Proposition** :
-- **Royaume vaincu, « ville en ruines »** : production des ressources réduite (ex. −30 %).
-- **Royaume vainqueur, « épuisement de guerre »** : les armes de siège et les constructions militaires coûtent plus cher (ex. +30 %), et la régénération des PA de ses joueurs en RvR est réduite (ex. −10 %). Cela évite d'enchaîner deux capitales et freine l'effet boule de neige.
-- **Évolution lissée (P4)** : `effet = effet initial × e^(−jours / 10)`. Le débuff est à 37 % de sa force après 10 jours et à 5 % après 30 jours, puis il disparaît à la fin de la reconstruction.
+**Débuffs** :
+- **Royaume vaincu, « ville en ruines »** : production des ressources −30 %.
+- **Royaume vainqueur, « épuisement de guerre »** :
+  - constructions militaires et armes de siège +30 % de coût ;
+  - régénération des PA de ses joueurs −10 % en RvR.
+- **Décroissance lissée (P4)** : `effet = effet initial × e^(−jours / 10)`. Le débuff est à 37 % de sa force après 10 jours et à 5 % après 30 jours. Il disparaît à la fin de la reconstruction.
 
-## 13.4 Sièges : famine et incursions 🟡
+**Contre l'acharnement** : l'utilisateur demande d'anticiper l'acharnement, qui démotive les joueurs du royaume vaincu.
+- **Trêve de reconstruction** : après la chute de la capitale, ni elle ni son donjon (13.5) ne peuvent être attaqués par des armes de siège pendant **7 jours**. Les joueurs du royaume vaincu se battent normalement : seule la ville est protégée.
+- **Gains décroissants** : raser de nouveau la même capitale rapporte moins de points de victoire, `100 × (1 − e^(−jours depuis la dernière destruction / 30))`. Le gain est d'environ 63 au bout de 30 jours et de 86 au bout de 60 jours.
+- **L'épuisement s'accumule** : raser une capitale alors que l'épuisement de guerre est encore actif l'ajoute au débuff restant, sans plafond. Un royaume qui enchaîne les destructions s'épuise lui-même.
+- **Rattrapage** : le multiplicateur de points de victoire (ch. 5.6) favorise déjà le royaume en retard.
 
-**Idée** : avec une ville explorable (13.1), un siège devient plus vivant. La nourriture vient à manquer, ce qui aggrave la famine, et les envahisseurs peuvent faire des incursions dans la ville, mais ils le paient cher.
+## 13.4 Sièges et incursions 🟡
 
-**Ville assiégée** : une capitale est assiégée tant qu'une arme de siège ennemie l'a touchée dans les dernières 24 h, ou qu'une construction militaire ennemie se trouve à moins de 3 cases.
+**Assiégé** : une place forte (capitale, forteresse, fort, fortin) est **assiégée** quand son **mur tombe sous 75 % de ses PV**. Le siège prend fin quand le mur repasse au-dessus de 75 %.
 
-**Famine de siège** :
+**Famine de siège** (capitale) :
 - Pendant un siège, le stock de nourriture du royaume ne reçoit plus que la production des cases **proches de la capitale** (ex. 10 cases), au lieu de tout le territoire.
 - La famine se calcule ensuite comme au ch. 6.3, avec ses courbes lissées. Un long siège affame la ville, un siège court ne change presque rien.
 - Les provisions des alchimistes (ch. 7.8 C) prennent tout leur sens.
 
-**Incursion** :
-- Une fois le **mur à 0**, les envahisseurs peuvent **entrer dans la ville** (carte 13.1).
-- Les règles y sont coûteuses pour l'attaquant :
-  - chaque pas coûte **3 fois plus** de PA ;
-  - attaquer coûte **2 fois plus** ;
-  - les défenseurs récupèrent leurs PA comme d'habitude.
-- **Gardes** : des PNJ défendent la ville, et leur force dépend du niveau des bâtiments.
-- Les envahisseurs peuvent attaquer les **bâtiments** de l'intérieur (ch. 5 : dégradation, points de victoire), mais **jamais le temple** (zone sûre).
-- Un envahisseur tué en ville ressuscite chez lui, avec le mal de résurrection.
+**Incursion** : quand le **mur d'enceinte est à 0**, les envahisseurs peuvent entrer dans la ville (carte 13.1).
 
-## 13.5 Le Conseil des royaumes et l'armistice 🟡
+**Déplacement** :
+- Pour un habitant ou un allié, se déplacer en ville est gratuit.
+- Pour un envahisseur, chaque pas coûte **5 × le coût d'une route**, soit **10 PA**.
 
-**Constat** : on était souvent en guerre permanente, sans issue. **Idée** : un conseil, sur le modèle de l'ONU, qui réunit rois et ministres pour voter un armistice. Une fois les termes acceptés (ressources, territoires…), l'armistice est signé. Les actions RvR entre les deux royaumes sont alors impossibles pendant une durée fixée.
+**Attaque en ville : la mêlée de défense** (proposition de l'utilisateur) :
+- Un envahisseur qui attaque paie **2 ×** le coût normal d'une attaque.
+- Tous les défenseurs à **3 cases ou moins** de l'envahisseur participent au combat. Un défenseur peut être un habitant, un allié ou un garde.
+- L'envahisseur affronte chaque défenseur tour à tour. Chacun joue sa part de tours avec son script de défense. L'envahisseur agit à chaque tour et subit donc **tous** les tours.
+- **Tours** : avec `n` défenseurs, le total vaut `min(30, 7,5 + 2,5 × n)`, et chaque défenseur joue `total / n` tours, arrondi vers le bas, au moins 1.
 
-**Proposition** :
-1. **Proposition** : le roi (ou le ministre militaire) d'un royaume en guerre propose un armistice à l'autre. Les termes sont choisis dans une liste fermée, pour que le code puisse les appliquer :
-   - versement de stars ou de ressources ;
+| Défenseurs | 1 | 2 | 3 | 5 | 9 | 15 |
+|---|---|---|---|---|---|---|
+| Tours au total | 10 | 12 | 15 | 20 | 30 | 30 |
+| Tours par défenseur | 10 | 6 | 5 | 4 | 3 | 2 |
+
+- Un envahisseur isolé paie cher et prend jusqu'à 30 tours de riposte. Un groupe d'envahisseurs se répartit les ripostes, car chacun déclenche sa propre mêlée.
+
+**Autres idées pour la défense** :
+- **Gardes** : des PNJ défendent la ville. Ils sont plus nombreux et plus forts selon le niveau des bâtiments, et ils comptent dans la mêlée de défense.
+- **Barricades** : les architectes du royaume peuvent bloquer une rue pendant un siège (coût en PA et en ressources). Une barricade se détruit comme une construction.
+- **Cibles** : les envahisseurs peuvent dégrader les **bâtiments** de l'intérieur (ch. 5 : dégradation, points de victoire), mais **jamais le temple**.
+- **Mort** : un envahisseur tué en ville ressuscite chez lui, avec le mal de résurrection.
+
+## 13.5 Le donjon de la capitale 🟡
+
+**Idée de l'utilisateur** : une fois la capitale rasée, son **donjon** devient accessible aux armes de siège, mais l'attaque doit coûter très très cher et durer longtemps. Le donjon contient les ressources du royaume, éventuellement le roi, les bijoux de la couronne, les femmes et les enfants.
+
+**Règle proposée** :
+- Le donjon n'est attaquable **qu'après la chute de la capitale**, et à la fin de la trêve de reconstruction (13.3).
+- Seules les **armes de siège lourdes** (trébuchet) l'atteignent. Chaque tir coûte **3 ×** le prix normal en munitions et en PA.
+- Le donjon a beaucoup de PV (ex. 3 fois ceux d'une capitale) et **se répare chaque nuit** (ex. +5 %). Il faut un effort soutenu, pas un raid d'un soir.
+
+**Chute du donjon**, quatre effets :
+1. **Pillage du trésor** : l'attaquant prend une part du stock du royaume (stars et ressources), par exemple 20 %, plafonnée.
+2. **Joyaux de la couronne** : un trophée gardé par le vainqueur. Il donne des points de victoire, et le vaincu subit un débuff de moral (honneur gagné réduit) tant qu'il ne l'a pas récupéré. Les joyaux reviennent au vaincu par un armistice (terme « restitution ») ou au bout de 60 jours.
+3. **Le roi** : s'il est dans le donjon à sa chute, il est **captif**.
+   - Il ne peut plus utiliser ses pouvoirs royaux, que ses ministres exercent à sa place.
+   - Il est libéré contre une **rançon** (terme d'armistice) ou au bout de 14 jours.
+4. **Otages** : les familles nobles du royaume sont prises en otage. Elles pèsent dans la négociation : leur libération est un terme d'armistice. Tant qu'elles sont retenues, le royaume vaincu a −10 % de production.
+
+**Contre l'acharnement** : après sa chute, le donjon est relevé avec la capitale et bénéficie de la même trêve.
+
+## 13.6 L'armistice et le Conseil des royaumes 🟡
+
+**Constat** : on était souvent en guerre permanente, sans issue. L'utilisateur veut un moyen de régler un conflit qui dure, **sans pour autant bloquer la destruction d'une capitale ni de son donjon**.
+
+**Règle proposée** :
+1. **Proposition** : un roi (ou son ministre militaire) en guerre propose un armistice à l'autre. Les termes sont choisis dans une liste fermée, pour que le code puisse les appliquer :
+   - stars ou ressources ;
    - cession de cases ou de bourgs ;
-   - libération de prisonniers ;
-   - durée de l'armistice (ex. 7 à 30 jours).
-2. **Vote** : dans chacun des deux royaumes, le roi et les ministres votent. L'armistice est accepté par la **majorité** de chaque conseil, roi compris. Le vote dure au plus 48 h.
-3. **Signature** : les termes sont appliqués automatiquement. La diplomatie passe à « paix » et reste **verrouillée** pour la durée de l'armistice.
-4. **Effet** : aucune action RvR entre les deux royaumes (attaque de joueur, de construction, pose de drapeau sur le territoire de l'autre, armes de siège).
-5. **Conseil des royaumes** (le côté « ONU ») : quand une guerre dure plus de 30 jours, les **autres royaumes** peuvent proposer un armistice. Leurs rois votent, et la proposition est soumise ensuite aux deux belligérants. Le conseil peut **proposer** mais pas **imposer**.
+   - libération de prisonniers, du roi captif ou des otages, restitution des joyaux (13.5) ;
+   - **durée**, choisie dans les termes, entre 7 et 30 jours.
+2. **Vote** : dans chacun des deux royaumes, le roi et les ministres votent. L'armistice est accepté à la **majorité** de chaque conseil, roi compris. Le vote dure au plus 48 h.
+3. **Pendant le vote, rien ne s'arrête.** Un royaume assiégé ne peut pas se servir d'une proposition pour gagner du temps.
+4. **Signature** : les termes sont appliqués automatiquement. La diplomatie passe à « paix » et reste verrouillée pour la durée choisie. Aucune action RvR n'est possible entre les deux royaumes : attaque de joueur ou de construction, drapeau sur le territoire de l'autre, armes de siège.
+5. **Conseil des royaumes** (le côté « ONU ») : quand une guerre dure plus de 30 jours, les **autres royaumes** peuvent rédiger un armistice. Leurs rois votent, puis l'armistice est soumis aux deux belligérants.
+   - Le conseil **propose mais n'impose pas**. Ainsi, l'armistice ne peut jamais empêcher la destruction d'une capitale contre la volonté de l'attaquant.
+   - Une proposition du conseil rapporte de la réputation aux deux royaumes s'ils l'acceptent.
+6. **Reddition** : un royaume assiégé peut proposer des termes plus lourds (cession, tribut). L'attaquant choisit entre accepter et continuer le siège.
 
 ---
 
-## Décisions et idées
+## Décisions et idées (2026-12-23)
 
-À venir.
+- **13.1** : ville en mini-carte. Il faut se déplacer pour utiliser les bâtiments. Les PNJ bougent de temps en temps. Déplacements gratuits pour les habitants, accès à certains secteurs pour les alliés. Le menu de raccourcis initialement proposé est abandonné.
+- **13.2** : défis anti-bot seulement en cas de doute (« essayons »).
+- **13.3** : débuffs acceptés. Il faut éviter l'acharnement qui démotive les joueurs : trêve de reconstruction, gains décroissants, épuisement cumulé.
+- **13.4** : siège dès que le mur passe sous 75 % de ses PV. Incursion quand le mur est à 0. Un pas coûte 5 × le coût d'une route à l'envahisseur. Mêlée de défense jusqu'à 30 tours (idée de l'utilisateur, formule à valider).
+- **13.5** : donjon de la capitale attaquable après sa chute, très cher et long (idée de l'utilisateur, détails à valider).
+- **13.6** : régler les guerres sans fin, sans jamais bloquer la destruction d'une capitale ou d'un donjon.
 
 ## Questions ouvertes
 
-1. **Ville (13.1)** : peux-tu décrire en quelques mots l'organisation d'Andoras (plan avec quartiers ? on cliquait sur des bâtiments dans une image ?), ou coller le texte de la page ? La carte en hexagones proposée te convient-elle ?
-2. **Bots (13.2)** : d'accord pour des défis seulement en cas de doute, plutôt qu'un captcha systématique ?
-3. **Capitale rasée (13.3)** : les deux débuffs et les valeurs de départ (−30 % de production, +30 % de coût militaire, −10 % de PA en RvR, décroissance sur 10 jours) te conviennent-ils ?
-4. **Sièges (13.4)** : la définition du siège, la famine de siège et les coûts d'incursion (×3 pour se déplacer, ×2 pour attaquer) te conviennent-ils ?
-5. **Armistice (13.5)** :
-   - Le Conseil des royaumes doit-il pouvoir **imposer** un armistice, ou seulement le proposer ?
-   - Quelle durée d'armistice : fixe, ou choisie dans les termes ?
+1. **Mêlée de défense (13.4)** : la formule `min(30, 7,5 + 2,5 × n)` retrouve tes exemples (10, 6 × 2, 5 × 3). Te convient-elle, ainsi que les gardes et les barricades ?
+2. **Donjon (13.5)** : les quatre effets (pillage, joyaux, roi captif, otages) et leurs valeurs te conviennent-ils ?
+3. **Armistice (13.6)** : conseil qui propose sans imposer, durée choisie dans les termes, reddition possible. D'accord ?
