@@ -1,0 +1,40 @@
+id,nom,rang,type,classe_precedente,prerequis,plafonds,donne
+7,Nouveau Joueur,0,guerrier,,,,
+1,Combattant,1,guerrier,Nouveau Joueur,,melee=200;esquive=200;distance=200;blocage=200,
+2,Magicien,1,mage,Nouveau Joueur,,incantation=200;sort_vie=100;sort_mort=100;sort_element=100,
+3,Voleur,2,guerrier,Combattant,reputation=500;melee=100;esquive=150,melee=300;esquive=400;blocage=300;maitrise_critique=100(nouvelle);maitrise_dague=100(nouvelle);art_critique=100(nouvelle);survie_humanoide=100(nouvelle),Coup sournois;Dissimulation;Posture du chat;Posture du scorpion;Coup Mortel;Repos intérieur;Rapide comme le vent;Recherche du précieux;Esprit libre 1;Bulle déphasante 1
+4,Guerrier,2,guerrier,Combattant,reputation=500;melee=150;esquive=100,melee=400;esquive=300;blocage=400;maitrise_epee=100(nouvelle);maitrise_hache=100(nouvelle);maitrise_bouclier=100(nouvelle),Coup violent;Berzeker;Posture du scarabée;Posture du loup;Cri de bataille;Forteresse
+5,Sorcier,2,mage,Magicien,reputation=500;incantation=135;sort_element=75,incantation=400;sort_element=300;sort_groupe_sort_element=1(nouvelle);blocage=150;esquive=150;survie_magique=100(nouvelle),
+6,Clerc,2,mage,Magicien,reputation=500;incantation=135;sort_vie=75,incantation=400;sort_vie=300;sort_groupe=1(nouvelle);blocage=150;esquive=150,
+8,Archer,2,guerrier,Combattant,distance=150;esquive=100;reputation=500,distance=400;esquive=300;maitrise_arc=100(nouvelle);maitrise_critique=100(nouvelle);survie_bete=100(nouvelle),Oeil du faucon;Posture du chat;Posture du scorpion;Position favorable;Rapide comme le vent
+15,Nécromancien,2,mage,Magicien,reputation=500;incantation=135;sort_mort=75,incantation=400;sort_mort=300;sort_groupe_sort_mort=1(nouvelle);esquive=150;blocage=150;survie_magique=100(nouvelle),
+24,Rodeur,2,guerrier,Combattant,distance=100;dressage=75;reputation=500,distance=300;esquive=200;survie_bete=100(nouvelle);dressage=300;max_pet=2,Oeil du faucon;Posture du chat;Posture du scorpion;Position favorable;Rapide comme le vent;Défense créature
+25,Druide oblaire,2,mage,Magicien,incantation=100;sort_vie=50;dressage=75;reputation=500,max_pet=2;dressage=300;sort_vie=200;incantation=250;esquive=150;blocage=150,Défense créature
+26,Invocateur,2,mage,Magicien,incantation=100;sort_element=50;dressage=75;reputation=500,dressage=300;sort_element=200;incantation=250;esquive=150;blocage=150;survie_magique=100(nouvelle);max_pet=2,Défense créature
+27,Dresseur de lombre,2,mage,Magicien,incantation=100;sort_mort=50;dressage=75;reputation=500,dressage=300;sort_mort=200;incantation=250;esquive=150;blocage=150;survie_magique=100(nouvelle);max_pet=2,Défense créature
+9,Assassin,3,guerrier,Voleur,reputation=3000;maitrise_dague=50;esquive=350,melee=400;maitrise_critique=200;esquive=600;maitrise_dague=200;art_critique=200;blocage=350;survie_humanoide=200,
+10,Champion,3,guerrier,Guerrier,reputation=3000;melee=350;esquive=250,maitrise_epee=200;blocage=500;maitrise_hache=200;esquive=350;melee=600;maitrise_bouclier=100,
+11,Archer d élite,3,guerrier,Archer,reputation=3000;distance=350;maitrise_arc=50,distance=600;maitrise_arc=200;maitrise_critique=150;esquive=350;survie_bete=200,
+12,Prêtre,3,mage,Clerc,reputation=3000;incantation=350;sort_vie=200,sort_vie=400;incantation=600;esquive=200;blocage=200;sort_groupe=1,
+13,Grand Nécromancien,3,mage,Nécromancien,reputation=3000;incantation=350;sort_mort=200,sort_mort=400;incantation=600;esquive=200;blocage=200;survie_magique=200,
+14,Grand sorcier,3,mage,Sorcier,reputation=3000;incantation=350;sort_element=200,sort_element=400;incantation=600;esquive=200;blocage=200;survie_magique=200,
+16,Paladin,3,guerrier,Guerrier,reputation=3000;melee=300;sort_vie=50,facteur_magie=1.3;melee=450;esquive=350;maitrise_epee=150;blocage=450;sort_vie=200;incantation=250;maitrise_bouclier=200,
+28,Grand invocateur,3,mage,Invocateur,reputation=3000;dressage=250;sort_element=150,dressage=450;incantation=400;sort_element=250;esquive=200;blocage=200;survie_magique=200;max_pet=3,Défense créature 2
+29,Druide anruth,3,mage,Druide oblaire,reputation=3000;dressage=250;sort_vie=150,dressage=450;incantation=400;sort_vie=250;esquive=200;blocage=200;max_pet=3,Défense créature 2
+30,Arcaniste,3,mage,Dresseur de lombre,reputation=3000;dressage=250;sort_mort=150,dressage=450;incantation=400;sort_mort=250;esquive=200;blocage=200;survie_magique=200;max_pet=3,Défense créature 2
+31,Pisteur,3,guerrier,Rodeur,reputation=3000;dressage=250;distance=250,dressage=450;distance=450;esquive=300;survie_bete=200;max_pet=3,Défense créature 2
+32,Danseur Élémentaire,3,guerrier,Voleur,reputation=3000;sort_element=50;esquive=300,facteur_magie=1.3;esquive=450;melee=350;blocage=350;incantation=250;sort_element=200;maitrise_dague=150;survie_humanoide=150;maitrise_critique=100;art_critique=100,
+33,Archer noir,3,guerrier,Archer,reputation=3000;sort_mort=50;distance=300,facteur_magie=1.3;distance=450;maitrise_arc=150;esquive=350;survie_bete=150;incantation=250;sort_mort=200,
+17,Ombre,4,guerrier,Assassin,reputation=17000;esquive=550;maitrise_dague=200,melee=500;esquive=800;maitrise_dague=300;art_critique=300;survie_humanoide=300;maitrise_critique=200;blocage=350,Sabotage
+18,Titan,4,guerrier,Champion,reputation=17000;melee=550;esquive=300,melee=800;maitrise_epee=300;maitrise_hache=300;maitrise_bouclier=200;esquive=450;blocage=650,Pour la gloire
+19,Sniper,4,guerrier,Archer d élite,reputation=17000;distance=550;maitrise_arc=200,distance=800;maitrise_arc=300;maitrise_critique=300;esquive=400;survie_bete=300,Charisme
+20,Sage,4,mage,Prêtre,reputation=17000;incantation=550;sort_vie=350,incantation=800;sort_vie=500;blocage=300;survie_magique=300;esquive=250;sort_vie=550,Faveur divine
+21,Pestimancien,4,mage,Grand Nécromancien,reputation=17000;incantation=550;sort_mort=350,incantation=800;sort_mort=550;blocage=300;survie_magique=300;esquive=250,Contagion
+22,Elémentaliste,4,mage,Grand sorcier,reputation=17000;incantation=550;sort_element=350,incantation=800;sort_element=550;blocage=300;survie_magique=300;esquive=250,Retour en ville de groupe
+23,Templier,4,guerrier,Paladin,melee=400;incantation=200;reputation=17000,melee=550;blocage=550;esquive=400;maitrise_epee=200;maitrise_bouclier=250;incantation=350;sort_vie=250,Balance
+34,Conjurateur,4,mage,Grand invocateur,reputation=17000;dressage=400;sort_element=200,dressage=600;max_pet=4;survie_magique=250;incantation=550;sort_element=350;esquive=250;blocage=250,Défense créature 3;Invocation
+35,Druide Ollamh,4,mage,Druide anruth,reputation=17000;dressage=400;sort_vie=200,dressage=600;max_pet=4;incantation=550;sort_vie=350;esquive=250;blocage=250,Défense créature 3;Invocation
+36,Démoniste,4,mage,Arcaniste,reputation=17000;dressage=400;sort_mort=200,dressage=600;max_pet=4;survie_magique=250;incantation=550;sort_mort=350;esquive=250;blocage=250,Défense créature 3;Invocation
+37,Dresseur,4,guerrier,Pisteur,reputation=17000;dressage=400;distance=400,dressage=600;max_pet=4;distance=550;esquive=400;survie_bete=250,Défense créature 3;Invocation
+38,Derviche,4,guerrier,Danseur Élémentaire,reputation=17000;esquive=400;incantation=200,incantation=350;sort_element=250;esquive=550;maitrise_dague=200;survie_humanoide=200;maitrise_critique=150;art_critique=150;melee=400;blocage=350,
+39,Prédateur,4,guerrier,Archer noir,reputation=17000;incantation=200;distance=400,incantation=350;sort_mort=250;distance=550;maitrise_arc=200;esquive=400;survie_bete=200,Transfert énergétique

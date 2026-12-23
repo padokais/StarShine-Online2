@@ -113,7 +113,7 @@ Les règles d'échec restent dures (7.7) : ces pistes augmentent le gain, pas la
 
 - **Bugs K1 à K5 corrigés.**
   - K4 corrigé : l'enchâssement redevient réellement difficile (10 / 30 / 100).
-  - K5 : le `chance = 0` évitait une division par zéro. Correction : `√max(valeur, 1)`. Une compétence à 0 monte comme une compétence à 1. Une compétence non apprise reste inutilisable, et le plafond de classe (0 si la classe ne l'a pas) continue de bloquer la montée.
+  - K5 : le `chance = 0` évitait une division par zéro. Correction : `√max(valeur, 1)`. Une compétence à 0 monte comme une compétence à 1. Une compétence non apprise reste inutilisable. Le plafond est celui de la classe, ou 100 par défaut (500 pour l'artisanat), voir ch. 12.2. Le cas des écoles de magie à 0 des combattants est traité au ch. 12 (CL1).
 - **Dureté conservée** (« pas un jeu de bisounours ») : un échec d'ajout d'emplacement ferme l'objet définitivement ; chaque ingrédient a 1 chance sur 2 d'être perdu à l'échec.
 - **Artisanat rendu plus intéressant** : les cinq pistes de 7.8 sont retenues (exclusivités, qualité selon la marge, objets pour le royaume, commandes du roi, signature).
 
