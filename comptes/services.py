@@ -1,6 +1,6 @@
 from django.db import transaction
 
-from regles.creation import caracteristiques_de_depart
+from regles.creation import STARS_DEPART, caracteristiques_de_depart
 
 from .models import Personnage
 
@@ -28,6 +28,7 @@ def creer_personnage(compte, nom, race, classe) -> Personnage:
         sort_mort=d.ecoles_magie,
         sort_element=d.ecoles_magie,
         facteur_magie=d.facteur_magie,
+        star=STARS_DEPART,
     )
     from carte.models import Partie
     from carte.services import placer_a_la_capitale

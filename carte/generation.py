@@ -271,7 +271,10 @@ def _routes(globe, terrains, capitales, sous, villes):
         # Seconde route : elle part de la ville sans emprunter les routes proches, et
         # rejoint une autre capitale ou une route éloignée.
         pres = globe.distances(capitales[race], limite=ECART_ACCES)
-        interdites = {c for c in trace if c in pres and c not in zone}
+        # Ni les routes proches, ni les cases qui les bordent : la seconde route doit
+        # partir dans une autre direction, pas longer la première.
+        proches = {c for c in trace if c in pres and c not in zone}
+        interdites = proches | {v for c in proches for v in globe.voisins[c] if v not in zone}
         autres = {c for r, z in zones.items() if r != race for c in z}
         chemin = _chemin(globe, terrains, sorted(zone),
                          lambda c: c in autres or (c in trace and c not in pres), interdites)

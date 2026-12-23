@@ -1,0 +1,21 @@
+<section class="rapport" aria-live="polite">
+  <h2>Combat contre {{ rapport.monstre }} (niveau {{ rapport.niveau }})</h2>
+  <p class="bilan">
+    {% if rapport.tue %}<strong>Victoire !</strong> {{ rapport.monstre }} est mort.
+    {% elif rapport.mort %}<strong>Tu es mort.</strong>
+    {% else %}Le combat s'arrête : {{ rapport.monstre }} est encore debout.{% endif %}
+    {% if rapport.xp %}Tu gagnes <strong>{{ rapport.xp }} XP</strong>{% if rapport.star %} et <strong>{{ rapport.star }} stars</strong>{% endif %}.{% endif %}
+    {% if rapport.niveau_gagne %}<strong>Tu passes au niveau {{ rapport.niveau_gagne }} !</strong>{% endif %}
+    {% for competence, gain in rapport.progres %}<span class="progres">{{ competence|capfirst }} +{{ gain }}</span>{% endfor %}
+  </p>
+  <details>
+    <summary>Détail des coups ({{ rapport.coups|length }})</summary>
+    <ol class="coups">
+      {% for c in rapport.coups %}
+      <li class="{% if c.auteur == perso.nom %}moi{% else %}lui{% endif %}">
+        {{ c.auteur }} {% if c.touche %}touche{% if c.critique %} — <strong>coup critique</strong>{% endif %} : {{ c.degats }} dégâts{% else %}manque sa cible{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </details>
+</section>

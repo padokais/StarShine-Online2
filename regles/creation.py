@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from .races import RACES
 
 PA_MAX = 180
+STARS_DEPART = 675  # star_nouveau_joueur des royaumes d'origine
 FACTEUR_MANA = 10
 
 COMBATTANT = "combattant"

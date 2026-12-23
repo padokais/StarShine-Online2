@@ -10,7 +10,7 @@ from regles.races import RACES
 
 from .generation import generer
 from .globe import construire, contour, produit, repere_local
-from .models import Case, Partie
+from .models import Case, MonstreSurCarte, Partie
 
 NOMBRE_RACES_AU_DEPART = 4  # ch. 4
 
@@ -37,7 +37,23 @@ def nouvelle_partie(graine=None, races=None, n=60) -> Partie:
     )
     partie.image_monde = planisphere_png(globe(n), carte)
     partie.save(update_fields=["image_monde"])
+    from .peuplement import peupler
+
+    peupler(globe(n), partie, random.Random(carte.graine))
     return partie
+
+
+@lru_cache(maxsize=1)
+def images_monstres():
+    """Nom interne d'un monstre → fichier de son image (dossier static/img/monstre)."""
+    from django.conf import settings
+
+    dossier = settings.BASE_DIR / "static" / "img" / "monstre"
+    return {f.stem: f.name for f in dossier.iterdir()} if dossier.exists() else {}
+
+
+def image_monstre(lib):
+    return "img/monstre/" + images_monstres().get(lib, "inconnu.png")
 
 
 def placer_a_la_capitale(personnage, partie):
@@ -53,6 +69,13 @@ def mettre_a_jour_pa(personnage, maintenant=None):
     if pa != personnage.pa or reste == 0:
         personnage.pa = pa
         personnage.pa_maj = maintenant - timezone.timedelta(seconds=reste)
+
+
+def multiplicateur_deplacement(perso):
+    """Mal de résurrection : déplacements ×2 pendant 12 h (ch. 3.5)."""
+    if perso.mal_resurrection_jusqu and perso.mal_resurrection_jusqu > timezone.now():
+        return 2.0
+    return 1.0
 
 
 class DeplacementImpossible(Exception):
@@ -71,8 +94,10 @@ def deplacer(personnage, indice_cible):
     g = globe(depart.partie.n)
     if indice_cible not in g.voisins[depart.indice]:
         raise DeplacementImpossible("On ne se déplace que d'une case à la fois.")
+    if perso.mort:
+        raise DeplacementImpossible("Tu es mort : retourne d'abord à ta capitale.")
     cible = depart.partie.cases.get(indice=indice_cible)
-    cout = cout_deplacement(cible.terrain, perso.race)
+    cout = cout_deplacement(cible.terrain, perso.race, multiplicateur_deplacement(perso))
     if cout is None:
         raise DeplacementImpossible("On ne peut pas aller sur l'eau.")
     if perso.pa < cout:
@@ -185,6 +210,20 @@ def vue_locale(personnage, rayon=RAYON_VUE + 4, echelle=1000):
                 routes.append((cx, cy, *points[v]))
     autres = [{"x": points[i][0], "y": round(points[i][1] + 0.25 * pas, 2), "noms": ", ".join(n)}
               for i, n in occupants.items()]
+    # Monstres visibles : une image par case (le plus fort s'il y en a plusieurs).
+    monstres_vus, ici = {}, []
+    for msc in (MonstreSurCarte.objects.filter(case__partie=partie, case__indice__in=proches)
+                .select_related("monstre", "case").order_by("monstre__niveau")):
+        i = msc.case.indice
+        monstres_vus[i] = msc
+        if i == case.indice:
+            ici.append({"id": msc.pk, "nom": msc.monstre.nom, "niveau": msc.monstre.niveau,
+                        "image": image_monstre(msc.monstre.lib), "etat": etat_de_sante(msc.hp, msc.monstre.hp),
+                        "description": msc.monstre.description})
+    taille_monstre = round(0.8 * pas, 2)
+    monstres = [{"x": round(points[i][0] - taille_monstre / 2, 2), "y": round(points[i][1] - taille_monstre / 2, 2),
+                 "image": image_monstre(m.monstre.lib), "nom": f"{m.monstre.nom} (niveau {m.monstre.niveau})"}
+                for i, m in monstres_vus.items()]
 
     capitales = []
     for race, morceaux in villes.items():
@@ -202,7 +241,7 @@ def vue_locale(personnage, rayon=RAYON_VUE + 4, echelle=1000):
     for code, nom, _ in DIRECTIONS:
         v = cibles.get(code)
         terrain = terrains_voisins.get(v)
-        cout = cout_deplacement(terrain, personnage.race) if terrain else None
+        cout = cout_deplacement(terrain, personnage.race, multiplicateur_deplacement(personnage)) if terrain else None
         directions.append({
             "code": code, "nom": nom, "indice": v, "cout": cout,
             "terrain": TERRAINS[terrain][0] if terrain else None,
@@ -215,6 +254,7 @@ def vue_locale(personnage, rayon=RAYON_VUE + 4, echelle=1000):
     lat, lon = position_sur_globe(g, case.indice)
     return {
         "sols": {t: " ".join(m) for t, m in sols.items()}, "routes": routes,
+        "monstres": monstres, "taille_monstre": taille_monstre, "monstres_ici": ici,
         "cercle": {"x": centre[0], "y": centre[1], "r": rayon_cercle}, "capitales": capitales, "autres": autres,
         "directions": directions, "boite": boite, "case": case, "pas": round(pas, 2),
         "moi": {"x": centre[0], "y": round(centre[1] + 0.25 * pas, 2)},
@@ -276,6 +316,18 @@ def planisphere_png(g, carte, largeur=720):
     tampon = io.BytesIO()
     image.save(tampon, "PNG", optimize=True)
     return tampon.getvalue()
+
+
+def etat_de_sante(hp, hp_max):
+    """Estimation affichée des PV d'un monstre (la compétence Survie l'affinera, ch. 2.5)."""
+    part = hp / hp_max if hp_max else 0
+    if part >= 1:
+        return "indemne"
+    if part > 0.66:
+        return "égratigné"
+    if part > 0.33:
+        return "blessé"
+    return "gravement blessé"
 
 
 def _angle_pas(g, case):

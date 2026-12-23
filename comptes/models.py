@@ -35,6 +35,28 @@ class Personnage(models.Model):
     case = models.ForeignKey("carte.Case", null=True, blank=True, on_delete=models.SET_NULL,
                              related_name="+")
 
+    # Progression (ch. 1.6) et ressources
+    xp = models.PositiveBigIntegerField(default=0)
+    niveau = models.PositiveSmallIntegerField(default=1)
+    star = models.PositiveBigIntegerField(default=0)
+    honneur = models.FloatField(default=0)
+
+    # Compétences (ch. 7 et 12) : 1 à la création
+    melee = models.PositiveSmallIntegerField(default=1)
+    distance = models.PositiveSmallIntegerField(default=1)
+    esquive = models.PositiveSmallIntegerField(default=1)
+    blocage = models.PositiveSmallIntegerField(default=1)
+    incantation = models.PositiveSmallIntegerField(default=1)
+    survie = models.PositiveSmallIntegerField(default=1)
+    dressage = models.PositiveSmallIntegerField(default=1)
+    identification = models.PositiveSmallIntegerField(default=1)
+    forge = models.PositiveSmallIntegerField(default=1)
+    alchimie = models.PositiveSmallIntegerField(default=1)
+    architecture = models.PositiveSmallIntegerField(default=1)
+
+    mal_resurrection_jusqu = models.DateTimeField(null=True, blank=True,
+                                                  help_text="Déplacements ×2 jusqu'à cette date (ch. 3.5)")
+
     sort_vie = models.PositiveSmallIntegerField()
     sort_mort = models.PositiveSmallIntegerField()
     sort_element = models.PositiveSmallIntegerField()
@@ -42,6 +64,10 @@ class Personnage(models.Model):
 
     def __str__(self):
         return self.nom
+
+    @property
+    def mort(self):
+        return self.hp <= 0
 
 
 class Connexion(models.Model):

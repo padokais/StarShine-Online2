@@ -152,6 +152,12 @@ Le reste de la formule ne change pas.
 
 **E. Catalogue des monstres.** On reprend les 194 monstres du dump de 2013 (11.1). Le simulateur vérifie l'équilibre, en particulier que chaque niveau ait des monstres de chaque type (bête, humanoïde, magique). Les butins de boss manquants sont recréés.
 
+**F. Niveau des monstres selon la distance aux capitales** 🟡 (proposé le 2026-12-23, à valider)
+- L'ancienne carte fixait à la main les zones de chaque monstre. La carte étant générée, on en déduit le niveau d'une zone : `1 + distance à la capitale la plus proche / 4` (en pas).
+- Un monstre apparaît sur ses terrains d'origine, si son niveau est à ±2 de celui de la zone. Près des capitales : lapins, belettes ; à 100 pas : monstres de niveau 25.
+- Densité de départ : environ un monstre pour 17 cases (≈ 2 000 sur la carte), hors eau et hors capitales.
+- Exclus : boss et monstres uniques, monstres cachés, morceaux de boss (niveau > 30).
+
 ---
 
 ## Décisions et idées (2026-12-23)

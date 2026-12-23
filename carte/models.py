@@ -35,3 +35,20 @@ class Case(models.Model):
 
     def __str__(self):
         return f"{self.get_terrain_display()} ({self.indice})"
+
+
+class MonstreSurCarte(models.Model):
+    """Un monstre vivant sur une case (ch. 11.2)."""
+
+    case = models.ForeignKey(Case, on_delete=models.CASCADE, related_name="monstres")
+    monstre = models.ForeignKey("catalogue.Monstre", on_delete=models.CASCADE, related_name="+")
+    hp = models.PositiveIntegerField()
+    mort_naturelle = models.DateTimeField(help_text="Le monstre disparaît à cette date")
+
+    class Meta:
+        verbose_name = "monstre sur la carte"
+        verbose_name_plural = "monstres sur la carte"
+        indexes = [models.Index(fields=["case"])]
+
+    def __str__(self):
+        return f"{self.monstre.nom} ({self.hp}/{self.monstre.hp} PV)"

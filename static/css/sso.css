@@ -74,3 +74,18 @@ circle.autre { fill: #2c6fbb; stroke: #fff; stroke-width: .5; }
   main:has(#jeu) { padding: .5rem; }
   #jeu.carte { padding: .5rem; }
 }
+
+/* Monstres et combat (ch. 2, 3, 11) */
+image.monstre { filter: drop-shadow(0 0 .6px #000); }
+.sur-case, .rapport, .mort { margin-top: 1rem; padding: .75rem 1rem; border: 1px solid var(--bord); border-radius: .5rem; background: var(--fond); }
+.sur-case h2, .rapport h2, .mort h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+.sur-case ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.sur-case li { display: grid; grid-template-columns: 40px 1fr auto; gap: .6rem; align-items: center; }
+.sur-case li img { image-rendering: pixelated; }
+.sur-case li p { margin: .2rem 0 0; }
+.sur-case button { margin: 0; }
+.rapport .bilan { margin: 0 0 .5rem; }
+.rapport .progres { display: inline-block; margin-left: .5rem; padding: 0 .4rem; border-radius: .3rem; background: var(--accent); color: var(--accent-texte); font-size: .85rem; }
+.rapport .coups { margin: .5rem 0 0; padding-left: 1.5rem; font-size: .9rem; }
+.rapport .coups .lui { color: #b03a2e; }
+.mort { border-color: #c0392b; }

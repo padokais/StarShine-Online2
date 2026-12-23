@@ -4,6 +4,8 @@
     <strong>{{ perso.nom }}</strong>
     <span>PV {{ perso.hp }}/{{ perso.hp_max }}</span>
     <span>PM {{ perso.mp }}/{{ perso.mp_max }}</span>
+    <span>Niv. {{ perso.niveau }} · {{ perso.xp }} XP</span>
+    <span>{{ perso.star }} stars</span>
     <span class="pa">PA {{ perso.pa }}</span>
   </div>
   {% if erreur %}<p class="message erreur" role="alert">{{ erreur }}</p>{% endif %}
@@ -37,12 +39,38 @@
           <title>Capitale {{ cap.nom }}</title>
         </image>
         {% endfor %}
+        {% for m in monstres %}
+        <image class="monstre" href="{% static m.image %}" x="{{ m.x }}" y="{{ m.y }}" width="{{ taille_monstre }}" height="{{ taille_monstre }}"><title>{{ m.nom }}</title></image>
+        {% endfor %}
         {% for a in autres %}<circle cx="{{ a.x }}" cy="{{ a.y }}" r="{{ rayon_marque }}" class="autre"><title>{{ a.noms }}</title></circle>{% endfor %}
         <circle cx="{{ moi.x }}" cy="{{ moi.y }}" r="{{ rayon_marque }}" class="moi"><title>{{ perso.nom }}</title></circle>
         </g>
         <circle class="bord-vision" cx="{{ cercle.x }}" cy="{{ cercle.y }}" r="{{ cercle.r }}"/>
       </svg>
       <p class="lieu">{{ lieu }}</p>
+      {% if rapport %}{% include "carte/_rapport.html" %}{% endif %}
+      {% if perso.mort %}
+      <section class="mort" role="alert">
+        <h2>Tu es mort</h2>
+        <p>Tu peux revenir à ta capitale avec 20 % de tes PV et PM. Pendant 12 heures, le mal de résurrection doublera le coût de tes déplacements.</p>
+        <button hx-post="{% url 'carte:revenir' %}" hx-target="#jeu" hx-swap="outerHTML">Revenir à ma capitale</button>
+      </section>
+      {% elif monstres_ici %}
+      <section class="sur-case">
+        <h2>Sur ta case</h2>
+        <ul>
+          {% for m in monstres_ici %}
+          <li>
+            <img src="{% static m.image %}" alt="" width="40" height="40">
+            <div><strong>{{ m.nom }}</strong> · niveau {{ m.niveau }} · {{ m.etat }}
+              {% if m.description %}<p class="aide">{{ m.description|truncatechars:140 }}</p>{% endif %}</div>
+            <button hx-post="{% url 'carte:attaquer' m.id %}" hx-target="#jeu" hx-swap="outerHTML"
+                    {% if perso.pa < 7 %}disabled title="Il faut 7 PA"{% endif %}>Attaquer · 7 PA</button>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
     </div>
     <div class="cote">
       <nav class="rosace" aria-label="Se déplacer">

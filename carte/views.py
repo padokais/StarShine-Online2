@@ -4,6 +4,7 @@ from django.http import Http404, HttpResponse
 from django.shortcuts import redirect, render
 from django.views.decorators.http import require_POST
 
+from .combat import ActionImpossible, attaquer_monstre, ressusciter
 from .services import DeplacementImpossible, deplacer, mettre_a_jour_pa, vue_locale
 
 
@@ -48,3 +49,33 @@ def planisphere(request):
     # donc le navigateur ne peut pas réafficher le monde de la partie précédente.
     reponse["Cache-Control"] = "private, max-age=86400"
     return reponse
+
+
+def _repondre(request, perso, **contexte):
+    gabarit = "carte/_carte.html" if request.headers.get("HX-Request") else "carte/jeu.html"
+    if contexte.get("erreur") and not request.headers.get("HX-Request"):
+        messages.error(request, contexte["erreur"])
+    return render(request, gabarit, {"perso": perso, **contexte, **vue_locale(perso)})
+
+
+@login_required
+@require_POST
+def attaquer(request, id_monstre):
+    perso = _personnage(request)
+    try:
+        perso, rapport = attaquer_monstre(perso, id_monstre)
+    except ActionImpossible as e:
+        mettre_a_jour_pa(perso)
+        return _repondre(request, perso, erreur=str(e))
+    return _repondre(request, perso, rapport=rapport)
+
+
+@login_required
+@require_POST
+def revenir(request):
+    perso = _personnage(request)
+    try:
+        perso = ressusciter(perso)
+    except ActionImpossible as e:
+        return _repondre(request, perso, erreur=str(e))
+    return _repondre(request, perso)
