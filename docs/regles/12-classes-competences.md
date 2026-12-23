@@ -3,6 +3,8 @@
 Sources : dump de la base du 2013-10-02 (tables `classe`, `classe_requis`, `classe_permet`, `classe_comp_permet`, `comp_combat`, `comp_jeu`, `sort_combat`, `sort_jeu`, `grimoire`), `universite.php`, `create.php`, `index.php`, `inc/classe.inc.php`, `fonction/base.inc.php` (`augmentation_competence`), `fonction/competence.inc.php` (apprentissage).
 Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
+**Chapitre validé le 2026-12-23.**
+
 Catalogue complet des classes : [donnees/classes-2013.csv](donnees/classes-2013.csv). Compétences et sorts : dans le dump ([donnees/starshine-2013-10-02.sql.bz2](donnees/starshine-2013-10-02.sql.bz2)).
 
 ---
@@ -100,7 +102,7 @@ Je recommande **2** : la voie hybride devient un vrai choix de parcours.
 
 **E. Équilibrage** : techniques et sorts sont importés tels quels. Le simulateur (ch. 2) compare ensuite les classes de même rang entre elles. Les écarts trop grands seront corrigés.
 
-## 12.7 Comment les hybrides étaient-ils accessibles ? 🟡
+## 12.7 Comment les hybrides étaient-ils accessibles ? 🟢
 
 L'utilisateur se souvient de ces classes en jeu, et les admins ne débloquaient rien à la main. L'historique git donne une partie de la réponse :
 
@@ -123,7 +125,8 @@ Dans tous les cas, la décision ci-dessous rend ces classes accessibles.
 
 - **Bugs CL1 à CL6 corrigés.**
 - **Magie des combattants : choix 2.** Un **grimoire d'initiation** par école (vie, mort, élémentaire), vendu à l'université, met l'école à 1. Elle monte ensuite normalement, avec le facteur de magie 2.
-- **Équivalent pour les magiciens** demandé par l'utilisateur : un magicien qui veut devenir hybride doit avoir un parcours symétrique (voir question ouverte).
+- **Équivalent pour les magiciens : rien pour l'instant.** Les magiciens ne sont bloqués nulle part, puisqu'ils commencent à 1 partout. Le grimoire d'initiation ne sert donc qu'aux combattants.
+- **Idée pour plus tard** : une lignée d'hybrides magiciens tournés vers le combat (ex. « mage de bataille », rangs 2 à 4), avec un grimoire d'initiation aux armes. Elle rendrait l'arbre symétrique. Reportée : il faut d'abord l'équilibre des 39 classes existantes, établi au simulateur.
 - **B à E retenues** :
   - achievements de rang débloqués au changement de classe ;
   - données nettoyées ;
@@ -132,7 +135,4 @@ Dans tous les cas, la décision ci-dessous rend ces classes accessibles.
 
 ## Questions ouvertes
 
-1. Équivalent pour les magiciens. Aujourd'hui, un magicien n'est bloqué nulle part : il commence à 1 partout (mêlée, distance, esquive, dressage). De plus, aucune classe de la branche magicien ne demande de compétence de combattant ; ses hybrides (druides, invocateurs, dresseurs de l'ombre) demandent seulement du dressage. Que veux-tu ?
-   - a) créer des **hybrides magiciens tournés vers le combat** (ex. un mage de bataille qui demande de la mêlée) et un **grimoire d'initiation aux armes** symétrique ;
-   - b) donner aux magiciens un **facteur martial** (comme le facteur de magie des combattants), qu'un grimoire d'initiation réduit ;
-   - c) rien : le grimoire ne sert qu'aux combattants, puisque les magiciens ne sont pas bloqués.
+Aucune.
