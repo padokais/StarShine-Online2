@@ -50,7 +50,7 @@
         ctx.fillStyle = couleur; ctx.fill();
         ctx.lineWidth = 2; ctx.strokeStyle = "#fff"; ctx.stroke();
       };
-      donnees.capitales.forEach(c => marquer(c.lat, c.lon, "#f5c542", 6));
+      donnees.capitales.forEach(c => marquer(c.lat, c.lon, c.couleur, 7));
       marquer(donnees.lat, donnees.lon, "#c8461c", 6);
     }
 

@@ -83,7 +83,15 @@ def deplacer(personnage, indice_cible):
     return perso
 
 
-RAYON_VUE = 6  # 13 cases de large
+RAYON_VUE = 6  # champ de vision : un cercle d'environ 13 cases de diamètre
+RAYON_CERCLE = 6.5  # en pas (distance entre deux centres de cases)
+
+# Couleur de chaque race sur le globe et la mini-carte.
+COULEURS_RACES = {
+    "barbare": "#e8eef2", "elfebois": "#3fa34d", "elfehaut": "#58b6e8", "humain": "#f2c230",
+    "humainnoir": "#7b4fb3", "mortvivant": "#8fd16a", "nain": "#d4782b", "orc": "#b33a2e",
+    "scavenger": "#e6d38a", "troll": "#2f7f73", "vampire": "#d6336c",
+}
 RAYON_MINICARTE = 30
 
 
@@ -123,7 +131,7 @@ def rosace(g, case, plan):
     return {DIRECTIONS[d][0]: v for v, d in zip(voisins, meilleur)}
 
 
-def vue_locale(personnage, rayon=RAYON_VUE, echelle=1000):
+def vue_locale(personnage, rayon=RAYON_VUE + 2, echelle=1000):
     """Cases autour du personnage, projetées sur un plan pour le dessin (coordonnées cachées)."""
     from comptes.models import Personnage
 
@@ -142,13 +150,15 @@ def vue_locale(personnage, rayon=RAYON_VUE, echelle=1000):
     pas = math.dist(centre, plan(g.positions[g.voisins[case.indice][0]]))
     points = {i: plan(g.positions[i]) for i in proches}
 
-    cases, routes, villes = [], [], {}
+    sols, routes, villes = {}, [], {}
     for indice in proches:
         terrain, sous, liens, ville = infos[indice]
-        polygone = " ".join(f"{x},{y}" for x, y in map(plan, contour(g, indice)))
-        cases.append({"texture": sous or terrain, "points": polygone})
+        coins = [plan(p) for p in contour(g, indice)]
+        trace = "M" + " L".join(f"{x},{y}" for x, y in coins) + "Z"
+        # Toutes les cases d'un même terrain forment un seul tracé : pas de liseré entre elles.
+        sols.setdefault(sous or terrain, []).append(trace)
         if ville:
-            villes.setdefault(ville, []).append(polygone)
+            villes.setdefault(ville, []).append((trace, coins))
         cx, cy = points[indice]
         for v in liens:
             if v in points and indice < v:
@@ -157,16 +167,13 @@ def vue_locale(personnage, rayon=RAYON_VUE, echelle=1000):
               for i, n in occupants.items()]
 
     capitales = []
-    for race, polygones in villes.items():
-        x, y = points.get(partie.capitales[race], (None, None))
-        if x is None:  # centre hors de vue : on centre l'image sur les cases visibles
-            xs = [float(p.split(",")[0]) for poly in polygones for p in poly.split()]
-            ys = [float(p.split(",")[1]) for poly in polygones for p in poly.split()]
-            x, y = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+    for race, morceaux in villes.items():
+        xs = [x for _, coins in morceaux for x, _ in coins]
+        ys = [y for _, coins in morceaux for _, y in coins]
         capitales.append({
-            "race": race, "nom": RACES[race].nom, "polygones": polygones,
-            "x": round(x - 1.65 * pas, 2), "y": round(y - 1.1 * pas, 2),
-            "l": round(3.3 * pas, 2), "h": round(2.2 * pas, 2),
+            "race": race, "nom": RACES[race].nom, "trace": " ".join(m for m, _ in morceaux),
+            "x": round(min(xs), 2), "y": round(min(ys), 2),
+            "l": round(max(xs) - min(xs), 2), "h": round(max(ys) - min(ys), 2),
         })
 
     directions = []
@@ -182,14 +189,13 @@ def vue_locale(personnage, rayon=RAYON_VUE, echelle=1000):
             "possible": cout is not None and cout <= personnage.pa,
         })
 
-    xs = [float(v.split(",")[0]) for c in cases for v in c["points"].split()]
-    ys = [float(v.split(",")[1]) for c in cases for v in c["points"].split()]
-    marge = 1
-    boite = f"{min(xs) - marge} {min(ys) - marge} {max(xs) - min(xs) + 2 * marge} {max(ys) - min(ys) + 2 * marge}"
+    rayon_cercle = round(RAYON_CERCLE * pas, 2)
+    boite = f"{centre[0] - rayon_cercle} {centre[1] - rayon_cercle} {2 * rayon_cercle} {2 * rayon_cercle}"
     terrain_ici, sous_ici, _, ville_ici = infos[case.indice]
     lat, lon = position_sur_globe(g, case.indice)
     return {
-        "cases": cases, "routes": routes, "capitales": capitales, "autres": autres,
+        "sols": {t: " ".join(m) for t, m in sols.items()}, "routes": routes,
+        "cercle": {"x": centre[0], "y": centre[1], "r": rayon_cercle}, "capitales": capitales, "autres": autres,
         "directions": directions, "boite": boite, "case": case, "pas": round(pas, 2),
         "moi": {"x": centre[0], "y": round(centre[1] + 0.25 * pas, 2)},
         "rayon_marque": round(pas * 0.17, 2), "largeur_route": round(pas * 0.3, 2), "largeur_paves": round(pas * 0.2, 2),
@@ -197,7 +203,7 @@ def vue_locale(personnage, rayon=RAYON_VUE, echelle=1000):
         "lieu": (f"Capitale {RACES[ville_ici].nom}" if ville_ici
                  else TERRAINS[sous_ici][0] + " (route)" if sous_ici else TERRAINS[terrain_ici][0]),
         "monde": {"lat": lat, "lon": lon, "capitales": [
-            {"nom": RACES[r].nom, "lat": la, "lon": lo}
+            {"nom": RACES[r].nom, "lat": la, "lon": lo, "couleur": COULEURS_RACES[r]}
             for r, c in partie.capitales.items() for la, lo in [position_sur_globe(g, c)]]},
     }
 
@@ -233,23 +239,22 @@ def minicarte_png(personnage, rayon=RAYON_MINICARTE, taille=360):
     for indice in proches:
         coins = [pixel(*plan(p)) for p in contour(g, indice)]
         dessin.polygon(coins, fill=COULEURS_MINICARTE[terrains[indice]])
-    for indice, d in proches.items():  # contour du champ de vision
-        if d == RAYON_VUE:
-            dessin.polygon([pixel(*plan(p)) for p in contour(g, indice)], outline=(255, 255, 255), width=sur)
+    # Contour du champ de vision : le cercle de la vue principale.
+    pas = math.dist(plan(g.positions[case.indice]), plan(g.positions[g.voisins[case.indice][0]]))
+    cx, cy = pixel(0, 0)
+    rc = RAYON_CERCLE * pas / etendue * taille * sur / 2
+    dessin.ellipse((cx - rc, cy - rc, cx + rc, cy + rc), outline=(255, 255, 255), width=2 * sur)
     r = 5 * sur
     for race, indice in partie.capitales.items():
         if indice in points:
             x, y = pixel(*points[indice])
-            dessin.rectangle((x - r, y - r, x + r, y + r), fill=(250, 220, 90), outline=(40, 30, 10), width=sur)
+            dessin.rectangle((x - r, y - r, x + r, y + r), fill=COULEURS_RACES[race], outline=(40, 30, 10), width=sur)
     x, y = pixel(0, 0)
     dessin.ellipse((x - r, y - r, x + r, y + r), fill=(200, 60, 20), outline=(255, 255, 255), width=sur)
     image = image.resize((taille, taille), Image.LANCZOS)
     tampon = io.BytesIO()
     image.save(tampon, "PNG", optimize=True)
     return tampon.getvalue()
-
-
-COULEUR_VILLE = (250, 220, 90)
 
 
 def planisphere_png(g, carte, largeur=720):
@@ -268,7 +273,7 @@ def planisphere_png(g, carte, largeur=720):
     couleurs = []
     for c, terrain in enumerate(carte.terrains):
         if c in carte.villes:
-            couleurs.append(COULEUR_VILLE)
+            couleurs.append(tuple(int(COULEURS_RACES[carte.villes[c]][k:k + 2], 16) for k in (1, 3, 5)))
         else:
             couleurs.append(COULEURS_MINICARTE[terrain])
     pixels = []

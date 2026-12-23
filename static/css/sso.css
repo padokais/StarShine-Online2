@@ -34,7 +34,10 @@ main:has(#jeu) { max-width: 76rem; }
 .vues { display: grid; gap: 1rem; grid-template-columns: 1fr; }
 @media (min-width: 52rem) { .vues { grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr); align-items: start; } }
 svg.globe { width: 100%; height: auto; max-height: 75vh; display: block; background: #1d1813; border-radius: .4rem; }
-.sol polygon { stroke-width: .5; }
+svg.globe { background: transparent; }
+.bord-vision { fill: none; stroke: var(--bord); stroke-width: .6; }
+.legende-races { list-style: none; padding: 0; margin: .3rem 0 0; display: flex; flex-wrap: wrap; gap: .2rem .8rem; }
+.legende-races .carre { margin-right: .3em; }
 .routes line { stroke: #6b6155; stroke-linecap: round; }
 .routes-paves line { stroke: #b9ab94; stroke-linecap: round; stroke-dasharray: 1.1 .7; }
 circle.moi { fill: #c8461c; stroke: #fff; stroke-width: .7; }

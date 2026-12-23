@@ -140,12 +140,13 @@ Décisions prises en voyant la première version :
   
   Les terres forment un seul grand continent.
 - **Les donjons sont sur une carte à part**, comme à l'époque : on y entre par une case d'entrée du monde (ch. 11). Les sections 9.4 (îles) et 11.7 B sont modifiées en conséquence.
-- **Champ de vision** : un hexagone de **13 cases de large** (rayon 6) autour du personnage.
+- **Champ de vision** : un **cercle** d'environ 13 cases de diamètre autour du personnage.
 - **Mini-carte** : la région (rayon 30) avec le champ de vision, les capitales et le personnage, sans aucune coordonnée. « Voir le monde » montre tout l'hémisphère visible.
 - **Se déplacer : une rosace** de 6 directions (N, NE, SE, S, SO, NO), qui indique le terrain et le coût de chaque direction. La carte est dessinée **sans damier** : un paysage continu.
-- **Capitale sur 7 cases** : sa case et les 6 voisines (l'utilisateur proposait 9 à 14 ; 7 est la forme hexagonale la plus proche, la suivante fait 19 cases). On y circule comme sur une route (2 PA).
+- **Capitale sur 14 cases**, en rangées de 2, 3, 4, 3 et 2 (proposition de l'utilisateur). On y circule comme sur une route (2 PA).
+- **Au moins deux routes d'accès** par capitale ; toutes les capitales sont reliées entre elles.
 - **Routes** : le générateur enregistre leur tracé ; le terrain d'origine reste sous la route et en donne le fond.
-- **Vue du monde** : un globe qu'on fait tourner à la souris ou au doigt.
+- **Vue du monde** : un globe qu'on fait tourner à la souris ou au doigt. Chaque race a sa couleur, sur le globe et sur la mini-carte.
 - **Graphismes** : les tuiles d'origine (dépôt `Starshine-images`) remplissent les hexagones. Les routes sont dessinées comme des chemins qui relient les cases voisines, dans les 6 directions. Les capitales reprennent l'image 3 × 2 de l'époque, recomposée et découpée à la forme de la case. Les transitions entre terrains (jointures) viendront plus tard.
 
 ## Questions ouvertes

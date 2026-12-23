@@ -141,8 +141,14 @@ class JeuTests(TestCase):
                 self.assertIn(a, liens[b])
                 self.assertFalse(voisines & liens[b] - {a, b}, f"triangle autour de {a}, {b}")
 
-    def test_capitale_sur_sept_cases(self):
-        self.assertEqual(self.partie.cases.filter(ville="nain").count(), 7)
+    def test_capitale_sur_quatorze_cases(self):
+        self.assertEqual(self.partie.cases.filter(ville="nain").count(), 14)
+
+    def test_deux_routes_par_capitale(self):
+        for race in RACES:
+            zone = set(self.partie.cases.filter(ville=race).values_list("indice", flat=True))
+            sorties = sum(1 for c in self.partie.cases.filter(indice__in=zone) for v in c.routes if v not in zone)
+            self.assertGreaterEqual(sorties, 2, race)
 
     def test_rosace(self):
         from carte.services import rosace, _projection
