@@ -27,6 +27,8 @@ class Combattant:
     arme_degat: int = 0
     race: str = ""
     niveau: int = 1
+    blocage: int = 0
+    bouclier: int = 0  # dégâts arrêtés par le bouclier (0 : pas de bouclier)
 
 
 @dataclass
@@ -35,6 +37,7 @@ class Coup:
     touche: bool
     degats: int = 0
     critique: bool = False
+    bloque: bool = False
 
 
 @dataclass
@@ -42,6 +45,7 @@ class Resultat:
     coups: list[Coup] = field(default_factory=list)
     attaques: dict[str, int] = field(default_factory=dict)  # attaques portées, par camp
     esquives: dict[str, int] = field(default_factory=dict)  # attaques subies, par camp
+    blocages: dict[str, int] = field(default_factory=dict)  # tentatives de blocage, par camp
     degats_infliges: dict[str, int] = field(default_factory=dict)
 
     def mort(self, combattant):
@@ -94,31 +98,42 @@ def multiplicateur_critique(attaquant: Combattant, defenseur: Combattant) -> flo
     return m
 
 
+def potentiel_blocage(c: Combattant) -> float:
+    return c.blocage * c.dexterite ** 1.5 / 20
+
+
 def frapper(actif: Combattant, passif: Combattant, rng: random.Random) -> Coup:
-    if D(potentiel_toucher(actif), rng) <= D(potentiel_parer(passif), rng):
+    jet_toucher = D(potentiel_toucher(actif), rng)
+    if jet_toucher <= D(potentiel_parer(passif), rng):
         return Coup(actif.nom, touche=False)
     points = math.ceil(actif.force / 3) + actif.arme_degat
     degats = sum(rng.randint(1, de) for de in des_de_degats(points))
     critique = rng.random() < chance_critique(actif)
     if critique:
         degats *= multiplicateur_critique(actif, passif)
+    # Bouclier : bloque si le jet de toucher ne dépasse pas D(potentiel de blocage).
+    bloque = passif.bouclier > 0 and jet_toucher <= D(potentiel_blocage(passif), rng)
+    if bloque:
+        degats = max(0, degats - passif.bouclier)
     degats = max(0, round(degats * reduction_armure(passif.pp)))
     passif.hp = max(0, passif.hp - degats)
-    return Coup(actif.nom, touche=True, degats=degats, critique=critique)
+    return Coup(actif.nom, touche=True, degats=degats, critique=critique, bloque=bloque)
 
 
 def combattre(attaquant: Combattant, defenseur: Combattant, rng: random.Random | None = None) -> Resultat:
     """Chaque round, l'attaquant frappe puis le défenseur riposte ; arrêt dès qu'un des deux tombe."""
     rng = rng or random.Random()
     rounds = ROUNDS + (1 if "orc" in (attaquant.race, defenseur.race) else 0)
-    r = Resultat(attaques={attaquant.nom: 0, defenseur.nom: 0}, esquives={attaquant.nom: 0, defenseur.nom: 0},
-                 degats_infliges={attaquant.nom: 0, defenseur.nom: 0})
+    zero = {attaquant.nom: 0, defenseur.nom: 0}
+    r = Resultat(attaques=dict(zero), esquives=dict(zero), blocages=dict(zero), degats_infliges=dict(zero))
     for _ in range(rounds):
         for actif, passif in ((attaquant, defenseur), (defenseur, attaquant)):
             coup = frapper(actif, passif, rng)
             r.coups.append(coup)
             r.attaques[actif.nom] += 1
             r.esquives[passif.nom] += 1
+            if coup.touche and passif.bouclier:
+                r.blocages[passif.nom] += 1
             r.degats_infliges[actif.nom] += coup.degats
             if passif.hp <= 0:
                 return r

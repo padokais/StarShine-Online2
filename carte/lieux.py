@@ -60,7 +60,7 @@ def plan_entrainement(rayon=6):
             t = PLAINE
         terrains[cle(q, r)] = t
     points = {
-        "depart": [0, 4], "instructeur": [1, 1], "soigneur": [-2, 2],
+        "depart": [0, 4], "instructeur": [1, 1], "soigneur": [-2, 2], "intendant": [-1, 4],
         "poteau": [0, -rayon], "porte": [0, rayon],
     }
     return terrains, points

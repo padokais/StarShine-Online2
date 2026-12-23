@@ -10,7 +10,7 @@ from django.utils import timezone
 from catalogue.models import Classe, ClassePlafond
 from regles.combat import PA_ATTAQUE_MONSTRE, Combattant, combattre
 from regles.progression import (
-    DIFFICULTE_ATTAQUE, DIFFICULTE_ESQUIVE, PLAFOND_DEFAUT, facteur_ecart, niveau_pour_xp,
+    DIFFICULTE_ATTAQUE, DIFFICULTE_BLOCAGE, DIFFICULTE_ESQUIVE, PLAFOND_DEFAUT, facteur_ecart, niveau_pour_xp,
     tenter_progression,
 )
 
@@ -31,10 +31,12 @@ def plafond(perso, competence):
     return p.valeur if p else PLAFOND_DEFAUT[competence]
 
 
-def _combattant_perso(perso):
+def _combattant_perso(perso, equipement):
     return Combattant(nom=perso.nom, hp=perso.hp, hp_max=perso.hp_max, force=perso.force,
-                      dexterite=perso.dexterite, melee=perso.melee, esquive=perso.esquive,
-                      race=perso.race, niveau=perso.niveau)
+                      dexterite=perso.dexterite, melee=getattr(perso, equipement["competence"]),
+                      esquive=perso.esquive, pp=equipement["pp"], arme_degat=equipement["degats"],
+                      race=perso.race, niveau=perso.niveau, blocage=perso.blocage,
+                      bouclier=equipement["bouclier"])
 
 
 def _combattant_monstre(msc):
@@ -63,7 +65,10 @@ def attaquer_monstre(personnage, id_monstre, rng=None):
     if perso.pa < PA_ATTAQUE_MONSTRE:
         raise ActionImpossible(f"Il faut {PA_ATTAQUE_MONSTRE} PA pour attaquer.")
 
-    moi, lui = _combattant_perso(perso), _combattant_monstre(msc)
+    from equipement.services import bonus_de_combat
+
+    equipement = bonus_de_combat(perso)
+    moi, lui = _combattant_perso(perso, equipement), _combattant_monstre(msc)
     resultat = combattre(moi, lui, rng)
     perso.pa -= PA_ATTAQUE_MONSTRE
     perso.hp = moi.hp
@@ -74,8 +79,9 @@ def attaquer_monstre(personnage, id_monstre, rng=None):
 
     # Progression des compétences : une tentative par coup porté, une par coup subi (ch. 2.5).
     apprentissage = 1.1 if perso.race in ("humain", "humainnoir") else 1.0
-    for competence, essais, difficulte in (("melee", resultat.attaques[moi.nom], DIFFICULTE_ATTAQUE),
-                                           ("esquive", resultat.esquives[moi.nom], DIFFICULTE_ESQUIVE)):
+    for competence, essais, difficulte in ((equipement["competence"], resultat.attaques[moi.nom], DIFFICULTE_ATTAQUE),
+                                           ("esquive", resultat.esquives[moi.nom], DIFFICULTE_ESQUIVE),
+                                           ("blocage", resultat.blocages[moi.nom], DIFFICULTE_BLOCAGE)):
         avant = getattr(perso, competence)
         valeur, haut = avant, plafond(perso, competence)
         for _ in range(essais):

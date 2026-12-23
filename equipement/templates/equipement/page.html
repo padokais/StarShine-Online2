@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block titre %}Équipement — {{ perso.nom }}{% endblock %}
+{% block contenu %}
+<p><a href="{% url 'carte:jeu' %}">← Retour à la carte</a></p>
+{% include "equipement/_equipement.html" %}
+{% endblock %}

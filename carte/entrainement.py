@@ -18,16 +18,40 @@ from .models import Lieu, MonstreSurCarte
 from .services import DIRECTIONS, DeplacementImpossible, image_du_monstre, mettre_a_jour_pa, multiplicateur_deplacement
 
 RAYON_CAMP = 6
+PNJ_DU_CAMP = ("instructeur", "intendant", "soigneur")
+
+
+def donner_paquetage(perso):
+    """L'intendant remet le paquetage de la recrue (une seule fois)."""
+    from catalogue.models import Arme, Armure
+    from equipement.models import Objet
+
+    for genre, nom in tutoriel.PAQUETAGE:
+        modele = (Arme if genre == "arme" else Armure).objects.get(nom=nom)
+        Objet.objects.create(proprietaire=perso, **{genre: modele})
+
+
+def apres_equipement(perso):
+    """Le tutoriel avance quand la recrue porte une arme et une armure."""
+    if perso.lieu_id is None or tutoriel.ETAPES.get(perso.tuto, ((None,),))[0][0] != "equiper":
+        return
+    portes = perso.objets.exclude(emplacement="")
+    if portes.filter(arme__isnull=False).exists() and portes.filter(armure__isnull=False).exists():
+        _verifier_etape(perso, "equiper")
+        perso.save(update_fields=["tuto", "tuto_compteur"])
 
 
 def camp(partie, race):
     """Le camp d'entraînement de la race, créé et peuplé à la première visite."""
     lieu = Lieu.objects.filter(partie=partie, type=Lieu.ENTRAINEMENT, race=race).first()
+    terrains, points = plan_entrainement(RAYON_CAMP)
     if lieu is None:
-        terrains, points = plan_entrainement(RAYON_CAMP)
         lieu = Lieu.objects.create(partie=partie, type=Lieu.ENTRAINEMENT, race=race,
                                    nom=tutoriel.CAMPS[race].nom, rayon=RAYON_CAMP,
                                    terrains=terrains, points=points)
+    elif set(points) - set(lieu.points):  # camp créé avant l'ajout d'un PNJ
+        lieu.points = {**points, **lieu.points}
+        lieu.save(update_fields=["points"])
     repeupler(lieu)
     return lieu
 
@@ -80,7 +104,7 @@ def _verifier_etape(perso, evenement, valeur=None):
         perso.tuto_compteur += 1
         if perso.tuto_compteur >= condition[1]:
             _avancer(perso)
-    elif condition == (evenement, valeur):
+    elif condition[0] == evenement and (condition[1] == valeur or evenement == "equiper"):
         _avancer(perso)
 
 
@@ -126,10 +150,12 @@ def parler(personnage, pnj):
 
     perso = Personnage.objects.select_for_update().select_related("lieu").get(pk=personnage.pk)
     lieu = perso.lieu
-    if lieu is None or pnj not in ("instructeur", "soigneur") or tuple(lieu.points[pnj]) != _position(perso):
+    if lieu is None or pnj not in PNJ_DU_CAMP or tuple(lieu.points[pnj]) != _position(perso):
         raise DeplacementImpossible("Il n'y a personne à qui parler ici.")
     if pnj == "soigneur":
         perso.hp, perso.mp = perso.hp_max, perso.mp_max
+    if pnj == "intendant" and perso.tuto == 2:
+        donner_paquetage(perso)
     _verifier_etape(perso, "parler", pnj)
     perso.save()
     return perso
@@ -171,11 +197,15 @@ def vue_lieu(personnage):
         if terrain == ROUTE and lieu.terrains.get(cle(q, r + 1)) == ROUTE:
             routes.append((*centre(q, r), *centre(q, r + 1)))
     pnj = []
-    for code in ("instructeur", "soigneur"):
+    for code in PNJ_DU_CAMP:
         q, r = lieu.points[code]
         x, y = centre(q, r)
-        nom = f"{tutoriel.majuscule(getattr(camp_race, code))}, {getattr(camp_race, 'titre_' + code)}"
-        image = getattr(camp_race, "image_" + code)
+        if code == "intendant":
+            nom = f"{tutoriel.majuscule(tutoriel.INTENDANT[0])}, {tutoriel.INTENDANT[1]}"
+            image = tutoriel.INTENDANT[2] if lieu.race != "vampire" else "intendant_vampire"
+        else:
+            nom = f"{tutoriel.majuscule(getattr(camp_race, code))}, {getattr(camp_race, 'titre_' + code)}"
+            image = getattr(camp_race, "image_" + code)
         pnj.append({"code": code, "nom": nom, "image": f"img/pnj/{image}.png", "x": round(x - 0.45 * PAS, 2),
                     "y": round(y - 0.55 * PAS, 2), "ici": (q, r) == ici})
     reperes = []

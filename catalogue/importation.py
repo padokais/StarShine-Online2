@@ -6,7 +6,7 @@ from pathlib import Path
 from django.conf import settings
 from django.db import transaction
 
-from .models import Batiment, Classe, ClasseDon, ClassePlafond, ClasseRequis, Monstre
+from .models import Arme, Armure, Batiment, Classe, ClasseDon, ClassePlafond, ClasseRequis, Monstre
 
 DOSSIER = Path(settings.BASE_DIR) / "donnees" / "catalogue"
 
@@ -85,4 +85,16 @@ def importer(dossier=None):
             ),
         )
     bilan["batiments"] = Batiment.objects.count()
+
+    for l in lire("arme", dossier):
+        Arme.objects.update_or_create(id=l["id"], defaults=dict(
+            nom=l["nom"], type=l["type"], degat=l["degat"], coefficient=l["coefficient"],
+            distance_tir=l["distance_tir"], mains=l["mains"], prix=l["prix"],
+            niveau_boutique=l["lvl_batiment"], encombrement=l["encombrement"], origine=l))
+    bilan["armes"] = Arme.objects.count()
+    for l in lire("armure", dossier):
+        Armure.objects.update_or_create(id=l["id"], defaults=dict(
+            nom=l["nom"], type=l["type"], pp=l["PP"], pm=l["PM"], force=l["forcex"], niveau=l["niveau"],
+            prix=l["prix"], niveau_boutique=l["lvl_batiment"], encombrement=l["encombrement"], origine=l))
+    bilan["armures"] = Armure.objects.count()
     return bilan

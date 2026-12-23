@@ -146,11 +146,21 @@ Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœ
 
 **Première partie : le terrain d'entraînement** (une petite carte hexagonale par race : route nord-sud, forêt, étang, marais, poteau au nord, porte au sud) :
 1. Parler à l'instructeur.
-2. Rejoindre le poteau d'entraînement (leçon sur les PA et le coût des terrains).
-3. Vaincre 3 petites bêtes (leçon sur le combat et la progression des compétences). Les bêtes réapparaissent.
-4. Se faire soigner par le soigneur (PV rendus).
-5. Retourner voir l'instructeur (leçon sur la mort, la résurrection et le globe).
-6. Sortir par la porte : arrivée à la capitale de sa race.
+2. Aller chercher son paquetage auprès de l'intendant (un couteau et un pantalon en lin).
+3. Les porter, depuis la page Équipement (leçon sur les coefficients des armes, le niveau et la force des armures).
+4. Rejoindre le poteau d'entraînement (leçon sur les PA et le coût des terrains).
+5. Vaincre 3 petites bêtes (leçon sur le combat et la progression des compétences). Les bêtes réapparaissent.
+6. Se faire soigner par le soigneur (PV rendus).
+7. Retourner voir l'instructeur (leçon sur la mort, la résurrection et le globe).
+8. Sortir par la porte : arrivée à la capitale de sa race.
+
+Le tutoriel compte 8 étapes, comme l'ancien.
+
+**Étapes à ajouter**, au fur et à mesure des fonctionnalités (demande de l'utilisateur) :
+- **s'équiper** : porter une arme et une armure (fait, étapes 2 et 3) ; acheter chez le forgeron et à l'armurerie (avec la ville) ;
+- **les scripts de combat** : préparer son script d'attaque et son script de défense ;
+- **en ville** (seconde partie) : aller parler aux PNJ un par un (forgeron, armurerie, écoles de combat et de magie, université, temple, bureau des quêtes, taverne, hôtel des ventes…) ;
+- et plus tard : sorts, groupes, royaume et diplomatie, artisanat, dressage, quêtes.
 
 Un bouton permet de **passer le tutoriel**. Chaque race a son camp, son instructeur, son soigneur (images d'origine) et deux sortes de petites bêtes, de niveau 0.
 

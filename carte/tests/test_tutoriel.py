@@ -11,6 +11,7 @@ from carte.lieux import DIRECTIONS_PLATES, distance
 from carte.services import DeplacementImpossible, nouvelle_partie
 from catalogue.importation import importer
 from comptes.services import creer_personnage
+from equipement.services import bonus_de_combat, equiper
 
 User = get_user_model()
 
@@ -54,11 +55,19 @@ class TutorielTests(TestCase):
         p = aller_vers(p, points["instructeur"])
         p = parler(p, "instructeur")
         self.assertEqual(p.tuto, 2)
-        p = aller_vers(p, points["poteau"])
+        p = aller_vers(p, points["intendant"])
+        p = parler(p, "intendant")
         self.assertEqual(p.tuto, 3)
+        for objet in p.objets.all():
+            equiper(p, objet.pk)
+        p.refresh_from_db()
+        self.assertEqual(p.tuto, 4)
+        self.assertEqual(bonus_de_combat(p)["pp"], 3)
+        p = aller_vers(p, points["poteau"])
+        self.assertEqual(p.tuto, 5)
         vaincues = 0
         p.melee = p.esquive = 80
-        while p.tuto == 3:
+        while p.tuto == 5:
             cible = p.lieu.monstres.first()
             p = aller_vers(p, (cible.lieu_q, cible.lieu_r))
             p.pa, p.hp = 180, p.hp_max
@@ -71,10 +80,10 @@ class TutorielTests(TestCase):
         p.hp = 5
         p.save()
         p = parler(p, "soigneur")
-        self.assertEqual((p.tuto, p.hp), (5, p.hp_max))
+        self.assertEqual((p.tuto, p.hp), (7, p.hp_max))
         p = aller_vers(p, points["instructeur"])
         p = parler(p, "instructeur")
-        self.assertEqual(p.tuto, 6)
+        self.assertEqual(p.tuto, 8)
         p = aller_vers(p, points["porte"])
         p = sortir(p)
         self.assertIsNone(p.lieu)
@@ -100,7 +109,7 @@ class TutorielTests(TestCase):
     def test_page(self):
         self.client.force_login(self.compte)
         r = self.client.get(reverse("carte:jeu"), REMOTE_ADDR="10.0.0.7")
-        self.assertContains(r, "Tutoriel · étape 1 sur 6")
+        self.assertContains(r, "Tutoriel · étape 1 sur 8")
         self.assertContains(r, "Durgan Barbe-de-Fer, instructeur, t&#x27;attend")
         r = self.client.post(reverse("carte:pas", args=["n"]), HTTP_HX_REQUEST="true", REMOTE_ADDR="10.0.0.7")
         self.assertEqual(r.status_code, 200)

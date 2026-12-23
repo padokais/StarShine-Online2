@@ -6,6 +6,7 @@ import random
 TAUX_APPRENTISSAGE = 0.7  # taux global du serveur d'origine
 DIFFICULTE_ATTAQUE = 3.2 * 10 / 5  # par round de combat (ch. 2.5)
 DIFFICULTE_ESQUIVE = 2.7 * 10 / 5
+DIFFICULTE_BLOCAGE = 2.5 * 10 / 5
 
 # Plafond d'une compétence que la classe ne liste pas (ch. 12.2).
 PLAFOND_DEFAUT = {

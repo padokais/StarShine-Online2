@@ -6,6 +6,7 @@
     <span>PM {{ perso.mp }}/{{ perso.mp_max }}</span>
     <span>Niv. {{ perso.niveau }} · {{ perso.xp }} XP</span>
     <span>{{ perso.star }} stars</span>
+    <a class="lien-equipement" href="{% url 'equipement:page' %}">Équipement</a>
     <span class="pa">PA {{ perso.pa }}</span>
   </div>
   {% if erreur %}<p class="message erreur" role="alert">{{ erreur }}</p>{% endif %}
@@ -62,7 +63,7 @@
       <section class="tutoriel">
         <h2>Tutoriel · étape {{ tutoriel.etape }} sur {{ tutoriel.total }}</h2>
         <p class="dialogue">{{ tutoriel.dialogue }}</p>
-        <p class="objectif"><strong>Objectif :</strong> {{ tutoriel.objectif }}{% if tutoriel.etape == 3 %} ({{ tutoriel.compteur }} sur 3){% endif %}</p>
+        <p class="objectif"><strong>Objectif :</strong>{% if tutoriel.etape == 3 %} <a href="{% url 'equipement:page' %}">ouvrir l'équipement</a> —{% endif %} {{ tutoriel.objectif }}{% if tutoriel.a_vaincre %} ({{ tutoriel.compteur }} sur {{ tutoriel.a_vaincre }}){% endif %}</p>
       </section>
       {% endif %}
       {% for p in pnj_ici %}

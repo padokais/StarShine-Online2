@@ -10,7 +10,7 @@ class ImportationTests(TestCase):
         cls.bilan = importer()
 
     def test_volumes(self):
-        self.assertEqual(self.bilan, {"monstres": 194, "classes": 39, "batiments": 252})
+        self.assertEqual(self.bilan, {"monstres": 194, "classes": 39, "batiments": 252, "armes": 85, "armures": 146})
 
     def test_reimport_sans_doublon(self):
         self.assertEqual(importer(), self.bilan)

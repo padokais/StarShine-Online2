@@ -1,0 +1,64 @@
+<section id="equipement" class="carte equipement">
+  <div class="barre-perso">
+    <strong>{{ perso.nom }}</strong>
+    <span>Niv. {{ perso.niveau }}</span>
+    <span>Force {{ perso.force }} · Mêlée {{ perso.melee }} · Tir {{ perso.distance }} · Blocage {{ perso.blocage }}</span>
+    <span class="pa">{{ perso.star }} stars</span>
+  </div>
+  {% if message %}<p class="message" role="status">{{ message }}</p>{% endif %}
+  {% if erreur %}<p class="message erreur" role="alert">{{ erreur }}</p>{% endif %}
+
+  <h2>Ce que tu portes</h2>
+  <p class="aide">Au combat : {% if bonus.arme %}{{ bonus.arme.nom }}, {% else %}mains nues, {% endif %}+{{ bonus.degats }} aux dégâts · armure {{ bonus.pp }} PP, {{ bonus.pm }} PM{% if bonus.bouclier %} · bouclier {{ bonus.bouclier }}{% endif %}</p>
+  <ul class="emplacements">
+    {% for code, nom, objet, occupe in emplacements %}
+    <li><span class="nom-emplacement">{{ nom }}</span>
+      {% if objet %}<strong>{{ objet }}</strong>
+        <button class="secondaire" hx-post="{% url 'equipement:desequiper' objet.pk %}" hx-target="#equipement" hx-swap="outerHTML">Retirer</button>
+      {% elif occupe %}<em>arme à deux mains</em>{% else %}<span class="vide">—</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+
+  <h2>Ton sac <small>({{ places.0 }}/{{ places.1 }} places, encombrement {{ poids.0 }}/{{ poids.1 }})</small></h2>
+  {% if sac %}
+  <ul class="liste-objets">
+    {% for objet, ok, raison in sac %}
+    <li><strong>{{ objet }}</strong>
+      {% if objet.arme %}<span>{{ objet.arme.get_type_display|default:objet.arme.type }} · dégâts +{{ objet.arme.degat }}</span>{% else %}<span>{{ objet.armure.type }} · {{ objet.armure.pp }} PP, {{ objet.armure.pm }} PM</span>{% endif %}
+      {% if ok %}<button hx-post="{% url 'equipement:equiper' objet.pk %}" hx-target="#equipement" hx-swap="outerHTML">Porter</button>
+      {% else %}<span class="aide">Tu ne peux pas le porter : {{ raison }}</span>{% endif %}
+      {% if en_ville %}<button class="secondaire" hx-post="{% url 'equipement:vendre' objet.pk %}" hx-target="#equipement" hx-swap="outerHTML">Vendre</button>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}<p class="aide">Ton sac est vide.</p>{% endif %}
+
+  {% if en_ville %}
+  <h2>Boutiques de ta capitale</h2>
+  <p class="aide">Le forgeron vend les armes, l'armurerie les armures (boutiques de niveau 1). La boutique rachète au prix ÷ {{ taux_revente }}.</p>
+  <details open><summary>Forgeron — armes</summary>
+    <table class="boutique">
+      <thead><tr><th>Arme</th><th>Type</th><th>Dégâts</th><th>Coefficient</th><th>Prix</th><th></th></tr></thead>
+      <tbody>{% for a, ok, raison in armes %}
+        <tr{% if not ok %} class="hors-portee"{% endif %}><td>{{ a.nom }}{% if a.deux_mains %} <small>(2 mains)</small>{% endif %}</td><td>{{ a.type }}</td><td>+{{ a.degat }}</td>
+          <td{% if not ok %} title="{{ raison }}"{% endif %}>{{ a.coefficient }}</td><td>{{ a.prix }}</td>
+          <td><button hx-post="{% url 'equipement:acheter' 'arme' a.pk %}" hx-target="#equipement" hx-swap="outerHTML"{% if a.prix > perso.star %} disabled{% endif %}>Acheter</button></td></tr>
+      {% endfor %}</tbody>
+    </table>
+  </details>
+  <details><summary>Armurerie — armures</summary>
+    <table class="boutique">
+      <thead><tr><th>Armure</th><th>Place</th><th>PP</th><th>PM</th><th>Force · niveau</th><th>Prix</th><th></th></tr></thead>
+      <tbody>{% for a, ok, raison in armures %}
+        <tr{% if not ok %} class="hors-portee"{% endif %}><td>{{ a.nom }}</td><td>{{ a.type }}</td><td>{{ a.pp }}</td><td>{{ a.pm }}</td>
+          <td{% if not ok %} title="{{ raison }}"{% endif %}>{{ a.force }} · {{ a.niveau }}</td><td>{{ a.prix }}</td>
+          <td><button hx-post="{% url 'equipement:acheter' 'armure' a.pk %}" hx-target="#equipement" hx-swap="outerHTML"{% if a.prix > perso.star %} disabled{% endif %}>Acheter</button></td></tr>
+      {% endfor %}</tbody>
+    </table>
+  </details>
+  <p class="aide">En gris : ce que tu ne peux pas encore porter (passe la souris sur le coefficient ou la force pour savoir pourquoi).</p>
+  {% else %}
+  <p class="aide">Les boutiques sont dans ta capitale.</p>
+  {% endif %}
+</section>

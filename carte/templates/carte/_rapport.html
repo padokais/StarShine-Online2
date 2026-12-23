@@ -13,7 +13,7 @@
     <ol class="coups">
       {% for c in rapport.coups %}
       <li class="{% if c.auteur == perso.nom %}moi{% else %}lui{% endif %}">
-        {{ c.auteur }} {% if c.touche %}touche{% if c.critique %} — <strong>coup critique</strong>{% endif %} : {{ c.degats }} dégâts{% else %}manque sa cible{% endif %}
+        {{ c.auteur }} {% if c.touche %}touche{% if c.critique %} — <strong>coup critique</strong>{% endif %}{% if c.bloque %} (bloqué en partie par le bouclier){% endif %} : {{ c.degats }} dégâts{% else %}manque sa cible{% endif %}
       </li>
       {% endfor %}
     </ol>

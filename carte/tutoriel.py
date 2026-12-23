@@ -130,45 +130,60 @@ def assurer_petites_betes():
     return betes
 
 
+# L'intendant remet à chaque recrue son paquetage (objets portables dès le niveau 1).
+PAQUETAGE = (("arme", "Couteau"), ("armure", "Pantalon en lin"))
+INTENDANT = ("l'intendant du camp", "quartier-maître", "marchand_douteux")
+
 # Étapes : (condition pour passer à la suivante, objectif affiché, texte dit à l'arrivée à l'étape).
-# Conditions : ("parler", pnj), ("atteindre", point), ("vaincre", nombre), ("sortir", point).
+# Conditions : ("parler", pnj), ("equiper", None), ("atteindre", point), ("vaincre", nombre), ("sortir", point).
 ETAPES = {
     1: (("parler", "instructeur"),
         "Va parler {a_instructeur} : rejoins sa case avec la rosace, puis clique sur « Parler ».",
         "Bienvenue, {nom} ! Tu viens d'arriver {a_lieu}. Avant de partir à l'aventure, il te faut "
         "apprendre les bases. {Instructeur}, {titre_instructeur}, t'attend un peu au nord, au bord de la route."),
-    2: (("atteindre", "poteau"),
+    2: (("parler", "intendant"),
+        "Va chercher ton paquetage auprès de l'intendant du camp, au sud-ouest de la route.",
+        "{Instructeur} : « Ah, te voilà, {nom}. Pas question de t'entraîner les mains nues : va d'abord "
+        "voir l'intendant du camp, au sud-ouest de la route. Il te donnera de quoi te battre et te protéger. »"),
+    3: (("equiper", None),
+        "Ouvre la page « Équipement » (en haut de la carte) et porte le couteau et le pantalon.",
+        "L'intendant : « Voilà ton paquetage : un couteau et un pantalon en lin. Rien de luxueux, mais "
+        "c'est mieux que tes poings et tes braies. Ouvre ton équipement et porte-les. Pour porter une "
+        "arme, il faut un coefficient suffisant : ta force multipliée par ta compétence (la mêlée pour "
+        "une épée, une hache ou une dague). Pour une armure, il faut un niveau et de la force. Plus tard, "
+        "tu achèteras mieux chez le forgeron et à l'armurerie de ta capitale. »"),
+    4: (("atteindre", "poteau"),
         "Rejoins le poteau d'entraînement, tout au nord de la route.",
-        "{Instructeur} : « Ah, te voilà, {nom}. Première leçon : marcher. Chaque pas coûte des points d'action, les PA. "
-        "Sur la route, un pas coûte 2 PA ; dans l'herbe, 4 ; dans la forêt ou la montagne, 6. Tes PA "
-        "remontent d'un point toutes les dix minutes, jusqu'à 180. Va jusqu'au poteau, au bout de la "
-        "route. Et ne gaspille pas tes PA à couper par la forêt ! »"),
-    3: (("vaincre", BETES_A_VAINCRE),
+        "{Instructeur} te fait signe : « Te voilà équipé ! Première leçon : marcher. Chaque pas coûte "
+        "des points d'action, les PA. Sur la route, un pas coûte 2 PA ; dans l'herbe, 4 ; dans la forêt "
+        "ou la montagne, 6. Tes PA remontent d'un point toutes les dix minutes, jusqu'à 180. Va jusqu'au "
+        "poteau, au bout de la route. Et ne gaspille pas tes PA à couper par la forêt ! »"),
+    5: (("vaincre", BETES_A_VAINCRE),
         "Vaincs {vaincre} petites bêtes du camp ({betes}). Il faut être sur leur case pour les attaquer.",
         "Une pancarte est clouée sur le poteau : « Deuxième leçon : se battre. Le camp grouille de "
         "{betes_de}. Pour attaquer une bête, mets-toi sur sa case et clique sur « Attaquer ». Un combat "
         "coûte 7 PA et dure dix rounds : tu frappes, elle riposte. Au début, tu manqueras souvent ta "
         "cible. C'est normal : chaque coup donné fait progresser ta mêlée, chaque coup reçu ton esquive. "
         "Une bête blessée le reste : reviens l'achever. — {Instructeur} »"),
-    4: (("parler", "soigneur"),
+    6: (("parler", "soigneur"),
         "Va voir {soigneur}, {titre_soigneur}, à l'ouest de la route, pour te faire soigner.",
         "{Instructeur} te crie de loin : « Pas mal du tout ! Tu as dû prendre quelques coups. Va voir "
         "{soigneur}, près de l'étang, on va arranger ça. »"),
-    5: (("parler", "instructeur"),
+    7: (("parler", "instructeur"),
         "Retourne voir {instructeur} pour ta dernière leçon.",
-        "{Soigneur} : « Te voilà comme neuf. Écoute bien : si tes PV tombent à zéro, tu meurs. Tu pourras alors "
-        "revenir à ta capitale avec un cinquième de tes forces, mais pendant douze heures, chaque pas te "
-        "coûtera le double. Dehors, les monstres de tous niveaux se côtoient : regarde bien leur niveau "
-        "avant de les attaquer. Et pour t'orienter, sers-toi du globe : il n'y a ni coordonnées ni "
+        "{Soigneur} : « Te voilà comme neuf. Écoute bien : si tes PV tombent à zéro, tu meurs. Tu pourras "
+        "alors revenir à ta capitale avec un cinquième de tes forces, mais pendant douze heures, chaque "
+        "pas te coûtera le double. Dehors, les monstres de tous niveaux se côtoient : regarde bien leur "
+        "niveau avant de les attaquer. Et pour t'orienter, sers-toi du globe : il n'y a ni coordonnées ni "
         "boussole dans ce monde, seulement le paysage, les routes et les capitales. Retourne voir "
         "{instructeur}, il a un dernier mot pour toi. »"),
-    6: (("sortir", "porte"),
+    8: (("sortir", "porte"),
         "Sors du camp par la porte, au sud de la route : elle mène à ta capitale.",
-        "{Instructeur} : « Tu en sais assez pour faire tes premiers pas. Tu peux encore t'entraîner ici contre les "
-        "petites bêtes aussi longtemps que tu veux. Quand tu te sentiras prêt, passe la porte au sud : "
-        "elle mène à ta capitale. Que ta route soit longue, {nom}. »"),
+        "{Instructeur} : « Tu en sais assez pour faire tes premiers pas. Tu peux encore t'entraîner ici "
+        "contre les petites bêtes aussi longtemps que tu veux. Quand tu te sentiras prêt, passe la porte "
+        "au sud : elle mène à ta capitale. Que ta route soit longue, {nom}. »"),
 }
-PREMIERE_ETAPE, DERNIERE_ETAPE = 1, 6
+PREMIERE_ETAPE, DERNIERE_ETAPE = 1, 8
 
 
 def textes(perso, camp):
@@ -185,6 +200,7 @@ def textes(perso, camp):
                "Soigneur": majuscule(camp.soigneur),
                "titre_instructeur": camp.titre_instructeur, "soigneur": camp.soigneur,
                "titre_soigneur": camp.titre_soigneur, "betes": betes, "betes_de": betes_de, "vaincre": BETES_A_VAINCRE}
-    _, objectif, dialogue = etape
+    condition, objectif, dialogue = etape
     return {"etape": perso.tuto, "total": DERNIERE_ETAPE, "objectif": objectif.format(**valeurs),
-            "dialogue": dialogue.format(**valeurs), "compteur": perso.tuto_compteur}
+            "dialogue": dialogue.format(**valeurs), "compteur": perso.tuto_compteur,
+            "a_vaincre": condition[1] if condition[0] == "vaincre" else None}

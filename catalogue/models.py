@@ -123,3 +123,51 @@ class Batiment(Origine):
 
     def __str__(self):
         return self.nom
+
+
+class Arme(Origine):
+    """Arme (ch. 2.3). Pour la porter : coefficient du personnage ≥ `coefficient`
+    (mêlée : force × mêlée ; tir : (force + dextérité) / 2 × distance ;
+    bouclier : (force + dextérité) / 2 × blocage ; bâton : puissance × incantation)."""
+
+    id = models.PositiveIntegerField(primary_key=True)
+    nom = models.CharField(max_length=100)
+    type = models.CharField(max_length=20)
+    degat = models.IntegerField()
+    coefficient = models.PositiveIntegerField()
+    distance_tir = models.PositiveSmallIntegerField()
+    mains = models.CharField(max_length=40, help_text="main_droite, main_gauche ou les deux")
+    prix = models.PositiveIntegerField()
+    niveau_boutique = models.PositiveSmallIntegerField(help_text="Niveau du forgeron qui la vend (9 et plus : pas en boutique)")
+    encombrement = models.PositiveSmallIntegerField()
+
+    class Meta:
+        ordering = ["type", "prix"]
+
+    def __str__(self):
+        return self.nom
+
+    @property
+    def deux_mains(self):
+        return self.mains == "main_droite;main_gauche"
+
+
+class Armure(Origine):
+    """Pièce d'armure (ch. 2.3). Pour la porter : niveau ≥ `niveau` et force ≥ `force`."""
+
+    id = models.PositiveIntegerField(primary_key=True)
+    nom = models.CharField(max_length=100)
+    type = models.CharField(max_length=20, help_text="Emplacement : torse, tete, jambe, main, chaussure, ceinture, cou, dos, doigt")
+    pp = models.IntegerField()
+    pm = models.IntegerField()
+    force = models.PositiveSmallIntegerField()
+    niveau = models.PositiveSmallIntegerField()
+    prix = models.PositiveIntegerField()
+    niveau_boutique = models.PositiveSmallIntegerField()
+    encombrement = models.PositiveSmallIntegerField()
+
+    class Meta:
+        ordering = ["type", "prix"]
+
+    def __str__(self):
+        return self.nom
