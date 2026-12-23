@@ -5,9 +5,11 @@ Statut : 🟡 à discuter · 🟢 validé · 🔴 à changer
 
 L'utilisateur n'a pas joué les donjons et ne connaît pas cette partie. Ce chapitre décrit ce que fait le code ; l'utilisateur valide les propositions.
 
+**Chapitre validé le 2026-12-23** (voir les décisions en fin de chapitre).
+
 ---
 
-## 11.1 Le catalogue des monstres 🟡
+## 11.1 Le catalogue des monstres 🟢
 
 - Chaque monstre a les mêmes caractéristiques qu'un personnage : PV, PP, PM, force, dextérité, puissance, volonté, énergie, mêlée, esquive, incantation, écoles de magie, arme. Il a aussi :
   - un **type** (bête, humanoïde, magique), utilisé par le dressage ;
@@ -15,9 +17,19 @@ L'utilisateur n'a pas joué les donjons et ne connaît pas cette partie. Ce chap
   - un **niveau**, de l'**XP**, des **stars**, une liste de **butins** ;
   - des **terrains** et des **zones** où il apparaît ;
   - une **difficulté de dressage** (999 999 = indressable).
-- **Le catalogue est perdu** : il était dans la base de données de l'époque et n'a pas été versionné. Les fichiers SQL n'en contiennent qu'une poignée (mammouth, abomination gobeline, sworling…). Il faudra le **recréer**, ce qui est l'occasion de l'équilibrer avec le simulateur.
+- **Catalogue retrouvé** : il n'était pas dans le dépôt du jeu, mais dans le dump de la base du 2 octobre 2013, dans le dépôt `StarshineOnline/Starshine-tools` (sous licence AGPL, comme le jeu). Copies :
+  - [donnees/starshine-2013-10-02.sql.bz2](donnees/starshine-2013-10-02.sql.bz2) : le dump complet ;
+  - [donnees/monstres-2013.csv](donnees/monstres-2013.csv) : les **194 monstres**, avec leurs caractéristiques, scripts, butins, zones et descriptions.
+- Le catalogue en bref :
+  - niveaux 0 à 27, de 2 à 13 monstres par niveau ;
+  - quelques boss : César (35), Ombre maudite Azgald (32), Démon chronophage (46) ;
+  - des entités spéciales : l'abomination gobeline en 14 morceaux (niveau 100), les plans de Karn et de Nisyn ;
+  - types : 88 magiques, 71 bêtes, 33 humanoïdes, 2 PNJ ; 25 monstres indressables.
+- **Sprites** : les 286 images de monstres sont dans le dépôt `StarshineOnline/Starshine-images` (dossier `monstre/`), avec les textures et les décors de la carte.
+- Le dump contient aussi les donjons (14 entrées), les PNJ, les classes, les compétences, les sorts, les objets et les gemmes : il servira pour l'import et pour le chapitre des classes.
+- Manquent : la table des butins de boss (`boss_loot`) et les dernières paroles des monstres (`monster_quote`).
 
-## 11.2 Apparition des monstres 🟡
+## 11.2 Apparition des monstres 🟢
 
 Chaque nuit, pour chaque type de monstre et pour chaque case où il peut vivre (bon terrain, bonne zone, hors arène) :
 
@@ -31,7 +43,7 @@ Plus il y a de joueurs d'un niveau et moins il y a de monstres de ce niveau, plu
 - **Mort naturelle** : un monstre disparaît après `niveau × 30 jours`.
 - **Plan de Karn** : une zone spéciale où un monstre précis occupe toutes les cases d'un terrain donné.
 
-## 11.3 Tuer un monstre 🟡
+## 11.3 Tuer un monstre 🟢
 
 **Expérience** :
 - base = XP du monstre × taux du serveur ;
@@ -51,7 +63,7 @@ Plus il y a de joueurs d'un niveau et moins il y a de monstres de ce niveau, plu
 
 **Mourir contre un monstre** : on perd `2 % × écart de niveau` de son honneur.
 
-## 11.4 Les donjons 🟡
+## 11.4 Les donjons 🟢
 
 **Accès** :
 - les donjons étaient dans une zone séparée de la carte ;
@@ -79,7 +91,7 @@ Plus il y a de joueurs d'un niveau et moins il y a de monstres de ce niveau, plu
 - un gobelin PNJ se déplace la nuit jusque dans le donjon aquatique (`calendrier/somnambule.php`) ;
 - d'autres événements sont prévus dans `calendrier/`.
 
-## 11.5 Le dressage 🟡
+## 11.5 Le dressage 🟢
 
 - **Niveau maximal dressable** : `⌊dressage^0,772 / 7⌋ + 1`, plus les bonus de gemmes.
 - **Nombre de créatures** : maximum fixé par la classe et les gemmes. Au-delà, une créature au hasard s'en va.
@@ -96,7 +108,7 @@ Plus il y a de joueurs d'un niveau et moins il y a de monstres de ce niveau, plu
 
 ---
 
-## 11.6 Bugs repérés 🟡 (tous à corriger)
+## 11.6 Bugs repérés 🟢 (tous à corriger)
 
 | # | Bug | Effet réel en jeu | Source |
 |---|---|---|---|
@@ -113,7 +125,7 @@ Plus il y a de joueurs d'un niveau et moins il y a de monstres de ce niveau, plu
 | D1 | Dressage : le bonus de type reçoit le **numéro** du monstre au lieu de son type | Les gemmes de dressage des bêtes, humanoïdes ou créatures magiques **ne servaient à rien** | `dressage.php:194`, `perso.class.php:3443` |
 | D2 | Départ d'une créature en surnombre : variable `$pet` inexistante dans le journal | Erreur, le message de départ est vide | `perso.class.php:3173-3174, 3191-3192` |
 
-## 11.7 Propositions 🟡
+## 11.7 Propositions 🟢
 
 **A. Apparition lissée (corrige M1, P4).** Au lieu de compter les joueurs du niveau exact, on compte tous les joueurs avec un poids qui décroît avec l'écart de niveau :
 
@@ -138,15 +150,20 @@ Le reste de la formule ne change pas.
 
 **D. Honneur à la mort (corrige M8).** Perte = `honneur × min(2 % × écart, 50 %)`. On ne perd jamais plus de la moitié et l'honneur ne devient jamais négatif.
 
-**E. Catalogue des monstres à recréer.** On repart des noms connus (boss, monstres cités dans les quêtes et les achievements, sprites retrouvés dans l'historique git). Les caractéristiques sont calibrées au simulateur pour que chaque niveau ait des monstres de chaque type (bête, humanoïde, magique).
+**E. Catalogue des monstres.** On reprend les 194 monstres du dump de 2013 (11.1). Le simulateur vérifie l'équilibre, en particulier que chaque niveau ait des monstres de chaque type (bête, humanoïde, magique). Les butins de boss manquants sont recréés.
 
 ---
 
-## Décisions et idées
+## Décisions et idées (2026-12-23)
 
-À venir.
+- **Bugs M1 à M10, D1 et D2 corrigés.**
+- **Propositions A à E retenues** :
+  - apparition pondérée par l'écart de niveau ;
+  - donjons sur les îles, accessibles par des embarcadères et décrits par des données ;
+  - marées actives, noyade à 10 % des PV max par heure ;
+  - perte d'honneur plafonnée à 50 % ;
+  - catalogue des monstres repris du dump de 2013.
 
 ## Questions ouvertes
 
-1. Les propositions A à E te conviennent-elles ?
-2. As-tu des archives sur les monstres de l'époque (anciennes pages du wiki, captures, tableaux) pour recréer le catalogue ?
+Aucune.
