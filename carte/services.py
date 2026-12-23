@@ -3,6 +3,7 @@ import random
 from functools import lru_cache
 
 from django.db import transaction
+from django.urls import reverse
 from django.utils import timezone
 
 from regles.deplacement import TERRAINS, cout_deplacement, pa_recuperes
@@ -52,8 +53,10 @@ def images_monstres():
     return {f.stem: f.name for f in dossier.iterdir()} if dossier.exists() else {}
 
 
-def image_monstre(lib):
-    return "img/monstre/" + images_monstres().get(lib, "inconnu.png")
+def image_du_monstre(monstre):
+    """Image d'un monstre : la sienne (petites bêtes du tutoriel) ou celle de son nom interne."""
+    nom = monstre.origine.get("image") or monstre.lib
+    return "img/monstre/" + images_monstres().get(nom, "inconnu.png")
 
 
 def placer_a_la_capitale(personnage, partie):
@@ -89,6 +92,8 @@ def deplacer(personnage, indice_cible):
     perso = Personnage.objects.select_for_update().select_related("case__partie").get(pk=personnage.pk)
     mettre_a_jour_pa(perso)
     depart = perso.case
+    if perso.lieu_id:
+        raise DeplacementImpossible("Tu n'es pas sur le globe.")
     if depart is None:
         raise DeplacementImpossible("Ton personnage n'est pas sur la carte.")
     g = globe(depart.partie.n)
@@ -218,11 +223,11 @@ def vue_locale(personnage, rayon=RAYON_VUE + 4, echelle=1000):
         monstres_vus[i] = msc
         if i == case.indice:
             ici.append({"id": msc.pk, "nom": msc.monstre.nom, "niveau": msc.monstre.niveau,
-                        "image": image_monstre(msc.monstre.lib), "etat": etat_de_sante(msc.hp, msc.monstre.hp),
+                        "image": image_du_monstre(msc.monstre), "etat": etat_de_sante(msc.hp, msc.monstre.hp),
                         "description": msc.monstre.description})
     taille_monstre = round(0.8 * pas, 2)
     monstres = [{"x": round(points[i][0] - taille_monstre / 2, 2), "y": round(points[i][1] - taille_monstre / 2, 2),
-                 "image": image_monstre(m.monstre.lib), "nom": f"{m.monstre.nom} (niveau {m.monstre.niveau})"}
+                 "image": image_du_monstre(m.monstre), "nom": f"{m.monstre.nom} (niveau {m.monstre.niveau})"}
                 for i, m in monstres_vus.items()]
 
     capitales = []
@@ -244,6 +249,7 @@ def vue_locale(personnage, rayon=RAYON_VUE + 4, echelle=1000):
         cout = cout_deplacement(terrain, personnage.race, multiplicateur_deplacement(personnage)) if terrain else None
         directions.append({
             "code": code, "nom": nom, "indice": v, "cout": cout,
+            "url": reverse("carte:aller", args=[v]) if v is not None else None,
             "terrain": TERRAINS[terrain][0] if terrain else None,
             "possible": cout is not None and cout <= personnage.pa,
         })

@@ -12,6 +12,7 @@ from carte.peuplement import NIVEAU_MAX, terrains_du_monstre
 from carte.services import DeplacementImpossible, deplacer, globe, nouvelle_partie
 from catalogue.importation import importer
 from catalogue.models import Monstre
+from carte.entrainement import sortir
 from comptes.services import creer_personnage
 from regles.deplacement import EAU
 
@@ -25,6 +26,7 @@ class MonstresTests(TestCase):
         cls.partie = nouvelle_partie(graine=1000, races=["nain", "humain", "orc", "elfebois"])
         cls.compte = User.objects.create_user("joueur", password="x")
         cls.perso = creer_personnage(cls.compte, "Gimli", "nain", "combattant")
+        cls.perso = sortir(cls.perso, passer=True)  # ces tests se passent sur le globe
 
     def poser(self, lib="lapin", hp=None):
         m = Monstre.objects.get(lib=lib)

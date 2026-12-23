@@ -36,5 +36,10 @@ def creer_personnage(compte, nom, race, classe) -> Personnage:
     partie = Partie.en_cours()
     if partie:
         placer_a_la_capitale(perso, partie)
+        if perso.case is not None:
+            from carte.entrainement import entrer_au_camp
+
+            perso.save()
+            entrer_au_camp(perso, partie)  # le tutoriel commence au terrain d'entraînement
     perso.save()
     return perso

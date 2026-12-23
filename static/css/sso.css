@@ -89,3 +89,15 @@ image.monstre { filter: drop-shadow(0 0 .6px #000); }
 .rapport .coups { margin: .5rem 0 0; padding-left: 1.5rem; font-size: .9rem; }
 .rapport .coups .lui { color: #b03a2e; }
 .mort { border-color: #c0392b; }
+
+/* Tutoriel et lieux */
+.tutoriel { margin-top: 1rem; padding: .75rem 1rem; border-radius: .5rem; background: var(--carte); border: 2px solid var(--accent); }
+.tutoriel h2 { font-size: 1rem; margin: 0 0 .5rem; color: var(--accent); }
+.tutoriel .dialogue { font-style: italic; margin: 0 0 .5rem; }
+.tutoriel .objectif { margin: 0; }
+.interlocuteur { margin-top: 1rem; padding: .75rem 1rem; border: 1px solid var(--bord); border-radius: .5rem; background: var(--fond);
+                 display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.interlocuteur > img { image-rendering: pixelated; }
+.interlocuteur > button { margin: 0 0 0 auto; }
+image.pnj { filter: drop-shadow(0 0 1px #fff); }
+button.secondaire { background: transparent; color: var(--accent); border: 1px solid var(--accent); }

@@ -135,6 +135,25 @@ Vocabulaire : dans ce chapitre, le **donjon** désigne la tour fortifiée au cœ
    - Une proposition du conseil rapporte de la réputation aux deux royaumes s'ils l'acceptent.
 6. **Reddition** : un royaume assiégé peut proposer des termes plus lourds (cession, tribut). L'attaquant choisit entre accepter et continuer le siège.
 
+## 13.7 Le tutoriel 🟢 (première partie réalisée le 2026-12-23)
+
+**Ce qui restait de l'ancien** : 8 étapes (les quêtes de « passage à l'âge adulte » exigent l'étape 8), une zone à part par race, des monstres de tutoriel qui réapparaissaient. Les textes sont perdus (table `texte_tutoriel` absente du dump) : ils sont réécrits.
+
+**Décisions de l'utilisateur** :
+- Une **carte à part**, le terrain d'entraînement, pour les explications et l'entraînement contre de toutes petites bêtes (souris, mulot, mouche, ver de terre, araignée…), réparties entre les races.
+- **Aucun bonus de départ** : les compétences commencent à 1, et c'est l'entraînement contre ces petites bêtes qui les fait monter.
+- La **seconde partie** se fera **en ville** (ville explorable, 13.1), en allant parler aux PNJ un par un.
+
+**Première partie : le terrain d'entraînement** (une petite carte hexagonale par race : route nord-sud, forêt, étang, marais, poteau au nord, porte au sud) :
+1. Parler à l'instructeur.
+2. Rejoindre le poteau d'entraînement (leçon sur les PA et le coût des terrains).
+3. Vaincre 3 petites bêtes (leçon sur le combat et la progression des compétences). Les bêtes réapparaissent.
+4. Se faire soigner par le soigneur (PV rendus).
+5. Retourner voir l'instructeur (leçon sur la mort, la résurrection et le globe).
+6. Sortir par la porte : arrivée à la capitale de sa race.
+
+Un bouton permet de **passer le tutoriel**. Chaque race a son camp, son instructeur, son soigneur (images d'origine) et deux sortes de petites bêtes, de niveau 0.
+
 ---
 
 ## Décisions et idées (2026-12-23)

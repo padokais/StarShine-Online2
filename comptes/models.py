@@ -54,6 +54,14 @@ class Personnage(models.Model):
     alchimie = models.PositiveSmallIntegerField(default=1)
     architecture = models.PositiveSmallIntegerField(default=1)
 
+    # Position dans un lieu (terrain d'entraînement…). Pendant ce temps, `case` reste la
+    # capitale de la race, où l'on revient en sortant.
+    lieu = models.ForeignKey("carte.Lieu", null=True, blank=True, on_delete=models.SET_NULL, related_name="+")
+    lieu_q = models.SmallIntegerField(default=0)
+    lieu_r = models.SmallIntegerField(default=0)
+    tuto = models.PositiveSmallIntegerField(default=100, help_text="Étape du tutoriel (100 : terminé)")
+    tuto_compteur = models.PositiveSmallIntegerField(default=0)
+
     mal_resurrection_jusqu = models.DateTimeField(null=True, blank=True,
                                                   help_text="Déplacements ×2 jusqu'à cette date (ch. 3.5)")
 

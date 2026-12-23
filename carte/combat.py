@@ -56,7 +56,9 @@ def attaquer_monstre(personnage, id_monstre, rng=None):
            .filter(pk=id_monstre).first())
     if msc is None:
         raise ActionImpossible("Ce monstre est déjà au paradis des monstres.")
-    if msc.case_id != perso.case_id:
+    meme_case = (msc.lieu_id == perso.lieu_id and (msc.lieu_q, msc.lieu_r) == (perso.lieu_q, perso.lieu_r)
+                 if perso.lieu_id else msc.lieu_id is None and msc.case_id == perso.case_id)
+    if not meme_case:
         raise ActionImpossible("Ce monstre n'est pas sur ta case.")
     if perso.pa < PA_ATTAQUE_MONSTRE:
         raise ActionImpossible(f"Il faut {PA_ATTAQUE_MONSTRE} PA pour attaquer.")
@@ -92,6 +94,9 @@ def attaquer_monstre(personnage, id_monstre, rng=None):
         rapport["star"] = star
         perso.star += star
         msc.delete()
+        if msc.lieu_id:
+            from .entrainement import apres_victoire
+            apres_victoire(perso, msc)
     else:
         xp = monstre.xp * 0.5 * resultat.degats_infliges[moi.nom] / monstre.hp * facteur
         msc.hp = lui.hp
@@ -121,6 +126,7 @@ def ressusciter(personnage):
         raise ActionImpossible("Tu n'es pas mort.")
     partie = perso.case.partie
     perso.case = partie.cases.get(indice=partie.capitales[perso.race])
+    perso.lieu = None  # mort au camp d'entraînement : on revient aussi à la capitale
     perso.hp = max(1, math.floor(perso.hp_max * RESURRECTION_PV))
     perso.mp = math.floor(perso.mp_max * RESURRECTION_PV)
     perso.mal_resurrection_jusqu = timezone.now() + MAL_DE_RESURRECTION

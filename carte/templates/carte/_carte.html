@@ -39,6 +39,16 @@
           <title>Capitale {{ cap.nom }}</title>
         </image>
         {% endfor %}
+        {% for rp in reperes %}
+          {% if rp.code == "poteau" %}
+          <g class="repere"><title>{{ rp.nom }}</title><rect x="{{ rp.x|add:-1 }}" y="{{ rp.y|add:-8 }}" width="2" height="14" fill="#6b4a2b"/><rect x="{{ rp.x|add:-6 }}" y="{{ rp.y|add:-8 }}" width="12" height="5" fill="#b8925a" stroke="#4a3219" stroke-width=".6"/></g>
+          {% else %}
+          <g class="repere"><title>{{ rp.nom }}</title><path d="M{{ rp.x|add:-7 }},{{ rp.y|add:6 }} V{{ rp.y|add:-3 }} Q{{ rp.x }},{{ rp.y|add:-11 }} {{ rp.x|add:7 }},{{ rp.y|add:-3 }} V{{ rp.y|add:6 }}Z" fill="#3b2a1a" stroke="#c9a46c" stroke-width="1.2"/></g>
+          {% endif %}
+        {% endfor %}
+        {% for p in pnj %}
+        <image class="pnj" href="{% static p.image %}" x="{{ p.x }}" y="{{ p.y }}" width="{{ taille_monstre }}" height="{{ taille_monstre }}"><title>{{ p.nom }}</title></image>
+        {% endfor %}
         {% for m in monstres %}
         <image class="monstre" href="{% static m.image %}" x="{{ m.x }}" y="{{ m.y }}" width="{{ taille_monstre }}" height="{{ taille_monstre }}"><title>{{ m.nom }}</title></image>
         {% endfor %}
@@ -48,6 +58,26 @@
         <circle class="bord-vision" cx="{{ cercle.x }}" cy="{{ cercle.y }}" r="{{ cercle.r }}"/>
       </svg>
       <p class="lieu">{{ lieu }}</p>
+      {% if tutoriel %}
+      <section class="tutoriel">
+        <h2>Tutoriel · étape {{ tutoriel.etape }} sur {{ tutoriel.total }}</h2>
+        <p class="dialogue">{{ tutoriel.dialogue }}</p>
+        <p class="objectif"><strong>Objectif :</strong> {{ tutoriel.objectif }}{% if tutoriel.etape == 3 %} ({{ tutoriel.compteur }} sur 3){% endif %}</p>
+      </section>
+      {% endif %}
+      {% for p in pnj_ici %}
+      <section class="interlocuteur">
+        <img src="{% static p.image %}" alt="" width="40" height="40">
+        <strong>{{ p.nom }}</strong>
+        <button hx-post="{% url 'carte:parler' p.code %}" hx-target="#jeu" hx-swap="outerHTML">Parler</button>
+      </section>
+      {% endfor %}
+      {% if devant_la_porte %}
+      <section class="interlocuteur">
+        <strong>Porte du camp</strong> — elle mène à ta capitale.
+        <button hx-post="{% url 'carte:sortir' %}" hx-target="#jeu" hx-swap="outerHTML">Sortir du camp</button>
+      </section>
+      {% endif %}
       {% if rapport %}{% include "carte/_rapport.html" %}{% endif %}
       {% if perso.mort %}
       <section class="mort" role="alert">
@@ -75,7 +105,7 @@
     <div class="cote">
       <nav class="rosace" aria-label="Se déplacer">
         {% for d in directions %}
-          <button class="dir dir-{{ d.code }}"{% if d.possible %} hx-post="{% url 'carte:aller' d.indice %}" hx-target="#jeu" hx-swap="outerHTML"{% else %} disabled{% endif %}
+          <button class="dir dir-{{ d.code }}"{% if d.possible %} hx-post="{{ d.url }}" hx-target="#jeu" hx-swap="outerHTML"{% else %} disabled{% endif %}
                   title="{{ d.nom }}{% if d.terrain %} : {{ d.terrain }}{% endif %}">
             <span class="fleche" aria-hidden="true"></span>
             <span class="sens">{{ d.code|upper }}</span>
@@ -84,6 +114,7 @@
           {% if forloop.counter == 3 %}<span class="centre" aria-hidden="true">✦</span>{% endif %}
         {% endfor %}
       </nav>
+      {% if monde %}
       {{ monde|json_script:"monde-donnees" }}
       <figure class="monde" data-image="{% url 'carte:planisphere' %}?p={{ monde.partie }}">
         <canvas width="480" height="480" aria-label="Le monde autour de toi. Fais-le glisser pour le tourner, molette ou pincement pour zoomer."></canvas>
@@ -97,6 +128,15 @@
           <ul class="legende-races">{% for c in monde.capitales %}<li><span class="carre" style="background: {{ c.couleur }}"></span>{{ c.nom }}</li>{% endfor %}</ul>
         </figcaption>
       </figure>
+      {% elif lieu_actuel %}
+      <p class="aide">Tu es {{ a_lieu }}, une petite carte à part. Le globe s'affichera quand tu en sortiras.</p>
+      {% if tutoriel %}
+      <form hx-post="{% url 'carte:sortir' %}" hx-target="#jeu" hx-swap="outerHTML" hx-confirm="Passer le tutoriel et partir tout de suite à ta capitale ?">
+        <input type="hidden" name="passer" value="1">
+        <button class="secondaire">Passer le tutoriel</button>
+      </form>
+      {% endif %}
+      {% endif %}
     </div>
   </div>
 </section>

@@ -37,10 +37,34 @@ class Case(models.Model):
         return f"{self.get_terrain_display()} ({self.indice})"
 
 
-class MonstreSurCarte(models.Model):
-    """Un monstre vivant sur une case (ch. 11.2)."""
+class Lieu(models.Model):
+    """Une petite carte à part : terrain d'entraînement (et plus tard villes, donjons)."""
 
-    case = models.ForeignKey(Case, on_delete=models.CASCADE, related_name="monstres")
+    ENTRAINEMENT = "entrainement"
+    TYPES = [(ENTRAINEMENT, "Terrain d'entraînement")]
+
+    partie = models.ForeignKey(Partie, on_delete=models.CASCADE, related_name="lieux")
+    type = models.CharField(max_length=20, choices=TYPES)
+    race = models.CharField(max_length=20, blank=True)
+    nom = models.CharField(max_length=100)
+    rayon = models.PositiveSmallIntegerField()
+    terrains = models.JSONField(help_text="« q,r » → terrain")
+    points = models.JSONField(help_text="Points remarquables : nom → [q, r]")
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=["partie", "type", "race"], name="lieu_unique")]
+
+    def __str__(self):
+        return self.nom
+
+
+class MonstreSurCarte(models.Model):
+    """Un monstre vivant sur une case du globe (ch. 11.2) ou d'un lieu."""
+
+    case = models.ForeignKey(Case, on_delete=models.CASCADE, related_name="monstres", null=True, blank=True)
+    lieu = models.ForeignKey(Lieu, on_delete=models.CASCADE, related_name="monstres", null=True, blank=True)
+    lieu_q = models.SmallIntegerField(null=True, blank=True)
+    lieu_r = models.SmallIntegerField(null=True, blank=True)
     monstre = models.ForeignKey("catalogue.Monstre", on_delete=models.CASCADE, related_name="+")
     hp = models.PositiveIntegerField()
     mort_naturelle = models.DateTimeField(help_text="Le monstre disparaît à cette date")

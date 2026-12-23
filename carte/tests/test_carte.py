@@ -9,6 +9,7 @@ from django.utils import timezone
 from carte.generation import ECART_EQUILIBRE, generer
 from carte.globe import construire
 from carte.services import DeplacementImpossible, deplacer, globe, mettre_a_jour_pa, nouvelle_partie
+from carte.entrainement import sortir
 from comptes.services import creer_personnage
 from regles.deplacement import EAU, ROUTE, cout_deplacement
 
@@ -76,6 +77,7 @@ class JeuTests(TestCase):
         cls.partie = nouvelle_partie(graine=1000, races=RACES)
         cls.compte = User.objects.create_user("joueur", password="x")
         cls.perso = creer_personnage(cls.compte, "Gimli", "nain", "combattant")
+        cls.perso = sortir(cls.perso, passer=True)  # ces tests se passent sur le globe
 
     def test_place_a_sa_capitale(self):
         self.assertEqual(self.perso.case.indice, self.partie.capitales["nain"])
