@@ -94,7 +94,7 @@ Modificateurs, appliqués dans cet ordre :
 
 Ordre de grandeur : traverser 20 cases de plaine hors royaume coûte 80 PA (≈ 13 h de régénération si 1 PA = 10 min).
 
-## 1.6 Expérience et niveaux 🟢
+## 1.6 Expérience et niveaux 🟡 (version jusqu'en 2015 ; voir [annexe des sources](annexe-sources.md), S1)
 
 Source : `fonction/base.inc.php` → `prochain_level()`
 

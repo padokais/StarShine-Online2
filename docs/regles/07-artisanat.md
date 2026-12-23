@@ -13,7 +13,7 @@ Toutes les compétences (mêlée, esquive, incantation, écoles de magie, forge,
 
 À chaque utilisation :
 - Chance de gagner 1 point = `apprentissage / (√valeur × difficulté)` (rapportée à un taux global du serveur).
-- **Apprentissage** : coefficient de la classe pour cette compétence, ×1,1 pour les humains, + buff « apprenti du vent ».
+- **Apprentissage** : 1 jusqu'en 2015, puis un **coefficient d'auto-équilibrage** à partir de 2016 (voir [annexe des sources](annexe-sources.md), S2). Ensuite ×1,1 pour les humains, et buff « apprenti du vent ».
 - **Difficulté** : propre à l'action (0,5 pour réparer ou identifier, `2 / √PA` pour l'alchimie, etc.).
 - **Plafond** : maximum fixé par la classe pour cette compétence.
 - La montée ralentit avec `√valeur` : passer de 100 à 101 est 2 fois plus dur que de 25 à 26. La courbe est continue (P4).

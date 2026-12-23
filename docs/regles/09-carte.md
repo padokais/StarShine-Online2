@@ -84,7 +84,7 @@ Sans graphiste, on ne peut pas dessiner une belle carte à la main à chaque par
 4. **Routes** : tracées entre les capitales.
 5. **Graine** : la carte est reproductible à partir d'un nombre, conservé pour chaque partie.
 
-**Graphismes** : la carte est faite de **tuiles** (une image par terrain, avec des transitions), pas d'une grande image peinte. On reprend les tuiles de l'époque, retrouvées dans l'historique git. Un graphiste pourra les remplacer plus tard, sans rien changer aux règles.
+**Graphismes** : la carte est faite de **tuiles** (une image par terrain, avec des transitions), pas d'une grande image peinte. On reprend les tuiles de l'époque, présentes dans le dépôt `StarshineOnline/Starshine-images` (dossiers `texture/`, `decor/`, `carte/`). Un graphiste pourra les remplacer plus tard, sans rien changer aux règles.
 
 **Taille** : par défaut celle de l'époque (environ 190 × 190), dimensionnée pour **toutes** les races, puisque les races non ouvertes restent des zones neutres (ch. 4).
 

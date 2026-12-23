@@ -97,7 +97,7 @@ Seules les armes de siège attaquent une capitale. La capitale a **30 000 HP**, 
 | S6 | Données corrompues : niveau de grade **259 200** (une durée collée à la place) pour les améliorations « supérieures » ; durée de 7 secondes au lieu de 7 jours pour « Production améliorée » | Ces améliorations étaient **impossibles à acheter**, et le buff de production disparaissait aussitôt | `sql/update_v09_batiments.sql` |
 | S7 | Compteur de bourgs jamais incrémenté à l'achat (`$row` inexistant) | Sans effet sur la limite (recomptée ailleurs), mais le compteur affiché était faux | `roi/boutique_militaire.php:63` |
 
-**Données manquantes** : la liste complète des constructions (forts, tours, armes de siège : HP, PP, PM, carac, portée, rechargement, coût) n'existe pas dans les fichiers SQL conservés. Seuls les extracteurs, les ruines de quête et le bélier d'entraînement y figurent. Il faudra **reconstituer ce catalogue** (souvenirs, forum, captures).
+**Données** : la liste complète des constructions n'existe pas dans les fichiers SQL du dépôt du jeu, mais elle a été **retrouvée dans le dump de 2013** (voir l'annexe en fin de chapitre).
 
 ## 5.8 Seuils à lisser (principe P4) 🟢
 
@@ -122,37 +122,55 @@ Seules les armes de siège attaquent une capitale. La capitale a **30 000 HP**, 
 
 ---
 
-## Annexe : catalogue des constructions (reconstitution partielle) 🟡
+## Annexe : catalogue des constructions 🟢 (dump de 2013)
 
-Fragments retrouvés dans les mises à jour SQL. L'identifiant ↔ nom est **déduit** de l'ordre des noms (`update_20131018.sql`) et des images (`update_bastien.sql`) ; ce qui est marqué « ? » est une hypothèse.
+Source : table `batiment` du dump du 2013-10-02 ([donnees/starshine-2013-10-02.sql.bz2](donnees/starshine-2013-10-02.sql.bz2)). Elle remplace la reconstitution partielle faite auparavant, dont plusieurs hypothèses étaient fausses (ids 10 à 16 et 21).
 
-| Id | Nom | Carac | HP | PP | PM | Temps min. | PV | Autres |
+| Id | Nom | Type | HP | PP | PM | Coût | Temps | PV |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Poste avancé ? | | 5 000 | | 300 | | | |
-| 2 | Fortin | 35 | 20 000 | 2 000 | | 1 j | 5 | |
-| 3 | Fort | 40 | 30 000 | 6 000 | | 2 j | 10 | |
-| 4 | Forteresse | 45 | 40 000 | 7 500 | | 4 j | 20 | |
-| 6 | Tour de guet | | 1 500 | 500 | 150 | | | vision |
-| 7 | Tour de garde | 15 | 3 000 | 1 000 | 300 | 1 j | | |
-| 8 | Tour de mages | 15 | 3 000 | 200 | 1 500 | 1 j | | +15 % toucher à distance, +25 % lancement de sort, +1 portée bâton |
-| 9 | Tour d'archers | | | | | 1 j | | +30 % toucher à distance, +15 % lancement de sort, +1 portée arc |
-| 10 | Bourgade ? | 25 | 4 000 | 500 | 200 | | 4 | 1 mine |
-| 11 | Bourg ? | 27 | 10 000 | 1 000 | 300 | | 8 | 2 mines |
-| 12 | Grand bourg ? | 30 | 20 000 | 1 500 | 400 | | 12 | 4 mines |
-| 14–16 | Murs sur la carte ? (palissade → grande muraille) | | | | | 1 j / 2 j / 4 j | | |
-| 17 | Bélier | 10 | 2 500 | 1 000 | 150 | 4 h | | **portée 1** |
-| 18 | Catapulte | 15 | | 1 000 | 500 | 6 h | | **portée 2** |
-| 19 | Trébuchet | 20 | | | 700 | | | **portée 4**, dégâts contre bâtiments : 1 000 |
-| 20 | Baliste | 10 | 2 000 | 1 000 | 140 | 4 h | | **anti-armes de siège** (dégâts forts contre les armes, faibles contre les bâtiments) |
-| 21 | Drapeau ? | | | 1 000 | 300 | | | |
-| 22 | Étendard ? | | | 1 500 | 1 200 | | | |
-| 23 | Grand étendard ? | | | 2 000 | 1 600 | | | |
-| 24–26 | Extracteur I à III | 15–17 | 5 000 / 7 500 / 9 000 | 2 000 / 3 000 / 4 000 | 1 000 / 1 500 / 2 000 | | | ×5 / ×10 / ×20 ressources |
+| 1 | Poste avancé | fort | 5 000 | 1 000 | 300 | 1 000 | 2 h | 1 |
+| 2 | Fortin | fort | 20 000 | 2 000 | 1 500 | 2 000 | 3 h | 2 (5) |
+| 3 | Fort | fort | 30 000 | 6 000 | 2 000 | 4 000 | 4 h | 4 (10) |
+| 4 | Forteresse | fort | 40 000 | 7 500 | 2 500 | 8 000 | 5 h | 8 (20) |
+| 5 | Drapeau | drapeau | 200 | 50 | 38 | 0 | 1 h | |
+| 21 | Grand drapeau | drapeau | 300 | 1 000 | 300 | 0 | 1 h | |
+| 22 | Étendard | drapeau | 400 | 1 500 | 1 200 | 0 | 1 h | |
+| 23 | Grand étendard | drapeau | 600 | 2 000 | 1 600 | 0 | 1 h | |
+| 51 | Petit drapeau | drapeau | 1 | 1 | 1 | 0 | 1 h | |
+| 6 | Tour de guet | tour | 1 500 | 500 | 150 | 250 | 1 h 30 | |
+| 7 | Tour de garde | tour | 3 000 | 1 000 | 300 | 500 | 2 h | |
+| 8 | Tour de mages | tour | 3 000 | 200 | 1 500 | 1 000 | 3 h | |
+| 9 | Tour d'archers | tour | 3 400 | 800 | 750 | 1 000 | 3 h | |
+| 10 | Bourgade | bourg | 4 000 | 500 | 200 | 100 | 1 h 23 | 2 (4) |
+| 11 | Petit bourg | bourg | 10 000 | 1 000 | 300 | 250 | 1 h 23 | 4 (8) |
+| 12 | Bourg | bourg | 20 000 | 1 500 | 400 | 350 | 1 h 23 | 8 (12) |
+| 13 | Palissade | mur | 1 800 | 400 | 125 | 100 | 1 h | |
+| 14 | Mur | mur | 3 000 | 700 | 250 | 200 | 1 h 23 | |
+| 15 | Muraille | mur | 4 500 | 1 000 | 375 | 400 | 2 h | |
+| 16 | Grande muraille | mur | 9 000 | 1 500 | 1 500 | 800 | 3 h | |
+| 17 | Bélier | arme de siège | 2 500 | 1 000 | 150 | 300 | 8 h | |
+| 18 | Catapulte | arme de siège | 3 000 | 1 000 | 500 | 500 | 12 h | |
+| 19 | Trébuchet | arme de siège | 4 000 | 400 | 700 | 1 000 | 24 h | |
+| 20 | Baliste | arme de siège | 2 000 | 1 000 | 100 | 300 | 8 h | |
+| 24–26 | Extracteur I, II, III | mine | 5 000 / 7 500 / 9 000 | 2 000 / 3 000 / 4 000 | 1 000 / 1 500 / 2 000 | 2 000 / 3 000 / 6 000 | | |
+| 27–50 | Ferme, mine, scierie, puits, carrière de sable, meule, puits à essence, péage (niveaux I à III) | mine | 5 000 / 7 500 / 9 000 | 2 000 / 3 000 / 4 000 | 1 000 / 1 500 / 2 000 | 2 000 à 4 000 (péage : non constructible) | | |
+| 52 | Bélier d'entraînement | arme de siège | 100 000 | 10 000 | 10 000 | | | |
 
-Manquent surtout : **coût, entretien, temps de construction, rechargement, portée, précision et dégâts** des armes de siège. Proposition : les compléter par une **progression géométrique** (×1,5 à ×2 d'un échelon à l'autre) calée sur les valeurs connues, puis ajuster avec le simulateur.
+« Temps » : temps de construction de base, multiplié ensuite par la distance à la capitale (5.2).
 
-Rôles confirmés par l'utilisateur (de mémoire) : bélier portée 1, catapulte portée 2, trébuchet portée 4, baliste pour détruire les armes de siège. Portée de la baliste à fixer (proposition : 3, pour couvrir catapultes et béliers sans dépasser le trébuchet).
+**Points de victoire** : le dump donne 2 / 4 / 8 pour les forts et les bourgs. La mise à jour `update_20130304.sql` les portait à **5 / 10 / 20** (forts) et **4 / 8 / 12** (bourgs), valeurs entre parenthèses. Le dump marque cette mise à jour comme appliquée, mais elle ne l'a sans doute jamais été en entier : sa première ligne a une erreur de syntaxe (un commentaire « `---` » sans espace), et l'insertion qui la suit (« Cri du débutant ») manque aussi dans le dump. Ce sont les valeurs voulues par l'équipe en 2013 : on retient **5 / 10 / 20 et 4 / 8 / 12**, cohérentes avec le ch. 10.
+
+**Armes de siège** (table `batiment_bonus` du dump) :
+
+| Arme | Dégâts contre bâtiments | Dégâts contre armes de siège | Rechargement | Portée | Précision | Rang pour la manier |
+|---|---|---|---|---|---|---|
+| Bélier | 200 | 200 | 4 h | 1 | 15 000 | 3 |
+| Catapulte | 400 | 400 | 4 h | 2 | 8 000 | 4 |
+| Trébuchet | 1 000 | 500 | 6 h | **3** | 5 000 | 5 |
+| Baliste | 30 | 500 | 2 h | **1** | 2 500 | 3 |
+
+**Écart avec les souvenirs** : l'utilisateur se souvenait d'un trébuchet de portée 4. Le dump donne 3, et une baliste de portée 1 (la proposition du livre était 3). Voir la question ouverte.
 
 ## Questions ouvertes
 
-Aucune. Les valeurs manquantes seront proposées avec le simulateur.
+1. Portées : on garde les valeurs du dump (trébuchet 3, baliste 1), ou tes souvenirs (trébuchet 4) et la proposition baliste 3 ?

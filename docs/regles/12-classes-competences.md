@@ -29,6 +29,13 @@ Catalogue complet des classes : [donnees/classes-2013.csv](donnees/classes-2013.
 | | Invocateur | Grand invocateur | Conjurateur |
 | | Dresseur de l'ombre | Arcaniste | Démoniste |
 
+**Valeurs de 2016** : le 28 février 2016 (`sql/update_20160228.sql`), après le dump, ont été modifiés :
+- les prérequis : dressage 75 → 80, incantation 135 → 150 ;
+- les plafonds des hybrides de rang 4 (Templier, Derviche, Prédateur) : écoles de magie 350, incantation 400 ;
+- le blocage : Guerrier 300, Derviche 400, Ombre 400.
+
+Le catalogue importé appliquera ces mises à jour (voir [annexe des sources](annexe-sources.md)).
+
 **Changer de classe** se fait à l'université d'une ville alliée. Il faut :
 - être de la **classe précédente** ;
 - avoir assez de **réputation** : 500 pour le rang 2, 3 000 pour le rang 3, 17 000 pour le rang 4 ;
