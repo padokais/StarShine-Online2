@@ -5,7 +5,7 @@ from .models import Batiment, Classe, ClasseDon, ClassePlafond, ClasseRequis, Mo
 
 @admin.register(Monstre)
 class MonstreAdmin(admin.ModelAdmin):
-    list_display = ("nom", "niveau", "type", "hp", "xp", "star", "dressage")
+    list_display = ("nom", "lib", "id", "niveau", "type", "hp", "xp", "star", "dressage")
     list_filter = ("type", "niveau")
     search_fields = ("nom", "lib")
 

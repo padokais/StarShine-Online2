@@ -43,3 +43,9 @@ class ImportationTests(TestCase):
 
     def test_textes_reparés(self):
         self.assertFalse(Batiment.objects.filter(nom__contains="Ã").exists())
+        self.assertFalse(Batiment.objects.filter(nom__contains="?").exists())
+        self.assertTrue(Batiment.objects.filter(nom="Puits à essence").exists())
+
+    def test_aucun_monstre_sans_nom(self):
+        self.assertFalse(Monstre.objects.filter(nom="").exists())
+        self.assertEqual(Monstre.objects.get(id=53).nom, "Ours polaire")

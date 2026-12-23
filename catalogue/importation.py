@@ -15,9 +15,14 @@ def lire(table, dossier=None):
     return json.loads(((dossier or DOSSIER) / f"{table}.json").read_text())
 
 
+def _nom_monstre(l):
+    # L'Ours polaire (id 53) a un nom vide à l'origine : on le déduit de son nom interne.
+    return l["nom"].strip() or l["lib"].replace("_", " ").capitalize()
+
+
 def _monstre(l):
     return dict(
-        lib=l["lib"], nom=l["nom"], type="bete" if l["type"] == "bête" else l["type"],
+        lib=l["lib"], nom=_nom_monstre(l), type="bete" if l["type"] == "bête" else l["type"],
         niveau=l["level"], hp=l["hp"], pp=l["pp"], pm=l["pm"], force=l["forcex"],
         dexterite=l["dexterite"], puissance=l["puissance"], volonte=l["volonte"],
         energie=l["energie"], melee=l["melee"], esquive=l["esquive"],

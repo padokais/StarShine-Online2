@@ -27,8 +27,11 @@ done | sort -n | awk '{print $2}' > "$TMP/ordre.txt"
 $Q -e "drop database if exists sso; create database sso character set utf8"
 bzcat "$RACINE/docs/regles/donnees/starshine-2013-10-02.sql.bz2" | $Q sso
 while read -r f; do
+  # Certains fichiers sont en latin1 : on les convertit en UTF-8.
   # « --- » n'est pas un commentaire valide pour MySQL : on le corrige.
-  sed 's/^---/-- -/' "$f" > "$TMP/maj.sql"
+  encodage=$(file -b --mime-encoding "$f")
+  case "$encodage" in utf-8|us-ascii) cat "$f" ;; *) iconv -f "$encodage" -t utf-8 "$f" ;; esac \
+    | sed 's/^---/-- -/' > "$TMP/maj.sql"
   echo "== $f"
   $Q --force sso < "$TMP/maj.sql" 2>&1 | grep ERROR || true
 done < "$TMP/ordre.txt"

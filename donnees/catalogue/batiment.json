@@ -30,7 +30,7 @@
  {
   "id": 2,
   "nom": "Fortin",
-  "description": "D?fense :\n+16% esquive, +10% PP\nAutres :\nRez ? 5% HP/MP",
+  "description": "Défense :\n+16% esquive, +10% PP\nAutres :\nRez à 5% HP/MP",
   "type": "fort",
   "cout": 2000,
   "entretien": 50,
@@ -58,7 +58,7 @@
  {
   "id": 3,
   "nom": "Fort",
-  "description": "D?fense :\n+24% esquive, +15% PP, +5% PM\nAutres :\nRez ? 10% HP/MP",
+  "description": "Défense :\n+24% esquive, +15% PP, +5% PM\nAutres :\nRez à 10% HP/MP",
   "type": "fort",
   "cout": 4000,
   "entretien": 133,
@@ -86,7 +86,7 @@
  {
   "id": 4,
   "nom": "Forteresse",
-  "description": "D?fense :\n+32% esquive, +20% PP, +10% PM\nAutres :\nRez ? 15% HP/MP",
+  "description": "Défense :\n+32% esquive, +20% PP, +10% PM\nAutres :\nRez à 15% HP/MP",
   "type": "fort",
   "cout": 8000,
   "entretien": 400,
@@ -114,7 +114,7 @@
  {
   "id": 5,
   "nom": "Drapeau",
-  "description": "Permet de prendre le contrôle d'une case",
+  "description": "Permet de prendre le contrôle d'une case.",
   "type": "drapeau",
   "cout": 0,
   "entretien": 0,
@@ -142,7 +142,7 @@
  {
   "id": 6,
   "nom": "Tour de guet",
-  "description": "Attaque :\n+10% toucher ? distance, +5% lancement sort",
+  "description": "Attaque :\n+10% toucher à distance, +5% lancement sort",
   "type": "tour",
   "cout": 250,
   "entretien": 3,
@@ -170,7 +170,7 @@
  {
   "id": 7,
   "nom": "Tour de garde",
-  "description": "Attaque :\n+20% toucher ? distance, +10% lancement sort",
+  "description": "Attaque :\n+20% toucher à distance, +10% lancement sort",
   "type": "tour",
   "cout": 500,
   "entretien": 5,
@@ -198,7 +198,7 @@
  {
   "id": 8,
   "nom": "Tour de mages",
-  "description": "Attaque :\n+15% toucher ? distance, +25% lancement sort, +1 ? la distance d'attaque avec un b?ton ou une baguette.",
+  "description": "Attaque :\n+15% toucher à distance, +25% lancement sort, +1 à la distance d'attaque avec un bâton ou une baguette.",
   "type": "tour",
   "cout": 1000,
   "entretien": 10,
@@ -226,7 +226,7 @@
  {
   "id": 9,
   "nom": "Tour d'archers",
-  "description": "Attaque :\n+30% toucher ? distance, +15% lancement sort, +1 ? la distance d'attaque avec un arc.",
+  "description": "Attaque :\n+30% toucher à distance, +15% lancement sort, +1 à la distance d'attaque avec un arc.",
   "type": "tour",
   "cout": 1000,
   "entretien": 10,
@@ -338,7 +338,7 @@
  {
   "id": 13,
   "nom": "Palissade",
-  "description": "Multiplie les PA pour se d?placer par 4.\n+3% d'esquive.",
+  "description": "Multiplie les PA pour se déplacer par 4.\n+3% d'esquive.",
   "type": "mur",
   "cout": 100,
   "entretien": 4,
@@ -366,7 +366,7 @@
  {
   "id": 14,
   "nom": "Mur",
-  "description": "Multiplie les PA pour se d?placer par 5.\n+5% d'esquive.\n+2% de PP.",
+  "description": "Multiplie les PA pour se déplacer par 5.\n+5% d'esquive.\n+2% de PP.",
   "type": "mur",
   "cout": 200,
   "entretien": 8,
@@ -394,7 +394,7 @@
  {
   "id": 15,
   "nom": "Muraille",
-  "description": "Multiplie les PA pour se d?placer par 6.\n+8% d'esquive.\n+5% de PP.",
+  "description": "Multiplie les PA pour se déplacer par 6.\n+8% d'esquive.\n+5% de PP.",
   "type": "mur",
   "cout": 400,
   "entretien": 16,
@@ -422,7 +422,7 @@
  {
   "id": 16,
   "nom": "Grande Muraille",
-  "description": "Multiplie les PA pour se d?placer par 7.\n+16% d'esquive.\n+10% de PP\n+5% de PM",
+  "description": "Multiplie les PA pour se déplacer par 7.\n+16% d'esquive.\n+10% de PP\n+5% de PM",
   "type": "mur",
   "cout": 800,
   "entretien": 32,
@@ -478,7 +478,7 @@
  {
   "id": 18,
   "nom": "Catapulte",
-  "description": "Arme de siège",
+  "description": "Arme de siège.",
   "type": "arme_de_siege",
   "cout": 500,
   "entretien": 25,
@@ -506,7 +506,7 @@
  {
   "id": 19,
   "nom": "Trébuchet",
-  "description": "Arme de siège",
+  "description": "Arme de siège.",
   "type": "arme_de_siege",
   "cout": 1000,
   "entretien": 50,
@@ -534,7 +534,7 @@
  {
   "id": 20,
   "nom": "Baliste",
-  "description": "Arme de siège",
+  "description": "Arme de siège.",
   "type": "arme_de_siege",
   "cout": 300,
   "entretien": 15,
@@ -562,7 +562,7 @@
  {
   "id": 21,
   "nom": "Grand Drapeau",
-  "description": "Permet de prendre le contr?le d'une case.",
+  "description": "Permet de prendre le contrôle d'une case.",
   "type": "drapeau",
   "cout": 0,
   "entretien": 0,
@@ -590,7 +590,7 @@
  {
   "id": 22,
   "nom": "Etendard",
-  "description": "Permet de prendre le contr?le d'une case.",
+  "description": "Permet de prendre le contrôle d'une case.",
   "type": "drapeau",
   "cout": 0,
   "entretien": 0,
@@ -618,7 +618,7 @@
  {
   "id": 23,
   "nom": "Grand Etendard",
-  "description": "Permet de prendre le contr?le d'une case.",
+  "description": "Permet de prendre le contrôle d'une case.",
   "type": "drapeau",
   "cout": 0,
   "entretien": 0,
@@ -925,7 +925,7 @@
  },
  {
   "id": 34,
-  "nom": "Puits ? essence",
+  "nom": "Puits à essence",
   "description": "Augmente la production d essence magique de 20 * les ressources de base de la case.",
   "type": "mine",
   "cout": 2000,
@@ -1149,7 +1149,7 @@
  },
  {
   "id": 42,
-  "nom": "Puits ? essence II",
+  "nom": "Puits à essence II",
   "description": "Augmente la production d essence magique de 40 * les ressources de base de la case.",
   "type": "mine",
   "cout": 2000,
@@ -1177,7 +1177,7 @@
  },
  {
   "id": 43,
-  "nom": "Puits ? essence III",
+  "nom": "Puits à essence III",
   "description": "Augmente la production d essence magique de 80 * les ressources de base de la case.",
   "type": "mine",
   "cout": 4000,
@@ -1402,7 +1402,7 @@
  {
   "id": 51,
   "nom": "Petit Drapeau",
-  "description": "Permet de prendre le contrôle d'une case",
+  "description": "Permet de prendre le contrôle d'une case.",
   "type": "drapeau",
   "cout": 0,
   "entretien": 0,
@@ -1429,8 +1429,8 @@
  },
  {
   "id": 52,
-  "nom": "Bélier d'entrainement",
-  "description": "Arme de siège pour s'entrainer.",
+  "nom": "Bélier d'entraînement",
+  "description": "Arme de siège pour s'entraîner.",
   "type": "arme_de_siege",
   "cout": 0,
   "entretien": 0,
