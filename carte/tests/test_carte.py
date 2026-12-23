@@ -124,7 +124,8 @@ class JeuTests(TestCase):
         self.client.force_login(self.compte)
         r = self.client.get(reverse("carte:jeu"), REMOTE_ADDR="10.0.0.9")
         self.assertContains(r, "<svg")
-        self.assertContains(r, "capitale Nain")
+        self.assertContains(r, "Capitale Nain")
+        self.assertContains(r, 'class="rosace"')
         indice, _ = self._voisine()
         r = self.client.post(reverse("carte:aller", args=[indice]), HTTP_HX_REQUEST="true", REMOTE_ADDR="10.0.0.9")
         self.assertContains(r, 'id="jeu"')
@@ -132,9 +133,29 @@ class JeuTests(TestCase):
         # Les nombres du dessin ne doivent jamais être écrits à la française (virgule).
         self.assertNotRegex(r.content.decode(), r'(width|height|cx|cy|x|y)="-?\d+,\d')
 
+    def test_routes_sans_triangle(self):
+        # Le tracé d'une route ne relie jamais trois cases deux à deux (pas de triangle).
+        liens = {c.indice: set(c.routes) for c in self.partie.cases.exclude(routes=[])}
+        for a, voisines in liens.items():
+            for b in voisines:
+                self.assertIn(a, liens[b])
+                self.assertFalse(voisines & liens[b] - {a, b}, f"triangle autour de {a}, {b}")
+
+    def test_capitale_sur_sept_cases(self):
+        self.assertEqual(self.partie.cases.filter(ville="nain").count(), 7)
+
+    def test_rosace(self):
+        from carte.services import rosace, _projection
+        g = globe(60)
+        centre = self.perso.case.indice
+        directions = rosace(g, centre, _projection(g, centre, 1000))
+        self.assertEqual(sorted(directions.values()), sorted(g.voisins[centre]))
+        self.assertEqual(len(directions), 6)
+
     def test_minicarte(self):
         self.client.force_login(self.compte)
-        for parametres in ("", "&monde=1"):
-            r = self.client.get(reverse("carte:minicarte") + "?c=1" + parametres, REMOTE_ADDR="10.0.0.9")
+        for url in (reverse("carte:minicarte") + "?c=1", reverse("carte:minicarte") + "?c=1&monde=1",
+                    reverse("carte:planisphere")):
+            r = self.client.get(url, REMOTE_ADDR="10.0.0.9")
             self.assertEqual(r["Content-Type"], "image/png")
             self.assertTrue(r.content.startswith(b"\x89PNG"))

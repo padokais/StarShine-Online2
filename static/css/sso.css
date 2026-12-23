@@ -28,37 +28,45 @@ dl.stats div { background: var(--fond); border-radius: .4rem; padding: .5rem; }
 dl.stats dt { font-size: .8rem; opacity: .75; } dl.stats dd { margin: 0; font-weight: 700; }
 
 /* Carte (ch. 9) */
-main:has(#jeu) { max-width: 72rem; }
+main:has(#jeu) { max-width: 76rem; }
 .barre-perso { display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: baseline; margin-bottom: .5rem; }
 .barre-perso .pa { margin-left: auto; font-weight: 700; color: var(--accent); }
 .vues { display: grid; gap: 1rem; grid-template-columns: 1fr; }
-@media (min-width: 52rem) { .vues { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; } }
-svg.globe { width: 100%; height: auto; max-height: 75vh; display: block; touch-action: manipulation; background: #1d1813; border-radius: .4rem; }
-.case .bord { fill: none; stroke: rgba(0,0,0,.35); stroke-width: .35; }
-.case text { text-anchor: middle; dominant-baseline: central; fill: #fff; font-weight: 800; pointer-events: none;
-             paint-order: stroke; stroke: rgba(0,0,0,.75); stroke-width: .6; }
-.route { stroke: #6e665c; stroke-linecap: round; }
-.route-paves { stroke: #a39888; stroke-linecap: round; stroke-dasharray: .9 .7; opacity: .8; transform: scale(1); }
-.voisine { cursor: pointer; }
-.voisine .bord { stroke: #fff; stroke-width: .8; }
-.voisine:hover .bord, .voisine:focus .bord { stroke: #ffd36b; stroke-width: 1.2; }
-.voisine:focus { outline: none; }
-.trop-cher { cursor: not-allowed; }
-.trop-cher > polygon:first-of-type { filter: grayscale(.8) brightness(.7); }
-.ici .bord { stroke: #ffb347; stroke-width: 1.3; }
-circle.moi { fill: #c8461c; stroke: #fff; stroke-width: .6; }
-@media (max-width: 40rem) {
-  main:has(#jeu) { padding: .5rem; }
-  #jeu.carte { padding: .5rem; }
-}
-circle.autre { fill: #2c6fbb; stroke: #fff; stroke-width: .4; }
+@media (min-width: 52rem) { .vues { grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr); align-items: start; } }
+svg.globe { width: 100%; height: auto; max-height: 75vh; display: block; background: #1d1813; border-radius: .4rem; }
+.sol polygon { stroke-width: .5; }
+.routes line { stroke: #6b6155; stroke-linecap: round; }
+.routes-paves line { stroke: #b9ab94; stroke-linecap: round; stroke-dasharray: 1.1 .7; }
+circle.moi { fill: #c8461c; stroke: #fff; stroke-width: .7; }
+circle.autre { fill: #2c6fbb; stroke: #fff; stroke-width: .5; }
+.lieu { margin: .5rem 0 0; font-weight: 600; }
+.cote { display: grid; gap: 1rem; }
+
+/* Rosace des déplacements */
+.rosace { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; align-items: stretch; }
+.rosace .centre { grid-column: 2; grid-row: 2; display: grid; place-items: center; font-size: 1.6rem; color: var(--accent); }
+.rosace .dir-no { grid-area: 1 / 1; } .rosace .dir-n { grid-area: 1 / 2; } .rosace .dir-ne { grid-area: 1 / 3; }
+.rosace .dir-so { grid-area: 3 / 1; } .rosace .dir-s { grid-area: 3 / 2; } .rosace .dir-se { grid-area: 3 / 3; }
+.rosace .dir { margin: 0; padding: .45rem .3rem; min-height: 4rem; display: grid; justify-items: center; gap: .1rem;
+               font-size: .8rem; line-height: 1.15; text-align: center; }
+.rosace .dir:disabled { background: var(--bord); color: var(--texte); opacity: .55; cursor: not-allowed; }
+.rosace .sens { font-weight: 800; font-size: 1rem; }
+.rosace .fleche::before { content: "↑"; display: inline-block; font-size: 1.1rem; font-weight: 800; line-height: 1; }
+.dir-no .fleche::before { transform: rotate(-60deg); } .dir-ne .fleche::before { transform: rotate(60deg); }
+.dir-so .fleche::before { transform: rotate(-120deg); } .dir-se .fleche::before { transform: rotate(120deg); }
+.dir-s .fleche::before { transform: rotate(180deg); }
+
 .minicarte { margin: 0; }
-.minicarte img { width: 100%; height: auto; display: block; border-radius: .4rem; image-rendering: auto; }
-.monde summary { cursor: pointer; margin-top: .5rem; font-weight: 600; color: var(--accent); }
-.monde img { width: 100%; height: auto; margin-top: .5rem; border-radius: 50%; }
+.minicarte img { width: 100%; height: auto; display: block; border-radius: .4rem; }
 .minicarte figcaption { font-size: .85rem; opacity: .8; margin-top: .25rem; }
 .minicarte .carre, .minicarte .rond { display: inline-block; width: .7em; height: .7em; vertical-align: middle; }
 .minicarte .carre { background: #fadc5a; border: 1px solid #281e0a; }
 .minicarte .rond { background: #c83c14; border-radius: 50%; border: 1px solid #fff; }
+.monde summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.monde canvas { width: 100%; height: auto; margin-top: .5rem; touch-action: none; cursor: grab; }
+.monde canvas:active { cursor: grabbing; }
 .message.erreur { border-left-color: #c0392b; }
-.lieu { margin: .5rem 0 0; font-weight: 600; }
+@media (max-width: 40rem) {
+  main:has(#jeu) { padding: .5rem; }
+  #jeu.carte { padding: .5rem; }
+}

@@ -51,3 +51,13 @@ def minicarte(request):
     # Le paramètre ?c= change à chaque déplacement : l'image peut rester en cache.
     reponse["Cache-Control"] = "private, max-age=3600"
     return reponse
+
+
+@login_required
+def planisphere(request):
+    perso = _personnage(request)
+    if perso is None or perso.case is None or not perso.case.partie.image_monde:
+        raise Http404
+    reponse = HttpResponse(bytes(perso.case.partie.image_monde), content_type="image/png")
+    reponse["Cache-Control"] = "private, max-age=86400"
+    return reponse

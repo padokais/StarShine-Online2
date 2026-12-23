@@ -6,6 +6,7 @@
   <title>{% block titre %}StarShine Online 2{% endblock %}</title>
   <link rel="stylesheet" href="{% static 'css/sso.css' %}">
   <script src="https://unpkg.com/htmx.org@2.0.4" defer></script>
+  <script src="{% static 'js/monde.js' %}" defer></script>
 </head>
 <body hx-headers='{"X-CSRFToken": "{{ csrf_token }}"}'>
   <header class="bandeau">

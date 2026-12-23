@@ -11,6 +11,7 @@ class Partie(models.Model):
     races = models.JSONField(help_text="Races ouvertes")
     capitales = models.JSONField(help_text="Case de la capitale de chaque race")
     active = models.BooleanField(default=True)
+    image_monde = models.BinaryField(null=True, blank=True, help_text="Planisphère du globe (PNG)")
     creee_le = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
@@ -25,6 +26,9 @@ class Case(models.Model):
     partie = models.ForeignKey(Partie, on_delete=models.CASCADE, related_name="cases")
     indice = models.PositiveIntegerField()
     terrain = models.CharField(max_length=20, choices=CHOIX_TERRAINS)
+    sous_terrain = models.CharField(max_length=20, blank=True, help_text="Terrain sous une route ou une ville")
+    routes = models.JSONField(default=list, blank=True, help_text="Cases voisines reliées par la route")
+    ville = models.CharField(max_length=20, blank=True, help_text="Race de la capitale qui occupe la case")
 
     class Meta:
         constraints = [models.UniqueConstraint(fields=["partie", "indice"], name="case_unique")]

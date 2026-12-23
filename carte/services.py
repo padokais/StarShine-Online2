@@ -30,9 +30,13 @@ def nouvelle_partie(graine=None, races=None, n=60) -> Partie:
     Partie.objects.all().delete()
     partie = Partie.objects.create(graine=carte.graine, n=n, races=races, capitales=carte.capitales)
     Case.objects.bulk_create(
-        (Case(partie=partie, indice=i, terrain=t) for i, t in enumerate(carte.terrains)),
+        (Case(partie=partie, indice=i, terrain=t, sous_terrain=carte.sous_terrains.get(i, ""),
+              routes=sorted(carte.routes.get(i, ())), ville=carte.villes.get(i, ""))
+         for i, t in enumerate(carte.terrains)),
         batch_size=2000,
     )
+    partie.image_monde = planisphere_png(globe(n), carte)
+    partie.save(update_fields=["image_monde"])
     return partie
 
 
@@ -92,6 +96,33 @@ def _projection(g, centre, echelle):
     return plan
 
 
+DIRECTIONS = [  # (code, nom, angle en degrés depuis l'est, sens trigonométrique)
+    ("no", "Nord-ouest", 150), ("n", "Nord", 90), ("ne", "Nord-est", 30),
+    ("so", "Sud-ouest", -150), ("s", "Sud", -90), ("se", "Sud-est", -30),
+]
+
+
+def _ecart_angle(a, b):
+    return abs((a - b + 180) % 360 - 180)
+
+
+def rosace(g, case, plan):
+    """Associe chaque case voisine à une direction de la rosace (la plus proche, sans doublon)."""
+    import itertools
+
+    cx, cy = plan(g.positions[case])
+    angles = {}
+    for v in g.voisins[case]:
+        x, y = plan(g.positions[v])
+        angles[v] = math.degrees(math.atan2(cy - y, x - cx))  # y du dessin vers le bas
+    voisins = list(angles)
+    meilleur = min(
+        itertools.permutations(range(len(DIRECTIONS)), len(voisins)),
+        key=lambda perm: sum(_ecart_angle(angles[v], DIRECTIONS[d][2]) for v, d in zip(voisins, perm)),
+    )
+    return {DIRECTIONS[d][0]: v for v, d in zip(voisins, meilleur)}
+
+
 def vue_locale(personnage, rayon=RAYON_VUE, echelle=1000):
     """Cases autour du personnage, projetées sur un plan pour le dessin (coordonnées cachées)."""
     from comptes.models import Personnage
@@ -100,61 +131,74 @@ def vue_locale(personnage, rayon=RAYON_VUE, echelle=1000):
     partie = case.partie
     g = globe(partie.n)
     proches = g.distances(case.indice, limite=rayon)
-    terrains = dict(partie.cases.filter(indice__in=proches).values_list("indice", "terrain"))
+    infos = {i: (t, s, r, v) for i, t, s, r, v in partie.cases.filter(indice__in=proches)
+             .values_list("indice", "terrain", "sous_terrain", "routes", "ville")}
     occupants = {}
     for nom, indice in (Personnage.objects.filter(case__partie=partie, case__indice__in=proches)
                         .exclude(pk=personnage.pk).values_list("nom", "case__indice")):
         occupants.setdefault(indice, []).append(nom)
-    capitales = {c: r for r, c in partie.capitales.items()}
     plan = _projection(g, case.indice, echelle)
-    voisins = set(g.voisins[case.indice])
     centre = plan(g.positions[case.indice])
     pas = math.dist(centre, plan(g.positions[g.voisins[case.indice][0]]))
+    points = {i: plan(g.positions[i]) for i in proches}
 
-    def relie_route(i):
-        return terrains.get(i) == "route" or i in capitales
+    cases, routes, villes = [], [], {}
+    for indice in proches:
+        terrain, sous, liens, ville = infos[indice]
+        polygone = " ".join(f"{x},{y}" for x, y in map(plan, contour(g, indice)))
+        cases.append({"texture": sous or terrain, "points": polygone})
+        if ville:
+            villes.setdefault(ville, []).append(polygone)
+        cx, cy = points[indice]
+        for v in liens:
+            if v in points and indice < v:
+                routes.append((cx, cy, *points[v]))
+    autres = [{"x": points[i][0], "y": round(points[i][1] + 0.25 * pas, 2), "noms": ", ".join(n)}
+              for i, n in occupants.items()]
 
-    cases = []
-    for indice, distance in sorted(proches.items(), key=lambda x: x[1], reverse=True):
-        terrain = terrains[indice]
-        cx, cy = plan(g.positions[indice])
-        cout = cout_deplacement(terrain, personnage.race) if indice in voisins else None
-        race_capitale = capitales.get(indice)
-        troncons = []
-        if relie_route(indice):
-            for v in g.voisins[indice]:
-                if v in terrains and relie_route(v):
-                    vx, vy = plan(g.positions[v])
-                    troncons.append((round((cx + vx) / 2, 2), round((cy + vy) / 2, 2)))
-        cases.append({
-            "indice": indice,
-            "terrain": terrain,
-            "texture": "plaine" if terrain == "route" else terrain,
-            "nom_terrain": TERRAINS[terrain][0],
-            "points": " ".join(f"{x},{y}" for x, y in map(plan, contour(g, indice))),
-            "cx": cx, "cy": cy,
-            "ici": indice == case.indice,
-            "voisine": indice in voisins,
-            "cout": cout,
-            "accessible": cout is not None and cout <= personnage.pa,
-            "occupants": occupants.get(indice, []),
-            "capitale": RACES[race_capitale].nom if race_capitale else None,
-            "race_capitale": race_capitale,
-            "troncons": troncons,
-            # Image 3 × 2 de la capitale, centrée et découpée à la forme de la case.
-            "cap_x": round(cx - 0.75 * pas, 2), "cap_y": round(cy - 0.5 * pas, 2),
-            "cap_l": round(1.5 * pas, 2), "cap_h": round(pas, 2),
-            # Les marqueurs de personnage sont en bas de la case, pour laisser voir le terrain.
-            "marque_y": round(cy + 0.25 * pas, 2),
+    capitales = []
+    for race, polygones in villes.items():
+        x, y = points.get(partie.capitales[race], (None, None))
+        if x is None:  # centre hors de vue : on centre l'image sur les cases visibles
+            xs = [float(p.split(",")[0]) for poly in polygones for p in poly.split()]
+            ys = [float(p.split(",")[1]) for poly in polygones for p in poly.split()]
+            x, y = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+        capitales.append({
+            "race": race, "nom": RACES[race].nom, "polygones": polygones,
+            "x": round(x - 1.65 * pas, 2), "y": round(y - 1.1 * pas, 2),
+            "l": round(3.3 * pas, 2), "h": round(2.2 * pas, 2),
         })
+
+    directions = []
+    cibles = rosace(g, case.indice, plan)
+    terrains_voisins = dict(partie.cases.filter(indice__in=cibles.values()).values_list("indice", "terrain"))
+    for code, nom, _ in DIRECTIONS:
+        v = cibles.get(code)
+        terrain = terrains_voisins.get(v)
+        cout = cout_deplacement(terrain, personnage.race) if terrain else None
+        directions.append({
+            "code": code, "nom": nom, "indice": v, "cout": cout,
+            "terrain": TERRAINS[terrain][0] if terrain else None,
+            "possible": cout is not None and cout <= personnage.pa,
+        })
+
     xs = [float(v.split(",")[0]) for c in cases for v in c["points"].split()]
     ys = [float(v.split(",")[1]) for c in cases for v in c["points"].split()]
     marge = 1
     boite = f"{min(xs) - marge} {min(ys) - marge} {max(xs) - min(xs) + 2 * marge} {max(ys) - min(ys) + 2 * marge}"
+    terrain_ici, sous_ici, _, ville_ici = infos[case.indice]
+    lat, lon = position_sur_globe(g, case.indice)
     return {
-        "cases": cases, "boite": boite, "case": case, "pas": round(pas, 2),
-        "taille_texte": round(pas * 0.42, 2), "rayon_marque": round(pas * 0.15, 2), "largeur_route": round(pas * 0.3, 2),
+        "cases": cases, "routes": routes, "capitales": capitales, "autres": autres,
+        "directions": directions, "boite": boite, "case": case, "pas": round(pas, 2),
+        "moi": {"x": centre[0], "y": round(centre[1] + 0.25 * pas, 2)},
+        "rayon_marque": round(pas * 0.17, 2), "largeur_route": round(pas * 0.3, 2), "largeur_paves": round(pas * 0.2, 2),
         "terrains_textures": [t for t in TERRAINS if t != "route"],
+        "lieu": (f"Capitale {RACES[ville_ici].nom}" if ville_ici
+                 else TERRAINS[sous_ici][0] + " (route)" if sous_ici else TERRAINS[terrain_ici][0]),
+        "monde": {"lat": lat, "lon": lon, "capitales": [
+            {"nom": RACES[r].nom, "lat": la, "lon": lo}
+            for r, c in partie.capitales.items() for la, lo in [position_sur_globe(g, c)]]},
     }
 
 
@@ -203,3 +247,54 @@ def minicarte_png(personnage, rayon=RAYON_MINICARTE, taille=360):
     tampon = io.BytesIO()
     image.save(tampon, "PNG", optimize=True)
     return tampon.getvalue()
+
+
+COULEUR_VILLE = (250, 220, 90)
+
+
+def planisphere_png(g, carte, largeur=720):
+    """Planisphère (projection équirectangulaire) du globe, pour la vue du monde qui tourne.
+
+    Chaque pixel prend la couleur de la case la plus proche, trouvée en marchant de
+    voisine en voisine depuis la case du pixel précédent (les pixels voisins tombent
+    presque toujours sur la même case ou une case voisine).
+    """
+    import io
+
+    from PIL import Image
+
+    hauteur = largeur // 2
+    pos = g.positions
+    couleurs = []
+    for c, terrain in enumerate(carte.terrains):
+        if c in carte.villes:
+            couleurs.append(COULEUR_VILLE)
+        else:
+            couleurs.append(COULEURS_MINICARTE[terrain])
+    pixels = []
+    case = 0
+    for j in range(hauteur):
+        lat = math.pi / 2 - (j + 0.5) * math.pi / hauteur
+        cl, sl = math.cos(lat), math.sin(lat)
+        for i in range(largeur):
+            lon = (i + 0.5) * 2 * math.pi / largeur - math.pi
+            p = (cl * math.cos(lon), cl * math.sin(lon), sl)
+            meilleur = produit(pos[case], p)
+            while True:
+                suivant = max(g.voisins[case], key=lambda v: produit(pos[v], p))
+                valeur = produit(pos[suivant], p)
+                if valeur <= meilleur:
+                    break
+                case, meilleur = suivant, valeur
+            pixels.append(couleurs[case])
+    image = Image.new("RGB", (largeur, hauteur))
+    image.putdata(pixels)
+    tampon = io.BytesIO()
+    image.save(tampon, "PNG", optimize=True)
+    return tampon.getvalue()
+
+
+def position_sur_globe(g, case):
+    """Latitude et longitude (en degrés) d'une case, pour orienter la vue du monde."""
+    x, y, z = g.positions[case]
+    return round(math.degrees(math.asin(z)), 3), round(math.degrees(math.atan2(y, x)), 3)

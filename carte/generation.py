@@ -45,6 +45,9 @@ class Carte:
     capitales: dict[str, int]
     essais: int = 1
     equilibre: dict[str, int] = field(default_factory=dict)
+    sous_terrains: dict[int, str] = field(default_factory=dict)  # terrain sous une route ou une ville
+    routes: dict[int, set[int]] = field(default_factory=dict)  # tracé : case → cases voisines reliées
+    villes: dict[int, str] = field(default_factory=dict)  # case → race, pour les 7 cases de chaque capitale
 
 
 def _champ(rng: random.Random, frequence: float, octaves: int):
@@ -183,7 +186,21 @@ def _terrain_favori_proche(globe, terrains, capitales):
                 manque -= 1
 
 
-def _routes(globe, terrains, capitales):
+def _villes(globe, terrains, capitales):
+    """Une capitale occupe sa case et les 6 autour : les rues s'y parcourent comme une route."""
+    villes, sous = {}, {}
+    for race, centre in capitales.items():
+        for c in [centre, *globe.voisins[centre]]:
+            villes[c] = race
+            sous[c] = terrains[c]
+            terrains[c] = ROUTE
+    return villes, sous
+
+
+def _routes(globe, terrains, capitales, sous):
+    """Chemins les moins coûteux entre capitales. Renvoie le tracé (case → voisines reliées) ;
+    les routes existantes coûtent moins cher, donc les chemins se rejoignent."""
+    trace: dict[int, set[int]] = {}
     villes = list(capitales.values())
     for i, a in enumerate(villes):
         for b in villes[i + 1:]:
@@ -202,10 +219,18 @@ def _routes(globe, terrains, capitales):
                     if nd < cout.get(v, math.inf):
                         cout[v], precedent[v] = nd, c
                         heapq.heappush(file, (nd, v))
-            c = precedent.get(b) if b in precedent else None
-            while c is not None and c != a:
-                terrains[c] = ROUTE
-                c = precedent[c]
+            if b not in precedent:
+                continue
+            c = b
+            while precedent[c] is not None:
+                p = precedent[c]
+                trace.setdefault(c, set()).add(p)
+                trace.setdefault(p, set()).add(c)
+                if terrains[p] != ROUTE:
+                    sous[p] = terrains[p]
+                    terrains[p] = ROUTE
+                c = p
+    return trace
 
 
 def _utiles_autour(globe, terrains, case):
@@ -241,8 +266,9 @@ def generer(globe: Globe, races: list[str], graine: int) -> Carte:
                 break
         terrains, capitales, utiles = meilleure
         if _ecart(utiles) <= ECART_EQUILIBRE:
-            _routes(globe, terrains, capitales)
+            villes, sous = _villes(globe, terrains, capitales)
+            routes = _routes(globe, terrains, capitales, sous)
             # Une route peut avoir remplacé une case du terrain favori : on complète.
             _terrain_favori_proche(globe, terrains, capitales)
-            return Carte(graine + essai, terrains, capitales, essai + 1, utiles)
+            return Carte(graine + essai, terrains, capitales, essai + 1, utiles, sous, routes, villes)
     raise RuntimeError(f"Aucune carte équilibrée en {ESSAIS_MAX} essais depuis la graine {graine}")
