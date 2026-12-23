@@ -141,12 +141,13 @@ Décisions prises en voyant la première version :
   Les terres forment un seul grand continent.
 - **Les donjons sont sur une carte à part**, comme à l'époque : on y entre par une case d'entrée du monde (ch. 11). Les sections 9.4 (îles) et 11.7 B sont modifiées en conséquence.
 - **Champ de vision** : un **cercle** d'environ 13 cases de diamètre autour du personnage.
-- **Mini-carte** : la région (rayon 30) avec le champ de vision, les capitales et le personnage, sans aucune coordonnée. « Voir le monde » montre tout l'hémisphère visible.
+- **Le monde** : un globe centré sur le personnage, avec son champ de vision. On le fait tourner en le faisant glisser et on zoome (molette, pincement, boutons) pour passer de la région au monde entier. Il remplace la mini-carte, jugée inutile.
 - **Se déplacer : une rosace** de 6 directions (N, NE, SE, S, SO, NO), qui indique le terrain et le coût de chaque direction. La carte est dessinée **sans damier** : un paysage continu.
 - **Capitale sur 14 cases**, en rangées de 2, 3, 4, 3 et 2 (proposition de l'utilisateur). On y circule comme sur une route (2 PA).
 - **Au moins deux routes d'accès** par capitale ; toutes les capitales sont reliées entre elles.
 - **Routes** : le générateur enregistre leur tracé ; le terrain d'origine reste sous la route et en donne le fond.
-- **Vue du monde** : un globe qu'on fait tourner à la souris ou au doigt. Chaque race a sa couleur, sur le globe et sur la mini-carte.
+- Chaque race a sa couleur sur le globe.
+- **Orientation** : les hexagones du globe ne sont jamais tout à fait alignés sur le nord. La vue (et le globe centré sur le personnage) tourne d'au plus 30° pour que les 6 cases voisines tombent exactement sur les directions de la rosace.
 - **Graphismes** : les tuiles d'origine (dépôt `Starshine-images`) remplissent les hexagones. Les routes sont dessinées comme des chemins qui relient les cases voisines, dans les 6 directions. Les capitales reprennent l'image 3 × 2 de l'époque, recomposée et découpée à la forme de la case. Les transitions entre terrains (jointures) viendront plus tard.
 
 ## Questions ouvertes

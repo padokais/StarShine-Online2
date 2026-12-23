@@ -59,15 +59,16 @@ circle.autre { fill: #2c6fbb; stroke: #fff; stroke-width: .5; }
 .dir-so .fleche::before { transform: rotate(-120deg); } .dir-se .fleche::before { transform: rotate(120deg); }
 .dir-s .fleche::before { transform: rotate(180deg); }
 
-.minicarte { margin: 0; }
-.minicarte img { width: 100%; height: auto; display: block; border-radius: .4rem; }
-.minicarte figcaption { font-size: .85rem; opacity: .8; margin-top: .25rem; }
-.minicarte .carre, .minicarte .rond { display: inline-block; width: .7em; height: .7em; vertical-align: middle; }
-.minicarte .carre { background: #fadc5a; border: 1px solid #281e0a; }
-.minicarte .rond { background: #c83c14; border-radius: 50%; border: 1px solid #fff; }
-.monde summary { cursor: pointer; font-weight: 600; color: var(--accent); }
-.monde canvas { width: 100%; height: auto; margin-top: .5rem; touch-action: none; cursor: grab; }
+.monde { margin: 0; position: relative; }
+.monde canvas { width: 100%; height: auto; display: block; touch-action: none; cursor: grab; }
 .monde canvas:active { cursor: grabbing; }
+.monde .zoom { position: absolute; top: .3rem; right: .3rem; display: grid; gap: .3rem; }
+.monde .zoom button { margin: 0; padding: 0; width: 2.5rem; height: 2.5rem; min-height: 0; font-size: 1.3rem; line-height: 1;
+                      border-radius: 50%; opacity: .9; }
+.monde figcaption { font-size: .85rem; opacity: .85; margin-top: .25rem; }
+.monde .carre, .monde .rond { display: inline-block; width: .7em; height: .7em; vertical-align: middle; }
+.monde .carre { border: 1px solid #281e0a; }
+.monde .rond { background: #c83c14; border-radius: 50%; border: 1px solid #fff; }
 .message.erreur { border-left-color: #c0392b; }
 @media (max-width: 40rem) {
   main:has(#jeu) { padding: .5rem; }

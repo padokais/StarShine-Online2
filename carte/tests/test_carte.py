@@ -158,10 +158,23 @@ class JeuTests(TestCase):
         self.assertEqual(sorted(directions.values()), sorted(g.voisins[centre]))
         self.assertEqual(len(directions), 6)
 
-    def test_minicarte(self):
+    def test_rosace_alignee_sur_le_dessin(self):
+        # Après rotation de la vue, chaque voisine est à moins de 5° de sa direction.
+        import math
+        from carte.services import DIRECTIONS, _projection, rosace
+        g = globe(60)
+        for centre in list(self.partie.capitales.values()) + [5000, 20000]:
+            plan = _projection(g, centre, 1000)
+            cx, cy = plan(g.positions[centre])
+            angles = {code: angle for code, _, angle in DIRECTIONS}
+            for code, v in rosace(g, centre, plan).items():
+                x, y = plan(g.positions[v])
+                a = math.degrees(math.atan2(cy - y, x - cx))
+                self.assertLess(abs((a - angles[code] + 180) % 360 - 180), 5)
+
+    def test_planisphere(self):
         self.client.force_login(self.compte)
-        for url in (reverse("carte:minicarte") + "?c=1", reverse("carte:minicarte") + "?c=1&monde=1",
-                    reverse("carte:planisphere")):
+        for url in (reverse("carte:planisphere") + f"?p={self.partie.pk}",):
             r = self.client.get(url, REMOTE_ADDR="10.0.0.9")
             self.assertEqual(r["Content-Type"], "image/png")
             self.assertTrue(r.content.startswith(b"\x89PNG"))

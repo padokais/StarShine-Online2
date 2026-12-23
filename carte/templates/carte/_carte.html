@@ -56,18 +56,19 @@
           {% if forloop.counter == 3 %}<span class="centre" aria-hidden="true">✦</span>{% endif %}
         {% endfor %}
       </nav>
-      <figure class="minicarte">
-        <img src="{% url 'carte:minicarte' %}?c={{ case.indice }}" alt="Mini-carte de la région" width="360" height="360">
-        <figcaption>Région · <span class="rond"></span> toi
+      {{ monde|json_script:"monde-donnees" }}
+      <figure class="monde" data-image="{% url 'carte:planisphere' %}?p={{ monde.partie }}">
+        <canvas width="480" height="480" aria-label="Le monde autour de toi. Fais-le glisser pour le tourner, molette ou pincement pour zoomer."></canvas>
+        <div class="zoom">
+          <button type="button" data-zoom="1.5" aria-label="Zoomer">+</button>
+          <button type="button" data-zoom="0.6667" aria-label="Dézoomer">−</button>
+          <button type="button" data-recentrer aria-label="Revenir sur moi">◎</button>
+        </div>
+        <figcaption>
+          <span class="rond"></span> toi et ton champ de vision · fais glisser pour tourner, zoome pour voir la région
           <ul class="legende-races">{% for c in monde.capitales %}<li><span class="carre" style="background: {{ c.couleur }}"></span>{{ c.nom }}</li>{% endfor %}</ul>
         </figcaption>
       </figure>
-      {{ monde|json_script:"monde-donnees" }}
-      <details class="monde" data-image="{% url 'carte:planisphere' %}">
-        <summary>Voir le monde</summary>
-        <canvas width="480" height="480" aria-label="Le monde. Fais-le tourner en le faisant glisser."></canvas>
-        <p class="aide">Fais glisser pour faire tourner le globe.</p>
-      </details>
     </div>
   </div>
 </section>

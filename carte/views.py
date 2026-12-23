@@ -4,7 +4,7 @@ from django.http import Http404, HttpResponse
 from django.shortcuts import redirect, render
 from django.views.decorators.http import require_POST
 
-from .services import DeplacementImpossible, deplacer, mettre_a_jour_pa, minicarte_png, vue_locale
+from .services import DeplacementImpossible, deplacer, mettre_a_jour_pa, vue_locale
 
 
 def _personnage(request):
@@ -39,25 +39,12 @@ def aller(request, indice):
 
 
 @login_required
-def minicarte(request):
-    perso = _personnage(request)
-    if perso is None or perso.case is None:
-        raise Http404
-    if request.GET.get("monde"):
-        image = minicarte_png(perso, rayon=90, taille=600)  # tout l'hémisphère visible
-    else:
-        image = minicarte_png(perso)
-    reponse = HttpResponse(image, content_type="image/png")
-    # Le paramètre ?c= change à chaque déplacement : l'image peut rester en cache.
-    reponse["Cache-Control"] = "private, max-age=3600"
-    return reponse
-
-
-@login_required
 def planisphere(request):
     perso = _personnage(request)
     if perso is None or perso.case is None or not perso.case.partie.image_monde:
         raise Http404
     reponse = HttpResponse(bytes(perso.case.partie.image_monde), content_type="image/png")
+    # L'adresse contient le numéro de la partie (?p=) : une nouvelle partie change l'adresse,
+    # donc le navigateur ne peut pas réafficher le monde de la partie précédente.
     reponse["Cache-Control"] = "private, max-age=86400"
     return reponse

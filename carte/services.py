@@ -92,14 +92,31 @@ COULEURS_RACES = {
     "humainnoir": "#7b4fb3", "mortvivant": "#8fd16a", "nain": "#d4782b", "orc": "#b33a2e",
     "scavenger": "#e6d38a", "troll": "#2f7f73", "vampire": "#d6336c",
 }
-RAYON_MINICARTE = 30
+
+
+def alignement(g, centre):
+    """Angle (en radians) dont tourner la vue pour que les 6 voisines de la case tombent
+    exactement sur les directions de la rosace (N, NE, SE, S, SO, NO). Les hexagones du
+    globe ne sont jamais tout à fait alignés sur le nord : l'écart est d'au plus 30°."""
+    est, nord = repere_local(g.positions[centre])
+    somme_cos = somme_sin = 0.0
+    for v in g.voisins[centre]:
+        q = g.positions[v]
+        a = math.atan2(produit(q, nord), produit(q, est)) - math.pi / 6
+        somme_cos += math.cos(6 * a)
+        somme_sin += math.sin(6 * a)
+    return math.atan2(somme_sin, somme_cos) / 6
 
 
 def _projection(g, centre, echelle):
     est, nord = repere_local(g.positions[centre])
+    rotation = alignement(g, centre)
+    c, s = math.cos(rotation), math.sin(rotation)
 
     def plan(p):
-        return (round(produit(p, est) * echelle, 2), round(-produit(p, nord) * echelle, 2))
+        x, y = produit(p, est), produit(p, nord)
+        # Rotation de la vue, puis y vers le bas (repère du dessin).
+        return (round((x * c + y * s) * echelle, 2), round(-(-x * s + y * c) * echelle, 2))
 
     return plan
 
@@ -131,23 +148,26 @@ def rosace(g, case, plan):
     return {DIRECTIONS[d][0]: v for v, d in zip(voisins, meilleur)}
 
 
-def vue_locale(personnage, rayon=RAYON_VUE + 2, echelle=1000):
+def vue_locale(personnage, rayon=RAYON_VUE + 4, echelle=1000):
     """Cases autour du personnage, projetées sur un plan pour le dessin (coordonnées cachées)."""
     from comptes.models import Personnage
 
     case = personnage.case
     partie = case.partie
     g = globe(partie.n)
-    proches = g.distances(case.indice, limite=rayon)
+    plan = _projection(g, case.indice, echelle)
+    centre = plan(g.positions[case.indice])
+    pas = math.dist(centre, plan(g.positions[g.voisins[case.indice][0]]))
+    # On garde les cases qui touchent le cercle du champ de vision (distance réelle sur le
+    # dessin, et non en pas : près d'un pentagone, les deux diffèrent).
+    proches = {i: d for i, d in g.distances(case.indice, limite=rayon).items()
+               if math.dist(centre, plan(g.positions[i])) <= (RAYON_CERCLE + 1) * pas}
     infos = {i: (t, s, r, v) for i, t, s, r, v in partie.cases.filter(indice__in=proches)
              .values_list("indice", "terrain", "sous_terrain", "routes", "ville")}
     occupants = {}
     for nom, indice in (Personnage.objects.filter(case__partie=partie, case__indice__in=proches)
                         .exclude(pk=personnage.pk).values_list("nom", "case__indice")):
         occupants.setdefault(indice, []).append(nom)
-    plan = _projection(g, case.indice, echelle)
-    centre = plan(g.positions[case.indice])
-    pas = math.dist(centre, plan(g.positions[g.voisins[case.indice][0]]))
     points = {i: plan(g.positions[i]) for i in proches}
 
     sols, routes, villes = {}, [], {}
@@ -202,59 +222,18 @@ def vue_locale(personnage, rayon=RAYON_VUE + 2, echelle=1000):
         "terrains_textures": [t for t in TERRAINS if t != "route"],
         "lieu": (f"Capitale {RACES[ville_ici].nom}" if ville_ici
                  else TERRAINS[sous_ici][0] + " (route)" if sous_ici else TERRAINS[terrain_ici][0]),
-        "monde": {"lat": lat, "lon": lon, "capitales": [
+        "monde": {"lat": lat, "lon": lon, "partie": partie.pk, "rotation": round(alignement(g, case.indice), 5),
+                  "rayon_vue": round(RAYON_CERCLE * _angle_pas(g, case.indice), 5), "capitales": [
             {"nom": RACES[r].nom, "lat": la, "lon": lo, "couleur": COULEURS_RACES[r]}
             for r, c in partie.capitales.items() for la, lo in [position_sur_globe(g, c)]]},
     }
 
 
-COULEURS_MINICARTE = {
+COULEURS_TERRAINS = {
     "plaine": (138, 178, 74), "foret": (52, 104, 40), "desert": (226, 206, 134),
     "glace": (232, 240, 245), "marais": (104, 112, 70), "montagne": (130, 124, 118),
     "terre_maudite": (96, 66, 80), "route": (176, 150, 112), "eau": (54, 118, 180),
 }
-
-
-def minicarte_png(personnage, rayon=RAYON_MINICARTE, taille=360):
-    """Image de la région autour du personnage (sans coordonnées)."""
-    import io
-
-    from PIL import Image, ImageDraw
-
-    case = personnage.case
-    partie = case.partie
-    g = globe(partie.n)
-    proches = g.distances(case.indice, limite=rayon)
-    terrains = dict(partie.cases.filter(indice__in=proches).values_list("indice", "terrain"))
-    plan = _projection(g, case.indice, 1.0)
-    points = {i: plan(g.positions[i]) for i in proches}
-    etendue = max(max(abs(x), abs(y)) for x, y in points.values()) * 1.04
-    sur = 2  # sur-échantillonnage pour lisser les bords
-    image = Image.new("RGB", (taille * sur, taille * sur), (24, 20, 16))
-    dessin = ImageDraw.Draw(image)
-
-    def pixel(x, y):
-        return ((x / etendue + 1) * taille * sur / 2, (y / etendue + 1) * taille * sur / 2)
-
-    for indice in proches:
-        coins = [pixel(*plan(p)) for p in contour(g, indice)]
-        dessin.polygon(coins, fill=COULEURS_MINICARTE[terrains[indice]])
-    # Contour du champ de vision : le cercle de la vue principale.
-    pas = math.dist(plan(g.positions[case.indice]), plan(g.positions[g.voisins[case.indice][0]]))
-    cx, cy = pixel(0, 0)
-    rc = RAYON_CERCLE * pas / etendue * taille * sur / 2
-    dessin.ellipse((cx - rc, cy - rc, cx + rc, cy + rc), outline=(255, 255, 255), width=2 * sur)
-    r = 5 * sur
-    for race, indice in partie.capitales.items():
-        if indice in points:
-            x, y = pixel(*points[indice])
-            dessin.rectangle((x - r, y - r, x + r, y + r), fill=COULEURS_RACES[race], outline=(40, 30, 10), width=sur)
-    x, y = pixel(0, 0)
-    dessin.ellipse((x - r, y - r, x + r, y + r), fill=(200, 60, 20), outline=(255, 255, 255), width=sur)
-    image = image.resize((taille, taille), Image.LANCZOS)
-    tampon = io.BytesIO()
-    image.save(tampon, "PNG", optimize=True)
-    return tampon.getvalue()
 
 
 def planisphere_png(g, carte, largeur=720):
@@ -275,7 +254,7 @@ def planisphere_png(g, carte, largeur=720):
         if c in carte.villes:
             couleurs.append(tuple(int(COULEURS_RACES[carte.villes[c]][k:k + 2], 16) for k in (1, 3, 5)))
         else:
-            couleurs.append(COULEURS_MINICARTE[terrain])
+            couleurs.append(COULEURS_TERRAINS[terrain])
     pixels = []
     case = 0
     for j in range(hauteur):
@@ -297,6 +276,11 @@ def planisphere_png(g, carte, largeur=720):
     tampon = io.BytesIO()
     image.save(tampon, "PNG", optimize=True)
     return tampon.getvalue()
+
+
+def _angle_pas(g, case):
+    """Angle (en radians) entre une case et sa voisine."""
+    return math.acos(min(1.0, produit(g.positions[case], g.positions[g.voisins[case][0]])))
 
 
 def position_sur_globe(g, case):
